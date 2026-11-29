@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 9 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 10 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -18,6 +18,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 7. [Unpacking P-hacking and Publication Bias](#brodeur-2023-unpacking-publication-bias)（2023）
 8. [Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](#machado-2026-ai-novelty-grant-review)（2026）
 9. [When AI-assisted criticism scales, peer review needs an obligation threshold](#sun-2026-criticism-obligation)（2026）
+10. [Giving AI a seat at the peer review table](#drosatos-2026-ai-reviewer-four)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -284,5 +285,35 @@ Yiteng Sun; Fan Li; Ching-Hung Lee; Chun-Hsien Chen
 普通公开GET核验四位作者、2026-11-18与DOI；公开页明确Correspondence，不能因机器元数据dc.type=Letter就标为原创研究。仅阅读公开预览，不绕过订阅限制。
 
 - [publication](https://www.nature.com/articles/s42256-026-01349-y)：官方Correspondence书目与公开预览正文；付费部分未读，观点有效性未作实证核验。
+
+</details>
+
+<a id="drosatos-2026-ai-reviewer-four"></a>
+
+## Giving AI a seat at the peer review table
+
+**2026 · Nature Biotechnology · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Konstantinos Drosatos; Aristotelis Tsirigos
+
+[论文](https://www.nature.com/articles/s41587-026-03369-w) · [正式来源](https://www.nature.com/articles/s41587-026-03369-w)
+
+从评审者的时间负担出发，提出让AI作为有边界、安全、可审计且无投票权的附加评审工具。公开预览将其定位为支持人类评议，而非取代科学家的判断。
+
+**为什么读：**直接讨论AI如何进入科研评价制度、承担何种权限以及保留人类判断责任，属于AI与科研核心，而非一般模型能力新闻。
+
+**限制：**官方类型为Correspondence，属于制度建议而非效果实验。本轮只读元数据与两段公开预览，未读完整正文；不能推断具体安全实现已验证、能节省多少工时或改善评审质量，亦不将建议当作期刊现行政策。未复现任何实验。
+
+标签：AI 与科研 / 同行评议 / 科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-11-29 · 部分正文 / 图表</summary>
+
+官方期刊元数据和公开预览核验两位作者、2026-10-26、Correspondence与DOI。浏览工具直接打开重定向失败，但普通公开GET200与官方可读索引一致；未绕过订阅限制，不补写未读正文。
+
+- [publication](https://www.nature.com/articles/s41587-026-03369-w)：正式期刊页与官方可读索引核验文章身份；普通公开GET200，类型为Correspondence而非原始研究。
+- [content](https://www.nature.com/articles/s41587-026-03369-w)：仅两段公开预览支持评审负担及无投票权AI辅助方案；付费正文未读，制度效果未经本轮验证。
 
 </details>
