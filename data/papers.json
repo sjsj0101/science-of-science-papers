@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-03",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -177,7 +177,8 @@
         "brodeur-2023-unpacking-publication-bias",
         "machado-2026-ai-novelty-grant-review",
         "sun-2026-criticism-obligation",
-        "drosatos-2026-ai-reviewer-four"
+        "drosatos-2026-ai-reviewer-four",
+        "gupta-2023-manuscript-peer-review"
       ]
     },
     {
@@ -2529,6 +2530,57 @@
           "note_zh": "仅两段公开预览支持评审负担及无投票权AI辅助方案；付费正文未读，制度效果未经本轮验证。"
         }
       ]
+    },
+    {
+      "id": "gupta-2023-manuscript-peer-review",
+      "collection": "foundations",
+      "title": "A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research",
+      "authors": [
+        "Sachin Gupta",
+        "Peter Danaher",
+        "Vikas Mittal",
+        "Maureen Morrin"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Journal of Marketing Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222437231188507",
+      "url": "https://journals.sagepub.com/doi/10.1177/00222437231188507",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222437231188507",
+      "tags": [
+        "peer-review",
+        "institutions",
+        "reliability"
+      ],
+      "summary_zh": "编辑团队利用本刊内部记录，描述稿件从提交、评审到编辑决定的过程，考察评审意见、推荐与决定之间的关系。为理解学术评价提供实际流程背景。",
+      "limitations_zh": "原刊类型为Editorial，本目录按观点收录；含描述性数据分析，但不能据关联推断制度效果。单一期刊经验不代表所有学科，也不检验AI评审。仅读正式排印稿首页及书目，未通读或复现。",
+      "relevance_zh": "直接讨论科研评价制度，归入SoS经典与制度；可作为比较AI辅助评议的背景。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-03",
+      "verification_note_zh": "出版商PDF可读索引首页确认四位作者、Editorial、60(5):835–846及2023年；Crossref登记交叉核对在线2023-08-01与卷期2023-10。直接HTML访问受限，未声称读完全文。",
+      "publication_dates": {
+        "online_date": "2023-08-01",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507",
+          "role": "publication",
+          "note_zh": "正式排印稿首页的可读索引，确认文章类型、作者、期刊卷期和页码。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507#page=1",
+          "role": "content",
+          "note_zh": "只读首页的问题界定和描述性分析声明；不引用尚未阅读的结果表。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1177/00222437231188507",
+          "role": "metadata",
+          "note_zh": "出版社登记用于作者、DOI与在线/卷期日期交叉核对，不作为内容或审稿流程证明。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2613,6 +2665,13 @@
         "drosatos-2026-ai-reviewer-four"
       ],
       "scope_zh": "补接已核验AI评审制度Correspondence，公开预览层级、观点不作效果证明；原全库基线及阅读路线不变。"
+    },
+    {
+      "checked_on": "2026-12-03",
+      "added_ids": [
+        "gupta-2023-manuscript-peer-review"
+      ],
+      "scope_zh": "补接EDITH中的JMR评议流程社论，按经典与制度、观点归档；原全库基线与其他论文核验日期不变。"
     }
   ]
 }

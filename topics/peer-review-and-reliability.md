@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 10 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -19,6 +19,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 8. [Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](#machado-2026-ai-novelty-grant-review)（2026）
 9. [When AI-assisted criticism scales, peer review needs an obligation threshold](#sun-2026-criticism-obligation)（2026）
 10. [Giving AI a seat at the peer review table](#drosatos-2026-ai-reviewer-four)（2026）
+11. [A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research](#gupta-2023-manuscript-peer-review)（2023）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -315,5 +316,36 @@ Konstantinos Drosatos; Aristotelis Tsirigos
 
 - [publication](https://www.nature.com/articles/s41587-026-03369-w)：正式期刊页与官方可读索引核验文章身份；普通公开GET200，类型为Correspondence而非原始研究。
 - [content](https://www.nature.com/articles/s41587-026-03369-w)：仅两段公开预览支持评审负担及无投票权AI辅助方案；付费正文未读，制度效果未经本轮验证。
+
+</details>
+
+<a id="gupta-2023-manuscript-peer-review"></a>
+
+## A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research
+
+**2023 · Journal of Marketing Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Sachin Gupta; Peter Danaher; Vikas Mittal; Maureen Morrin
+
+[论文](https://journals.sagepub.com/doi/10.1177/00222437231188507) · [正式来源](https://journals.sagepub.com/doi/10.1177/00222437231188507)
+
+编辑团队利用本刊内部记录，描述稿件从提交、评审到编辑决定的过程，考察评审意见、推荐与决定之间的关系。为理解学术评价提供实际流程背景。
+
+**为什么读：**直接讨论科研评价制度，归入SoS经典与制度；可作为比较AI辅助评议的背景。
+
+**限制：**原刊类型为Editorial，本目录按观点收录；含描述性数据分析，但不能据关联推断制度效果。单一期刊经验不代表所有学科，也不检验AI评审。仅读正式排印稿首页及书目，未通读或复现。
+
+标签：同行评议 / 科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-03 · 部分正文 / 图表</summary>
+
+出版商PDF可读索引首页确认四位作者、Editorial、60(5):835–846及2023年；Crossref登记交叉核对在线2023-08-01与卷期2023-10。直接HTML访问受限，未声称读完全文。
+
+- [publication](https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507)：正式排印稿首页的可读索引，确认文章类型、作者、期刊卷期和页码。
+- [content](https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507#page=1)：只读首页的问题界定和描述性分析声明；不引用尚未阅读的结果表。
+- [metadata](https://api.crossref.org/works/10.1177/00222437231188507)：出版社登记用于作者、DOI与在线/卷期日期交叉核对，不作为内容或审稿流程证明。
 
 </details>
