@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -391,6 +391,13 @@
       "checked_on": "2026-12-03",
       "scope_zh": "2022–2026三项查询成功，合计2次命中、1条唯一记录，无截断；核验后新增1篇Editorial。",
       "limitations_zh": "定向接续候选，仅读正式稿首页；描述性分析不作因果推断，原2026-10-08基线与其他候选保留，不声称全覆盖。"
+    },
+    {
+      "query": "Constructive Peer Review; AI science; scientific productivity",
+      "source": "EDITH current corpus + official publisher readable article page",
+      "checked_on": "2026-12-04",
+      "scope_zh": "2022–2026三项实际查询成功，合计1次命中、1条唯一记录，无截断；核验后新增EMPATHY Editorial 1篇。",
+      "limitations_zh": "定向接续候选，仅阅读引言与框架形成方法选段，不作制度效果或AI效果证明。原2026-10-08基线及其他候选保留，不声称全覆盖。"
     }
   ],
   "candidates": [

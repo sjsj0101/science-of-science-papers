@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -20,6 +20,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 9. [When AI-assisted criticism scales, peer review needs an obligation threshold](#sun-2026-criticism-obligation)（2026）
 10. [Giving AI a seat at the peer review table](#drosatos-2026-ai-reviewer-four)（2026）
 11. [A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research](#gupta-2023-manuscript-peer-review)（2023）
+12. [Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework](#sridhar-2025-empathy-peer-review)（2025）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -347,5 +348,35 @@ Sachin Gupta; Peter Danaher; Vikas Mittal; Maureen Morrin
 - [publication](https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507)：正式排印稿首页的可读索引，确认文章类型、作者、期刊卷期和页码。
 - [content](https://journals.sagepub.com/doi/pdf/10.1177/00222437231188507#page=1)：只读首页的问题界定和描述性分析声明；不引用尚未阅读的结果表。
 - [metadata](https://api.crossref.org/works/10.1177/00222437231188507)：出版社登记用于作者、DOI与在线/卷期日期交叉核对，不作为内容或审稿流程证明。
+
+</details>
+
+<a id="sridhar-2025-empathy-peer-review"></a>
+
+## Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework
+
+**2025 · Journal of Marketing · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Shrihari Sridhar
+
+[论文](https://journals.sagepub.com/doi/10.1177/00222429241312127) · [正式来源](https://journals.sagepub.com/doi/10.1177/00222429241312127)
+
+把建设性评审组织为七阶段检查框架，并提供反馈示例，帮助评审者从发现缺点转向可执行的改进建议。作者结合既有文献、编辑访谈和本刊评审群体调查形成框架。
+
+**为什么读：**直接讨论科研评价、评审培训与制度实践，作为SoS基础材料，也为研究AI辅助评议提供人类流程背景。
+
+**限制：**原刊类型为Editorial，本目录归观点；这是基于编辑经验与调查的规范性框架，不是证明评审质量或科研产出因果改善的实验。仅读引言与框架形成方法选段，未逐项审计建议；不研究AI评审效果。
+
+标签：同行评议 / 科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-04 · 部分正文 / 图表</summary>
+
+出版商页面可读索引确认独著、Editorial、Journal of Marketing 89(3)、2025-02-04首次在线及DOI。实际阅读引言、框架发展方法和阶段概述，未通读全文或复现。
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222429241312127)：出版商页面标题、文章类型、作者、卷期与首次在线日期。
+- [content](https://journals.sagepub.com/doi/10.1177/00222429241312127)：可读正文的引言、Developing the Stages of Constructive Feedback及阶段概述；仅选段阅读。
 
 </details>

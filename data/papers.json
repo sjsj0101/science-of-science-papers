@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -178,7 +178,8 @@
         "machado-2026-ai-novelty-grant-review",
         "sun-2026-criticism-obligation",
         "drosatos-2026-ai-reviewer-four",
-        "gupta-2023-manuscript-peer-review"
+        "gupta-2023-manuscript-peer-review",
+        "sridhar-2025-empathy-peer-review"
       ]
     },
     {
@@ -2581,6 +2582,49 @@
           "note_zh": "出版社登记用于作者、DOI与在线/卷期日期交叉核对，不作为内容或审稿流程证明。"
         }
       ]
+    },
+    {
+      "id": "sridhar-2025-empathy-peer-review",
+      "collection": "foundations",
+      "title": "Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework",
+      "authors": [
+        "Shrihari Sridhar"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Marketing",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222429241312127",
+      "url": "https://journals.sagepub.com/doi/10.1177/00222429241312127",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222429241312127",
+      "tags": [
+        "peer-review",
+        "institutions",
+        "reliability"
+      ],
+      "summary_zh": "把建设性评审组织为七阶段检查框架，并提供反馈示例，帮助评审者从发现缺点转向可执行的改进建议。作者结合既有文献、编辑访谈和本刊评审群体调查形成框架。",
+      "limitations_zh": "原刊类型为Editorial，本目录归观点；这是基于编辑经验与调查的规范性框架，不是证明评审质量或科研产出因果改善的实验。仅读引言与框架形成方法选段，未逐项审计建议；不研究AI评审效果。",
+      "relevance_zh": "直接讨论科研评价、评审培训与制度实践，作为SoS基础材料，也为研究AI辅助评议提供人类流程背景。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-04",
+      "verification_note_zh": "出版商页面可读索引确认独著、Editorial、Journal of Marketing 89(3)、2025-02-04首次在线及DOI。实际阅读引言、框架发展方法和阶段概述，未通读全文或复现。",
+      "publication_dates": {
+        "online_date": "2025-02-04",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429241312127",
+          "role": "publication",
+          "note_zh": "出版商页面标题、文章类型、作者、卷期与首次在线日期。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429241312127",
+          "role": "content",
+          "note_zh": "可读正文的引言、Developing the Stages of Constructive Feedback及阶段概述；仅选段阅读。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2672,6 +2716,13 @@
         "gupta-2023-manuscript-peer-review"
       ],
       "scope_zh": "补接EDITH中的JMR评议流程社论，按经典与制度、观点归档；原全库基线与其他论文核验日期不变。"
+    },
+    {
+      "checked_on": "2026-12-04",
+      "added_ids": [
+        "sridhar-2025-empathy-peer-review"
+      ],
+      "scope_zh": "从EDITH命中定向核验EMPATHY评审社论，归经典与制度、观点；保留2026-10-08全库基线及旧论文日期。"
     }
   ]
 }
