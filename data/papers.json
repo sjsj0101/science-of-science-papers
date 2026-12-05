@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -160,7 +160,8 @@
         "isch-2026-overreaching-causal-claims",
         "peters-2025-generalization-bias",
         "asai-2026-openscholar",
-        "choi-2026-submission-caps"
+        "choi-2026-submission-caps",
+        "schneider-2026-agentic-paper"
       ]
     },
     {
@@ -2625,6 +2626,56 @@
           "note_zh": "可读正文的引言、Developing the Stages of Constructive Feedback及阶段概述；仅选段阅读。"
         }
       ]
+    },
+    {
+      "id": "schneider-2026-agentic-paper",
+      "collection": "ai-core",
+      "title": "Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora",
+      "authors": [
+        "Luke Schneider",
+        "Ganesh Narasimha",
+        "Sumner B. Harris",
+        "Ralph Bulanadi",
+        "Asraful Haque",
+        "Rama Vasudevan",
+        "Jiawei Gong",
+        "Yongtao Liu"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Integrating Materials and Manufacturing Innovation",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1007/s40192-026-00487-w",
+      "url": "https://link.springer.com/article/10.1007/s40192-026-00487-w",
+      "official_url": "https://link.springer.com/article/10.1007/s40192-026-00487-w",
+      "tags": [
+        "ai-science",
+        "scholarly-communication",
+        "scientific-literature",
+        "reliability"
+      ],
+      "summary_zh": "提出由作者整理的科研出版包，把论文、原始数据、代码、来源记录和未写入正文的经验连接起来，由LLM提供问答与数据操作入口。材料研究案例展示这种组织方式如何支持证据追溯和训练数据准备。",
+      "relevance_zh": "主要对象是AI参与下的科研知识组织与传播，而非材料预测精度，因此归AI与科研核心；并不作为科研生产率改善的证据。",
+      "limitations_zh": "官方类型为Technical Article。定量比较限于单篇论文与有限任务，更多资源带来的可完成任务增加不等同模型本身推理能力提高；不能外推所有学科。标准化工具接口与技能执行部分为未来方向，并非均已实现。仅读摘要、案例和讨论选段，未通读或复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-05",
+      "publication_dates": {
+        "online_date": "2026-12-02"
+      },
+      "verification_note_zh": "官方出版页GET200确认八位作者、Technical Article、2026-12-02发表及DOI；内容读取摘要、Results案例/比较说明和Discussion范围限制。保留作者整理与专家验证的作用，不作跨领域自主科研保证。",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s40192-026-00487-w",
+          "role": "publication",
+          "note_zh": "官方出版页的作者、类型、日期和DOI。"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s40192-026-00487-w",
+          "role": "content",
+          "note_zh": "摘要、Results案例与Discussion选段；未审计完整实现、所有实验或补充材料。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2723,6 +2774,13 @@
         "sridhar-2025-empathy-peer-review"
       ],
       "scope_zh": "从EDITH命中定向核验EMPATHY评审社论，归经典与制度、观点；保留2026-10-08全库基线及旧论文日期。"
+    },
+    {
+      "checked_on": "2026-12-05",
+      "added_ids": [
+        "schneider-2026-agentic-paper"
+      ],
+      "scope_zh": "独立评估Agentic Paper的科研出版与知识传播贡献后归AI核心；选择性原型证据不作生产率或普遍可靠性证明，原完整检索基线保持。"
     }
   ]
 }

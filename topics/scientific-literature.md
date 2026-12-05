@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -20,6 +20,7 @@
 9. [Generalization bias in large language model summarization of scientific research](#peters-2025-generalization-bias)（2025）
 10. [Synthesizing scientific literature with retrieval-augmented language models](#asai-2026-openscholar)（2026）
 11. [Submission caps aren’t enough to tackle AI slop](#choi-2026-submission-caps)（2026）
+12. [Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora](#schneider-2026-agentic-paper)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -351,5 +352,35 @@ Sang-ji Choi
 官方Nature页面核验单作者、Correspondence、2026-11-24、659卷1180页及DOI；普通公开访问，不绕过订阅限制。
 
 - [publication](https://www.nature.com/articles/d41586-026-03823-4)：官方Correspondence书目信息与一段公开预览；其余正文未读，不作为原始研究或已验证政策效果。
+
+</details>
+
+<a id="schneider-2026-agentic-paper"></a>
+
+## Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora
+
+**2026 · Integrating Materials and Manufacturing Innovation · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Luke Schneider; Ganesh Narasimha; Sumner B. Harris; Ralph Bulanadi; Asraful Haque; Rama Vasudevan; Jiawei Gong; Yongtao Liu
+
+[论文](https://link.springer.com/article/10.1007/s40192-026-00487-w) · [正式来源](https://link.springer.com/article/10.1007/s40192-026-00487-w)
+
+提出由作者整理的科研出版包，把论文、原始数据、代码、来源记录和未写入正文的经验连接起来，由LLM提供问答与数据操作入口。材料研究案例展示这种组织方式如何支持证据追溯和训练数据准备。
+
+**为什么读：**主要对象是AI参与下的科研知识组织与传播，而非材料预测精度，因此归AI与科研核心；并不作为科研生产率改善的证据。
+
+**限制：**官方类型为Technical Article。定量比较限于单篇论文与有限任务，更多资源带来的可完成任务增加不等同模型本身推理能力提高；不能外推所有学科。标准化工具接口与技能执行部分为未来方向，并非均已实现。仅读摘要、案例和讨论选段，未通读或复现。
+
+标签：AI 与科研 / 学术传播 / 科学文献 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-05 · 部分正文 / 图表</summary>
+
+官方出版页GET200确认八位作者、Technical Article、2026-12-02发表及DOI；内容读取摘要、Results案例/比较说明和Discussion范围限制。保留作者整理与专家验证的作用，不作跨领域自主科研保证。
+
+- [publication](https://link.springer.com/article/10.1007/s40192-026-00487-w)：官方出版页的作者、类型、日期和DOI。
+- [content](https://link.springer.com/article/10.1007/s40192-026-00487-w)：摘要、Results案例与Discussion选段；未审计完整实现、所有实验或补充材料。
 
 </details>
