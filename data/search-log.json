@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-06",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -405,6 +405,13 @@
       "checked_on": "2026-12-05",
       "scope_zh": "2022–2026三项查询成功、零命中、无截断。原始出版页核验后新增科研出版框架研究1篇。",
       "limitations_zh": "只读摘要、案例与讨论选段；单篇论文原型验证不是跨学科效果证据。原2026-10-08基线与其他候选保持。"
+    },
+    {
+      "query": "scientific creativity; AI peer review; science of science",
+      "source": "EDITH current corpus + Wiley original article + Crossref publisher metadata",
+      "checked_on": "2026-12-06",
+      "scope_zh": "2022–2026三项查询成功，返回1条唯一记录，无截断；核验后收录A Quest for Knowledge。",
+      "limitations_zh": "读取摘要及模型选段，理论设定不是实证效果；其他历史候选和原检索基线保留。"
     }
   ],
   "candidates": [

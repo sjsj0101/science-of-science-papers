@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-06",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -142,7 +142,8 @@
         "sourati-2023-human-aware-ai",
         "bianchini-2022-ai-emerging-method-invention",
         "bianchini-2026-ai-science-when-where",
-        "hao-2026-ai-impact-science-focus"
+        "hao-2026-ai-impact-science-focus",
+        "carnehl-2025-quest-knowledge"
       ]
     },
     {
@@ -2676,6 +2677,55 @@
           "note_zh": "摘要、Results案例与Discussion选段；未审计完整实现、所有实验或补充材料。"
         }
       ]
+    },
+    {
+      "id": "carnehl-2025-quest-knowledge",
+      "collection": "foundations",
+      "title": "A Quest for Knowledge",
+      "authors": [
+        "Christoph Carnehl",
+        "Johannes Schneider"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Econometrica",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.3982/ECTA22144",
+      "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144",
+      "tags": [
+        "knowledge-production",
+        "innovation",
+        "knowledge-evolution",
+        "institutions"
+      ],
+      "summary_zh": "建立研究问题选择与搜索强度的理论模型，分析现有知识如何同时影响发现价值和研究难度。模型中，更远的新问题未必带来更高即时收益，但可改变后续研究者的探索路径。",
+      "relevance_zh": "直接研究科学知识积累和探索激励，作为SoS理论基础，帮助区分当前发现价值与对后续研究的外部影响。",
+      "limitations_zh": "理论结论依赖知识关联、研究成本和收益结构等模型设定；不是AI采用效果或资助政策效果的实证证据。仅读摘要、引言及模型设定选段，未逐条核验推导或复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-06",
+      "publication_dates": {
+        "online_date": "2025-03-29"
+      },
+      "verification_note_zh": "Wiley原始页面可读索引核验两位作者、Original Articles、2025-03-29发表及93(2):623–659；出版社Crossref登记交叉确认。直接HTTP请求403，不据此声称下载了出版HTML。",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144",
+          "role": "publication",
+          "note_zh": "原始出版页可读记录的作者、文章类型、发表日期和卷期。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144",
+          "role": "content",
+          "note_zh": "摘要、引言及研究者选择问题与努力的模型设定选段；未通读证明。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.3982/ECTA22144",
+          "role": "metadata",
+          "note_zh": "出版社登记交叉确认题名、作者、DOI及2025年卷期。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2781,6 +2831,13 @@
         "schneider-2026-agentic-paper"
       ],
       "scope_zh": "独立评估Agentic Paper的科研出版与知识传播贡献后归AI核心；选择性原型证据不作生产率或普遍可靠性证明，原完整检索基线保持。"
+    },
+    {
+      "checked_on": "2026-12-06",
+      "added_ids": [
+        "carnehl-2025-quest-knowledge"
+      ],
+      "scope_zh": "从本轮EDITH命中补入知识演化与科研问题选择的正式理论研究，归SoS基础；不作AI效果或政策效果实证，保留原检索基线。"
     }
   ]
 }

@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**54 篇论文 · 6 个研究主题 · 中文导读**
+**55 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-05**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-06**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 54 |
-| SoS 核心（AI 与科研 / 经典与制度） | 43（20 / 23） |
+| 收录论文 | 55 |
+| SoS 核心（AI 与科研 / 经典与制度） | 44（20 / 24） |
 | 交叉研究 / 技术背景 | 7 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -54,7 +54,7 @@
 | --- | ---: | --- |
 | [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 7 | [主题页](topics/workflow-and-human-ai-roles.md) |
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 4 | [主题页](topics/productivity-and-opportunity.md) |
-| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 9 | [主题页](topics/innovation-and-knowledge-evolution.md) |
+| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 12 | [主题页](topics/scientific-literature.md) |
 | [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 12 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 10 | [主题页](topics/organizations-resources-and-incentives.md) |
@@ -109,6 +109,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2022 · Research Policy<br>期刊研究 | <a id="bianchini-2022-ai-emerging-method-invention"></a>[Artificial intelligence in science: An emerging general method of invention](https://doi.org/10.1016/j.respol.2022.104604)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#bianchini-2022-ai-emerging-method-invention) | 提供生成式 AI 热潮之前研究工具扩散、创新方向与科学组织变化的实证起点。 | SoS 核心 · AI 与科研 |
 | 2026 · Research Policy<br>期刊研究 | <a id="bianchini-2026-ai-science-when-where"></a>[AI in science: When and where it makes a difference](https://doi.org/10.1016/j.respol.2026.105478)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#bianchini-2026-ai-science-when-where) | 把“AI是否促进科学”细化为领域条件与知识结构下的异质性问题。 | SoS 核心 · AI 与科研 |
 | 2026 · Nature<br>期刊研究 | <a id="hao-2026-ai-impact-science-focus"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://doi.org/10.1038/s41586-025-09922-y)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#hao-2026-ai-impact-science-focus) | 同时连接 AI 工具采用、科研职业收益、研究多样性和知识集中度。 | SoS 核心 · AI 与科研 |
+| 2025 · Econometrica<br>期刊研究 | <a id="carnehl-2025-quest-knowledge"></a>[A Quest for Knowledge](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#carnehl-2025-quest-knowledge) | 直接研究科学知识积累和探索激励，作为SoS理论基础，帮助区分当前发现价值与对后续研究的外部影响。 | SoS 核心 · 经典与科研制度 |
 
 <a id="scientific-literature"></a>
 
@@ -178,7 +179,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 研究定位 | 去重条目数 |
 | --- | ---: |
 | SoS 核心 · AI 与科研 | 20 |
-| SoS 核心 · 经典与科研制度 | 23 |
+| SoS 核心 · 经典与科研制度 | 24 |
 | 元研究、理论与治理 | 7 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -187,9 +188,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 3 篇、期刊研究 38 篇、观点 / 评论 10 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 3 篇、期刊研究 39 篇、观点 / 评论 10 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 14 篇、部分正文 / 图表 40 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 14 篇、部分正文 / 图表 41 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

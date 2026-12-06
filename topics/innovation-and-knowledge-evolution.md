@@ -5,7 +5,7 @@
 
 AI 是否改变研究者探索的问题、知识组合与科学整体的多样性？先理解新颖性、颠覆性及其测量争议，再比较构思框架、人机互补策略和跨领域观察证据；个人影响力增长与集体知识拓展分别判断。
 
-本主题 9 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 10 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -18,6 +18,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 7. [Artificial intelligence in science: An emerging general method of invention](#bianchini-2022-ai-emerging-method-invention)（2022）
 8. [AI in science: When and where it makes a difference](#bianchini-2026-ai-science-when-where)（2026）
 9. [Artificial intelligence tools expand scientists’ impact but contract science’s focus](#hao-2026-ai-impact-science-focus)（2026）
+10. [A Quest for Knowledge](#carnehl-2025-quest-knowledge)（2025）
 
 <a id="uzzi-2013-atypical-combinations"></a>
 
@@ -292,5 +293,36 @@ Nature正式Article页核对4名作者、2026年1月14日发表、卷649页1237�
 - [publication](https://www.nature.com/articles/s41586-025-09922-y)：Nature正式出版页面；DOI中虽有2025，正式卷期与发表年均为2026。
 - [content](https://www.nature.com/articles/s41586-025-09922-y)：摘要和扩展图注支持个人职业与集体主题范围的主要结论及代理变量限制。
 - [content](https://fi.ee.tsinghua.edu.cn/public/publications/35f947be-f27c-11f0-b382-2aaffa21d846.pdf)：作者机构公开的Nature排版稿，读取首页和引言片段。
+
+</details>
+
+<a id="carnehl-2025-quest-knowledge"></a>
+
+## A Quest for Knowledge
+
+**2025 · Econometrica · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Christoph Carnehl; Johannes Schneider
+
+[论文](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144) · [正式来源](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)
+
+建立研究问题选择与搜索强度的理论模型，分析现有知识如何同时影响发现价值和研究难度。模型中，更远的新问题未必带来更高即时收益，但可改变后续研究者的探索路径。
+
+**为什么读：**直接研究科学知识积累和探索激励，作为SoS理论基础，帮助区分当前发现价值与对后续研究的外部影响。
+
+**限制：**理论结论依赖知识关联、研究成本和收益结构等模型设定；不是AI采用效果或资助政策效果的实证证据。仅读摘要、引言及模型设定选段，未逐条核验推导或复现。
+
+标签：科研生产 / 创新 / 知识演化 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-06 · 部分正文 / 图表</summary>
+
+Wiley原始页面可读索引核验两位作者、Original Articles、2025-03-29发表及93(2):623–659；出版社Crossref登记交叉确认。直接HTTP请求403，不据此声称下载了出版HTML。
+
+- [publication](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)：原始出版页可读记录的作者、文章类型、发表日期和卷期。
+- [content](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)：摘要、引言及研究者选择问题与努力的模型设定选段；未通读证明。
+- [metadata](https://api.crossref.org/works/10.3982/ECTA22144)：出版社登记交叉确认题名、作者、DOI及2025年卷期。
 
 </details>
