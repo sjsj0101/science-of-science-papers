@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-07",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -162,7 +162,8 @@
         "peters-2025-generalization-bias",
         "asai-2026-openscholar",
         "choi-2026-submission-caps",
-        "schneider-2026-agentic-paper"
+        "schneider-2026-agentic-paper",
+        "pugliese-2026-agentic-publications"
       ]
     },
     {
@@ -2726,6 +2727,58 @@
           "note_zh": "出版社登记交叉确认题名、作者、DOI及2025年卷期。"
         }
       ]
+    },
+    {
+      "id": "pugliese-2026-agentic-publications",
+      "collection": "ai-core",
+      "title": "Agentic publications: redesigning scientific publishing in the age of thinking large language models",
+      "authors": [
+        "Roberto Pugliese",
+        "George Kourousias",
+        "Francesco Venier",
+        "Grazia Garlatti Costa"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Journal of Documentation",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1108/JD-07-2025-0207",
+      "url": "https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific",
+      "official_url": "https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific",
+      "tags": [
+        "ai-science",
+        "scholarly-communication",
+        "scientific-literature",
+        "reliability"
+      ],
+      "summary_zh": "提出把论文及相关知识组织成可查询、可更新的出版对象，结合结构化知识、检索增强与面向人和软件的接口，并讨论验证、来源追溯及治理。作者提供有限原型演示。",
+      "relevance_zh": "直接讨论AI参与下的科研知识组织、传播与出版制度，归AI与科研核心；与Agentic Paper为不同作者和DOI的独立工作。",
+      "limitations_zh": "论文的完整架构与实际演示须区分：第3.5节明确演示仅含单个AP且没有AI bookkeeping agent，不证明全部拟议功能已实现。概念与可行性演示不是科研生产率或可靠性效果实验；仅读摘要、架构及演示限制选段，未运行系统。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-07",
+      "publication_dates": {
+        "online_date": "2026-02-04",
+        "issue_year": 2026
+      },
+      "verification_note_zh": "Emerald原始出版页可读索引与出版社Crossref登记核对四位作者、Research Article、2026-02-04在线及82(7):125–149。卷期标示2026-12-14，不用作在线发表日；版权年份2025不作发表年。直接HTTP403，未宣称成功下载出版HTML。",
+      "sources": [
+        {
+          "url": "https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific",
+          "role": "publication",
+          "note_zh": "官方出版页可读记录确认作者、文章类型、在线日、卷期和DOI。"
+        },
+        {
+          "url": "https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific",
+          "role": "content",
+          "note_zh": "摘要、架构说明和第3.5节演示范围选段；未读全部方法或运行演示。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1108/JD-07-2025-0207",
+          "role": "metadata",
+          "note_zh": "出版社登记交叉核对在线日与卷期日，区分两者。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2838,6 +2891,13 @@
         "carnehl-2025-quest-knowledge"
       ],
       "scope_zh": "从本轮EDITH命中补入知识演化与科研问题选择的正式理论研究，归SoS基础；不作AI效果或政策效果实证，保留原检索基线。"
+    },
+    {
+      "checked_on": "2026-12-07",
+      "added_ids": [
+        "pugliese-2026-agentic-publications"
+      ],
+      "scope_zh": "核验Agentic publications正式在线身份及有限演示边界后纳入AI核心；不把卷期日期或概念架构当成在线日期及已验证效果，原基线保持。"
     }
   ]
 }

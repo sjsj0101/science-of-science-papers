@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -21,6 +21,7 @@
 10. [Synthesizing scientific literature with retrieval-augmented language models](#asai-2026-openscholar)（2026）
 11. [Submission caps aren’t enough to tackle AI slop](#choi-2026-submission-caps)（2026）
 12. [Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora](#schneider-2026-agentic-paper)（2026）
+13. [Agentic publications: redesigning scientific publishing in the age of thinking large language models](#pugliese-2026-agentic-publications)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -382,5 +383,36 @@ Luke Schneider; Ganesh Narasimha; Sumner B. Harris; Ralph Bulanadi; Asraful Haqu
 
 - [publication](https://link.springer.com/article/10.1007/s40192-026-00487-w)：官方出版页的作者、类型、日期和DOI。
 - [content](https://link.springer.com/article/10.1007/s40192-026-00487-w)：摘要、Results案例与Discussion选段；未审计完整实现、所有实验或补充材料。
+
+</details>
+
+<a id="pugliese-2026-agentic-publications"></a>
+
+## Agentic publications: redesigning scientific publishing in the age of thinking large language models
+
+**2026 · Journal of Documentation · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Roberto Pugliese; George Kourousias; Francesco Venier; Grazia Garlatti Costa
+
+[论文](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific) · [正式来源](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)
+
+提出把论文及相关知识组织成可查询、可更新的出版对象，结合结构化知识、检索增强与面向人和软件的接口，并讨论验证、来源追溯及治理。作者提供有限原型演示。
+
+**为什么读：**直接讨论AI参与下的科研知识组织、传播与出版制度，归AI与科研核心；与Agentic Paper为不同作者和DOI的独立工作。
+
+**限制：**论文的完整架构与实际演示须区分：第3.5节明确演示仅含单个AP且没有AI bookkeeping agent，不证明全部拟议功能已实现。概念与可行性演示不是科研生产率或可靠性效果实验；仅读摘要、架构及演示限制选段，未运行系统。
+
+标签：AI 与科研 / 学术传播 / 科学文献 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-07 · 部分正文 / 图表</summary>
+
+Emerald原始出版页可读索引与出版社Crossref登记核对四位作者、Research Article、2026-02-04在线及82(7):125–149。卷期标示2026-12-14，不用作在线发表日；版权年份2025不作发表年。直接HTTP403，未宣称成功下载出版HTML。
+
+- [publication](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)：官方出版页可读记录确认作者、文章类型、在线日、卷期和DOI。
+- [content](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)：摘要、架构说明和第3.5节演示范围选段；未读全部方法或运行演示。
+- [metadata](https://api.crossref.org/works/10.1108/JD-07-2025-0207)：出版社登记交叉核对在线日与卷期日，区分两者。
 
 </details>
