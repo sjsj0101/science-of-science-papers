@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 10 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -19,6 +19,7 @@
 8. [Does Science Advance One Funeral at a Time?](#azoulay-2019-funeral-science)（2019）
 9. [Institutional Ties and Publications in Top Accounting Journals](#whited-2025-institutional-ties)（2025）
 10. [Stars and Brokers: Knowledge Spillovers Among Medical Scientists](#mohnen-2022-stars-brokers)（2022）
+11. [The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](#denrell-2026-absorptive-capacity)（2026）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -318,5 +319,36 @@ Myra Mohnen
 本轮文献库命中后，直接读取INFORMS官方文章页：核验独立作者、DOI、68(4):2513–2532、2021-07-09在线日期与摘要。沿本库正式卷期年归2022，不把新发现旧论文说成新近发表。
 
 - [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4032)：官方元数据与摘要直接读取；本轮补接既有制度研究缺口，未通读或复现。
+
+</details>
+
+<a id="denrell-2026-absorptive-capacity"></a>
+
+## The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production
+
+**2026 · Management Science · 期刊研究**
+
+**研究定位：**元研究、理论与治理
+
+Jerker Denrell; Jerry Luukkonen; Nick Chater; Chengwei Liu
+
+[论文](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471) · [正式来源](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)
+
+用博弈模型研究知识共享与搭便车，将学习他人知识所需的先前自身投入纳入模型。作者提出，这种吸收能力要求可减少纯搭便车，并在模型条件下提升集体知识生产。
+
+**为什么读：**为理解学术知识共享与自主研究投入的关系提供机制参照；论文主要是一般组织学习理论，学术界是适用情境之一，归交叉研究而不计入SoS核心。
+
+**限制：**仅读正式摘要与元数据，未审计完整模型和证明。结论依赖博弈设定，不是科研组织的因果效果检验，也不证明AI或任何开放科学政策的实际效果；未复现。
+
+标签：科研生产 / 科研制度与资源 / 知识演化
+
+<details>
+<summary>核验记录 · 2026-12-08 · 摘要</summary>
+
+INFORMS原始页面可读记录确认四位作者、2026-03-13在线及72(11):9524–9544；Crossref登记交叉核对卷期与身份。直接出版社HTTP403，未宣称已获取全文。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)：官方出版记录确认在线日、卷期、DOI与作者。
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)：完整摘要给出一般知识生产博弈与学术共享适用情境；非专门科研实证。
+- [metadata](https://api.crossref.org/works/10.1287/mnsc.2024.06471)：出版社登记核对四位作者和2026年11月卷期。
 
 </details>
