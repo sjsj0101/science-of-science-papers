@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -21,6 +21,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 10. [Giving AI a seat at the peer review table](#drosatos-2026-ai-reviewer-four)（2026）
 11. [A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research](#gupta-2023-manuscript-peer-review)（2023）
 12. [Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework](#sridhar-2025-empathy-peer-review)（2025）
+13. [Enhancing academic peer review through AI-human hybrid workflows](#abousifein-2026-hybrid-peer-review)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -378,5 +379,35 @@ Shrihari Sridhar
 
 - [publication](https://journals.sagepub.com/doi/10.1177/00222429241312127)：出版商页面标题、文章类型、作者、卷期与首次在线日期。
 - [content](https://journals.sagepub.com/doi/10.1177/00222429241312127)：可读正文的引言、Developing the Stages of Constructive Feedback及阶段概述；仅选段阅读。
+
+</details>
+
+<a id="abousifein-2026-hybrid-peer-review"></a>
+
+## Enhancing academic peer review through AI-human hybrid workflows
+
+**2026 · npj Digital Medicine · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Marfy Abousifein; Adam G. Dunn; Joseph Kvedar
+
+[论文](https://www.nature.com/articles/s41746-026-03489-2) · [正式来源](https://www.nature.com/articles/s41746-026-03489-2)
+
+比较21篇生物医学稿件的人工评审与两种AI评审，按意见主题分析各自关注点和遗漏。作者观察到技术检查与情境判断的互补性，提出以AI辅助人工评审的方向。
+
+**为什么读：**直接研究科研评价中的人机分工，可与随机评审干预研究对读，区分意见覆盖和最终评审质量。
+
+**限制：**探索性小样本；人工评审针对早期稿，AI读取发表稿，比较条件不对等。未系统评估幻觉，也未证明提高发表质量或节省时间。仅读正文方法和讨论等选段，未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-10 · 部分正文 / 图表</summary>
+
+官方Brief Communication及PDF确认身份；这是2026-12-06提前公开的已接收Article in Press，仍待最终VoR。两位作者任该刊主编/副主编，按官方利益声明保留。读取PDF第1–3页方法和限制；未审计补充材料。
+
+- [publication](https://www.nature.com/articles/s41746-026-03489-2)：官方书目、发表日、文章类型、早期版本和利益声明；直接HTML200。
+- [content](https://www.nature.com/articles/s41746-026-03489-2_reference.pdf)：正式出版社Article in Press PDF第1–3页：研究样本、稿件版本差异及未验证的效果边界。
 
 </details>

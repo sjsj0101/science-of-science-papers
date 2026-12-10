@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -22,6 +22,7 @@
 11. [Submission caps aren’t enough to tackle AI slop](#choi-2026-submission-caps)（2026）
 12. [Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora](#schneider-2026-agentic-paper)（2026）
 13. [Agentic publications: redesigning scientific publishing in the age of thinking large language models](#pugliese-2026-agentic-publications)（2026）
+14. [LLM-assisted writing deserves empirical evaluation](#feng-2026-writing-empirical-evaluation)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -414,5 +415,35 @@ Emerald原始出版页可读索引与出版社Crossref登记核对四位作者�
 - [publication](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)：官方出版页可读记录确认作者、文章类型、在线日、卷期和DOI。
 - [content](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)：摘要、架构说明和第3.5节演示范围选段；未读全部方法或运行演示。
 - [metadata](https://api.crossref.org/works/10.1108/JD-07-2025-0207)：出版社登记交叉核对在线日与卷期日，区分两者。
+
+</details>
+
+<a id="feng-2026-writing-empirical-evaluation"></a>
+
+## LLM-assisted writing deserves empirical evaluation
+
+**2026 · npj Digital Medicine · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Xuan Zhong Feng; Yi Lin; Yiye Zhang; Chunhua Weng; Yifan Peng
+
+[论文](https://www.nature.com/articles/s41746-026-03556-8) · [正式来源](https://www.nature.com/articles/s41746-026-03556-8)
+
+以健康信息学论文为样本，用基于改写文本训练的分类器识别可能的LLM写作辅助，比较语义、参考文献、作者分布和传播指标。作者主张评价学术质量与责任，而非仅检测工具使用。
+
+**为什么读：**直接连接AI辅助写作、科学传播及参与机会；提供观察性描述与评价框架。
+
+**限制：**官方类型为Comment，含观察性分析；AI使用由分类器推断，并非核实的采用记录。组间差异不能证明写作辅助提高质量、机会公平或引用影响。仅读正文选段，未审计外链方法和分类器性能，未复现。
+
+标签：AI 与科研 / 学术传播 / 科学文献 / 机会与不平等 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-10 · 部分正文 / 图表</summary>
+
+官方页面确认五位作者、Comment、9卷文章1006和2026-12-08最终版。读取研究分组说明、语义/引用/参与及局限相关正文；外链方法材料仅确认存在，未执行。
+
+- [publication](https://www.nature.com/articles/s41746-026-03556-8)：官方文章页确认Comment类型、作者、DOI及最终版日期。
+- [content](https://www.nature.com/articles/s41746-026-03556-8)：读取Introduction、分组比较与结论选段；分类器代理测量与观察性边界明确。
 
 </details>

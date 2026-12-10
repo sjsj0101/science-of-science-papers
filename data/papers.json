@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-10",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -163,7 +163,8 @@
         "asai-2026-openscholar",
         "choi-2026-submission-caps",
         "schneider-2026-agentic-paper",
-        "pugliese-2026-agentic-publications"
+        "pugliese-2026-agentic-publications",
+        "feng-2026-writing-empirical-evaluation"
       ]
     },
     {
@@ -182,7 +183,8 @@
         "sun-2026-criticism-obligation",
         "drosatos-2026-ai-reviewer-four",
         "gupta-2023-manuscript-peer-review",
-        "sridhar-2025-empathy-peer-review"
+        "sridhar-2025-empathy-peer-review",
+        "abousifein-2026-hybrid-peer-review"
       ]
     },
     {
@@ -2831,6 +2833,99 @@
           "note_zh": "出版社登记核对四位作者和2026年11月卷期。"
         }
       ]
+    },
+    {
+      "id": "abousifein-2026-hybrid-peer-review",
+      "collection": "ai-core",
+      "title": "Enhancing academic peer review through AI-human hybrid workflows",
+      "authors": [
+        "Marfy Abousifein",
+        "Adam G. Dunn",
+        "Joseph Kvedar"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1038/s41746-026-03489-2",
+      "url": "https://www.nature.com/articles/s41746-026-03489-2",
+      "official_url": "https://www.nature.com/articles/s41746-026-03489-2",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability"
+      ],
+      "summary_zh": "比较21篇生物医学稿件的人工评审与两种AI评审，按意见主题分析各自关注点和遗漏。作者观察到技术检查与情境判断的互补性，提出以AI辅助人工评审的方向。",
+      "relevance_zh": "直接研究科研评价中的人机分工，可与随机评审干预研究对读，区分意见覆盖和最终评审质量。",
+      "limitations_zh": "探索性小样本；人工评审针对早期稿，AI读取发表稿，比较条件不对等。未系统评估幻觉，也未证明提高发表质量或节省时间。仅读正文方法和讨论等选段，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-10",
+      "publication_dates": {
+        "online_date": "2026-12-06"
+      },
+      "verification_note_zh": "官方Brief Communication及PDF确认身份；这是2026-12-06提前公开的已接收Article in Press，仍待最终VoR。两位作者任该刊主编/副主编，按官方利益声明保留。读取PDF第1–3页方法和限制；未审计补充材料。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41746-026-03489-2",
+          "role": "publication",
+          "note_zh": "官方书目、发表日、文章类型、早期版本和利益声明；直接HTML200。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41746-026-03489-2_reference.pdf",
+          "role": "content",
+          "note_zh": "正式出版社Article in Press PDF第1–3页：研究样本、稿件版本差异及未验证的效果边界。"
+        }
+      ]
+    },
+    {
+      "id": "feng-2026-writing-empirical-evaluation",
+      "collection": "ai-core",
+      "title": "LLM-assisted writing deserves empirical evaluation",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Yi Lin",
+        "Yiye Zhang",
+        "Chunhua Weng",
+        "Yifan Peng"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1038/s41746-026-03556-8",
+      "url": "https://www.nature.com/articles/s41746-026-03556-8",
+      "official_url": "https://www.nature.com/articles/s41746-026-03556-8",
+      "tags": [
+        "ai-science",
+        "scholarly-communication",
+        "scientific-literature",
+        "inequality",
+        "methods"
+      ],
+      "summary_zh": "以健康信息学论文为样本，用基于改写文本训练的分类器识别可能的LLM写作辅助，比较语义、参考文献、作者分布和传播指标。作者主张评价学术质量与责任，而非仅检测工具使用。",
+      "relevance_zh": "直接连接AI辅助写作、科学传播及参与机会；提供观察性描述与评价框架。",
+      "limitations_zh": "官方类型为Comment，含观察性分析；AI使用由分类器推断，并非核实的采用记录。组间差异不能证明写作辅助提高质量、机会公平或引用影响。仅读正文选段，未审计外链方法和分类器性能，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-10",
+      "publication_dates": {
+        "online_date": "2026-12-08",
+        "issue_year": 2026
+      },
+      "verification_note_zh": "官方页面确认五位作者、Comment、9卷文章1006和2026-12-08最终版。读取研究分组说明、语义/引用/参与及局限相关正文；外链方法材料仅确认存在，未执行。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41746-026-03556-8",
+          "role": "publication",
+          "note_zh": "官方文章页确认Comment类型、作者、DOI及最终版日期。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41746-026-03556-8",
+          "role": "content",
+          "note_zh": "读取Introduction、分组比较与结论选段；分类器代理测量与观察性边界明确。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -2957,6 +3052,14 @@
         "denrell-2026-absorptive-capacity"
       ],
       "scope_zh": "从EDITH命中补入知识共享与吸收能力的理论研究，作为科研制度的交叉背景，不计入SoS核心或AI效果证据。"
+    },
+    {
+      "checked_on": "2026-12-10",
+      "added_ids": [
+        "abousifein-2026-hybrid-peer-review",
+        "feng-2026-writing-empirical-evaluation"
+      ],
+      "scope_zh": "补入AI同行评议探索研究与LLM写作Comment，均属AI核心；明确早期接收版、比较条件和观察性限制。"
     }
   ]
 }
