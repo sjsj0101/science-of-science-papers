@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -20,6 +20,7 @@
 9. [Institutional Ties and Publications in Top Accounting Journals](#whited-2025-institutional-ties)（2025）
 10. [Stars and Brokers: Knowledge Spillovers Among Medical Scientists](#mohnen-2022-stars-brokers)（2022）
 11. [The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](#denrell-2026-absorptive-capacity)（2026）
+12. [Scientific discovery in the age of AI and supercomputing](#bianchini-2026-ai-supercomputing)（2026）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -350,5 +351,35 @@ INFORMS原始页面可读记录确认四位作者、2026-03-13在线及72(11):95
 - [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)：官方出版记录确认在线日、卷期、DOI与作者。
 - [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)：完整摘要给出一般知识生产博弈与学术共享适用情境；非专门科研实证。
 - [metadata](https://api.crossref.org/works/10.1287/mnsc.2024.06471)：出版社登记核对四位作者和2026年11月卷期。
+
+</details>
+
+<a id="bianchini-2026-ai-supercomputing"></a>
+
+## Scientific discovery in the age of AI and supercomputing
+
+**2026 · Scientific Reports · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Stefano Bianchini; Aldo Geuna; Fazliddin Shermatov
+
+[论文](https://www.nature.com/articles/s41598-026-63438-7) · [正式来源](https://www.nature.com/articles/s41598-026-63438-7)
+
+结合论文元数据、致谢中的高性能计算线索与国家算力资料，比较AI和超算使用与新颖性、引用影响的关联。作者报告二者共同使用与前沿成果相关，同时讨论算力和科研机会的集中。
+
+**为什么读：**把AI科研产出与计算基础设施、资源分布联系起来，可用于研究科研机会和制度条件。
+
+**限制：**观察性比较不能识别AI或算力的因果效果；强研究者和机构可能更早采用。关键词和致谢会漏检，新术语与高引用只是新颖性和影响的代理指标，联合使用组估计较不精确。仅读正文选段，未审核全部补充材料或复现。
+
+标签：AI 与科研 / 科研生产 / 创新 / 机会与不平等 / 科研制度与资源 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-13 · 部分正文 / 图表</summary>
+
+官方文章页确认三位作者、Article、16卷文章33935、DOI及2026-07-25发表。读取结果、讨论及方法选段；不把统计关联改写为发现能力的因果提升。
+
+- [publication](https://www.nature.com/articles/s41598-026-63438-7)：官方文章元数据确认正式发表身份。
+- [content](https://www.nature.com/articles/s41598-026-63438-7)：读取AI/HPC识别、结果、讨论局限和方法选段；补充材料未完整审阅。
 
 </details>
