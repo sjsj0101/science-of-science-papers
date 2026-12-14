@@ -403,11 +403,12 @@ Marfy Abousifein; Adam G. Dunn; Joseph Kvedar
 标签：AI 与科研 / 同行评议 / 科研可靠性
 
 <details>
-<summary>核验记录 · 2026-12-10 · 部分正文 / 图表</summary>
+<summary>核验记录 · 2026-12-14 · 部分正文 / 图表</summary>
 
-官方Brief Communication及PDF确认身份；这是2026-12-06提前公开的已接收Article in Press，仍待最终VoR。两位作者任该刊主编/副主编，按官方利益声明保留。读取PDF第1–3页方法和限制；未审计补充材料。
+2026-12-14官方页面核验Brief Communication、9卷文章1000及2026-12-07最终VoR；2026-12-06首次公开日保持。复核HTML方法、讨论和利益声明：人工与AI评审对应不同稿件版本，两位作者任该刊主编/副主编，研究结论边界保持。未审计全部补充材料或复现。
 
-- [publication](https://www.nature.com/articles/s41746-026-03489-2)：官方书目、发表日、文章类型、早期版本和利益声明；直接HTML200。
-- [content](https://www.nature.com/articles/s41746-026-03489-2_reference.pdf)：正式出版社Article in Press PDF第1–3页：研究样本、稿件版本差异及未验证的效果边界。
+- [publication](https://www.nature.com/articles/s41746-026-03489-2)：官方书目、文章编号、2026-12-07最终版本及利益声明；直接HTML200。
+- [content](https://www.nature.com/articles/s41746-026-03489-2_reference.pdf)：2026-12-10曾读取的出版社Article in Press PDF第1–3页，仅作为历史内容阅读记录，当前版本以官方HTML为准。
+- [content](https://www.nature.com/articles/s41746-026-03489-2)：2026-12-14复核最终版本HTML方法、讨论与利益声明；原小样本和稿件版本不对等限制仍成立。
 
 </details>

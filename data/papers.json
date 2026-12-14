@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-14",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -2861,21 +2861,28 @@
       "relevance_zh": "直接研究科研评价中的人机分工，可与随机评审干预研究对读，区分意见覆盖和最终评审质量。",
       "limitations_zh": "探索性小样本；人工评审针对早期稿，AI读取发表稿，比较条件不对等。未系统评估幻觉，也未证明提高发表质量或节省时间。仅读正文方法和讨论等选段，未复现。",
       "evidence_level": "selected-full-text",
-      "verified_on": "2026-12-10",
+      "verified_on": "2026-12-14",
       "publication_dates": {
-        "online_date": "2026-12-06"
+        "online_date": "2026-12-06",
+        "version_of_record": "2026-12-07",
+        "issue_year": 2026
       },
-      "verification_note_zh": "官方Brief Communication及PDF确认身份；这是2026-12-06提前公开的已接收Article in Press，仍待最终VoR。两位作者任该刊主编/副主编，按官方利益声明保留。读取PDF第1–3页方法和限制；未审计补充材料。",
+      "verification_note_zh": "2026-12-14官方页面核验Brief Communication、9卷文章1000及2026-12-07最终VoR；2026-12-06首次公开日保持。复核HTML方法、讨论和利益声明：人工与AI评审对应不同稿件版本，两位作者任该刊主编/副主编，研究结论边界保持。未审计全部补充材料或复现。",
       "sources": [
         {
           "url": "https://www.nature.com/articles/s41746-026-03489-2",
           "role": "publication",
-          "note_zh": "官方书目、发表日、文章类型、早期版本和利益声明；直接HTML200。"
+          "note_zh": "官方书目、文章编号、2026-12-07最终版本及利益声明；直接HTML200。"
         },
         {
           "url": "https://www.nature.com/articles/s41746-026-03489-2_reference.pdf",
           "role": "content",
-          "note_zh": "正式出版社Article in Press PDF第1–3页：研究样本、稿件版本差异及未验证的效果边界。"
+          "note_zh": "2026-12-10曾读取的出版社Article in Press PDF第1–3页，仅作为历史内容阅读记录，当前版本以官方HTML为准。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41746-026-03489-2",
+          "role": "content",
+          "note_zh": "2026-12-14复核最终版本HTML方法、讨论与利益声明；原小样本和稿件版本不对等限制仍成立。"
         }
       ]
     },
@@ -3116,6 +3123,14 @@
         "bianchini-2026-ai-supercomputing"
       ],
       "scope_zh": "补入AI与高性能计算、科学创新及资源集中之间的观察性研究；不声称因果或全覆盖。"
+    },
+    {
+      "checked_on": "2026-12-14",
+      "added_ids": [],
+      "corrected_ids": [
+        "abousifein-2026-hybrid-peer-review"
+      ],
+      "scope_zh": "更正AI人机同行评议研究最终版本日期与文章编号，原研究数量与方法边界保持。"
     }
   ]
 }
