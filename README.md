@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**60 篇论文 · 6 个研究主题 · 中文导读**
+**61 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-14**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-15**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 60 |
-| SoS 核心（AI 与科研 / 经典与制度） | 48（24 / 24） |
+| 收录论文 | 61 |
+| SoS 核心（AI 与科研 / 经典与制度） | 49（25 / 24） |
 | 交叉研究 / 技术背景 | 8 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -56,7 +56,7 @@
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 4 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 13 | [主题页](topics/peer-review-and-reliability.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 14 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -155,6 +155,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2023 · Journal of Marketing Research<br>观点 / 评论 | <a id="gupta-2023-manuscript-peer-review"></a>[A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research](https://journals.sagepub.com/doi/10.1177/00222437231188507)<br>[解读与来源](topics/peer-review-and-reliability.md#gupta-2023-manuscript-peer-review) | 直接讨论科研评价制度，归入SoS经典与制度；可作为比较AI辅助评议的背景。 | SoS 核心 · 经典与科研制度 |
 | 2025 · Journal of Marketing<br>观点 / 评论 | <a id="sridhar-2025-empathy-peer-review"></a>[Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework](https://journals.sagepub.com/doi/10.1177/00222429241312127)<br>[解读与来源](topics/peer-review-and-reliability.md#sridhar-2025-empathy-peer-review) | 直接讨论科研评价、评审培训与制度实践，作为SoS基础材料，也为研究AI辅助评议提供人类流程背景。 | SoS 核心 · 经典与科研制度 |
 | 2026 · npj Digital Medicine<br>期刊研究 | <a id="abousifein-2026-hybrid-peer-review"></a>[Enhancing academic peer review through AI-human hybrid workflows](https://www.nature.com/articles/s41746-026-03489-2)<br>[解读与来源](topics/peer-review-and-reliability.md#abousifein-2026-hybrid-peer-review) | 直接研究科研评价中的人机分工，可与随机评审干预研究对读，区分意见覆盖和最终评审质量。 | SoS 核心 · AI 与科研 |
+| 2026 · Journal of Mammalogy<br>观点 / 评论 | <a id="barnas-2026-ecology-ai-peer-review"></a>[Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)<br>[解读与来源](topics/peer-review-and-reliability.md#barnas-2026-ecology-ai-peer-review) | 直接讨论AI如何改变同行评议、专业技能训练和科研责任，属于AI与科研制度主线。 | SoS 核心 · AI 与科研 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -183,7 +184,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 24 |
+| SoS 核心 · AI 与科研 | 25 |
 | SoS 核心 · 经典与科研制度 | 24 |
 | 元研究、理论与治理 | 8 |
 | 技术背景与案例 | 4 |
@@ -193,9 +194,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 3 篇、期刊研究 43 篇、观点 / 评论 11 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 3 篇、期刊研究 43 篇、观点 / 评论 12 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 15 篇、部分正文 / 图表 45 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 15 篇、部分正文 / 图表 46 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -184,7 +184,8 @@
         "drosatos-2026-ai-reviewer-four",
         "gupta-2023-manuscript-peer-review",
         "sridhar-2025-empathy-peer-review",
-        "abousifein-2026-hybrid-peer-review"
+        "abousifein-2026-hybrid-peer-review",
+        "barnas-2026-ecology-ai-peer-review"
       ]
     },
     {
@@ -2982,6 +2983,52 @@
           "note_zh": "读取AI/HPC识别、结果、讨论局限和方法选段；补充材料未完整审阅。"
         }
       ]
+    },
+    {
+      "id": "barnas-2026-ecology-ai-peer-review",
+      "collection": "ai-core",
+      "title": "Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence",
+      "authors": [
+        "Andrew F Barnas",
+        "Marissa A Dyck",
+        "Jason T Fisher"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Journal of Mammalogy",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1093/jmammal/gyag109",
+      "url": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849",
+      "official_url": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "institutions"
+      ],
+      "summary_zh": "从野生动物生态学出发，讨论AI辅助审稿的效率、偏差和人才培养取舍。作者主张保留人的实质判断，对AI指出的问题进行核实，并由期刊明确使用规则。",
+      "relevance_zh": "直接讨论AI如何改变同行评议、专业技能训练和科研责任，属于AI与科研制度主线。",
+      "limitations_zh": "规范性观点与既有案例讨论，未提供证明AI审稿改善或损害科研质量的新因果实验；生态学情境的建议不能直接推广到所有学科。读取正文选段，未复现或逐项核验所引研究。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-15",
+      "publication_dates": {
+        "published_online": "2026-12-11",
+        "accepted": "2026-10-29"
+      },
+      "verification_note_zh": "官方Oxford页面确认三位作者、DOI、2026-12-11在线发表及gyag109。页面标Journal Article；本目录按规范论证内容归为perspective，不将其描述为实证研究。读取收益、成本、建议与利益声明选段；直连403但浏览工具可读。",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849",
+          "role": "publication",
+          "note_zh": "官方文章页与日期记录确认正式发表身份。"
+        },
+        {
+          "url": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849",
+          "role": "content",
+          "note_zh": "读取Potential benefits/costs与Recommendations等正文选段，区分规范建议和实证证据。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -3131,6 +3178,13 @@
         "abousifein-2026-hybrid-peer-review"
       ],
       "scope_zh": "更正AI人机同行评议研究最终版本日期与文章编号，原研究数量与方法边界保持。"
+    },
+    {
+      "checked_on": "2026-12-15",
+      "added_ids": [
+        "barnas-2026-ecology-ai-peer-review"
+      ],
+      "scope_zh": "新增生态学AI同行评议观点1篇，明确规范建议而非效果实验。"
     }
   ]
 }

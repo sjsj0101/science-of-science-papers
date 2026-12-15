@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -22,6 +22,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 11. [A Manuscript’s Journey Through Peer Review: Insights from Almost 3,000 Editorial Decisions at the Journal of Marketing Research](#gupta-2023-manuscript-peer-review)（2023）
 12. [Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework](#sridhar-2025-empathy-peer-review)（2025）
 13. [Enhancing academic peer review through AI-human hybrid workflows](#abousifein-2026-hybrid-peer-review)（2026）
+14. [Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence](#barnas-2026-ecology-ai-peer-review)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -410,5 +411,35 @@ Marfy Abousifein; Adam G. Dunn; Joseph Kvedar
 - [publication](https://www.nature.com/articles/s41746-026-03489-2)：官方书目、文章编号、2026-12-07最终版本及利益声明；直接HTML200。
 - [content](https://www.nature.com/articles/s41746-026-03489-2_reference.pdf)：2026-12-10曾读取的出版社Article in Press PDF第1–3页，仅作为历史内容阅读记录，当前版本以官方HTML为准。
 - [content](https://www.nature.com/articles/s41746-026-03489-2)：2026-12-14复核最终版本HTML方法、讨论与利益声明；原小样本和稿件版本不对等限制仍成立。
+
+</details>
+
+<a id="barnas-2026-ecology-ai-peer-review"></a>
+
+## Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence
+
+**2026 · Journal of Mammalogy · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Andrew F Barnas; Marissa A Dyck; Jason T Fisher
+
+[论文](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849) · [正式来源](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)
+
+从野生动物生态学出发，讨论AI辅助审稿的效率、偏差和人才培养取舍。作者主张保留人的实质判断，对AI指出的问题进行核实，并由期刊明确使用规则。
+
+**为什么读：**直接讨论AI如何改变同行评议、专业技能训练和科研责任，属于AI与科研制度主线。
+
+**限制：**规范性观点与既有案例讨论，未提供证明AI审稿改善或损害科研质量的新因果实验；生态学情境的建议不能直接推广到所有学科。读取正文选段，未复现或逐项核验所引研究。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-15 · 部分正文 / 图表</summary>
+
+官方Oxford页面确认三位作者、DOI、2026-12-11在线发表及gyag109。页面标Journal Article；本目录按规范论证内容归为perspective，不将其描述为实证研究。读取收益、成本、建议与利益声明选段；直连403但浏览工具可读。
+
+- [publication](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)：官方文章页与日期记录确认正式发表身份。
+- [content](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)：读取Potential benefits/costs与Recommendations等正文选段，区分规范建议和实证证据。
 
 </details>
