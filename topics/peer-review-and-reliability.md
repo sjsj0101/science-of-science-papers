@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 15 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -23,6 +23,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 12. [Constructive Peer Review Made Practical: A Guide to the EMPATHY Framework](#sridhar-2025-empathy-peer-review)（2025）
 13. [Enhancing academic peer review through AI-human hybrid workflows](#abousifein-2026-hybrid-peer-review)（2026）
 14. [Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence](#barnas-2026-ecology-ai-peer-review)（2026）
+15. [The evolution and governance of AI in peer review](#chen-2026-ai-peer-review-governance)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -441,5 +442,36 @@ Andrew F Barnas; Marissa A Dyck; Jason T Fisher
 
 - [publication](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)：官方文章页与日期记录确认正式发表身份。
 - [content](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag109/9221849)：读取Potential benefits/costs与Recommendations等正文选段，区分规范建议和实证证据。
+
+</details>
+
+<a id="chen-2026-ai-peer-review-governance"></a>
+
+## The evolution and governance of AI in peer review
+
+**2026 · Data Science and Informetrics · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Shiji Chen; Zeru Wang; Yunlong Yu
+
+[论文](https://www.sciencedirect.com/science/article/pii/S2694610626000469) · [正式来源](https://www.sciencedirect.com/science/article/pii/S2694610626000469)
+
+从技术能力、评议流程和AI承担的角色梳理同行评议变化，区分流程自动化、评语分析与决策支持、自动生成评议等阶段。作者讨论各阶段的公平、解释偏差与责任问题，提出由专家主导、可追溯且可核查的人机协作。
+
+**为什么读：**直接讨论AI如何改变科研评价中的分工与治理，补充同行评议制度主题。
+
+**限制：**仅核读官方摘要；这是概念梳理与规范性建议，不能解释为已验证的治理效果或审稿质量提升。未核读具体方法、完整论证及参考文献，未复现。
+
+标签：AI 与科研 / 同行评议 / 科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-16 · 摘要</summary>
+
+ScienceDirect原始出版页面的可读索引及KeAi出版商近期文章页确认作者、2026年12月、6(3)与100065。原刊标Research Article；本目录按摘要中的概念与规范论述归perspective。ScienceDirect直连403，正文未取得；编辑委员会负责同行评审。未猜填精确发表日。
+
+- [publication](https://www.sciencedirect.com/science/article/pii/S2694610626000469)：原始出版页面可读索引确认题名、作者、卷期、文章号和DOI；直连403。
+- [metadata](https://www.keaipublishing.com/en/journals/data-science-and-informetrics/recent-articles/)：出版商近期文章页交叉确认作者和2026年12月归档。
+- [content](https://www.sciencedirect.com/science/article/pii/S2694610626000469)：只读取原始出版页面索引中的摘要，未取得全文。
 
 </details>

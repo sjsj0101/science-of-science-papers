@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-16",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -185,7 +185,8 @@
         "gupta-2023-manuscript-peer-review",
         "sridhar-2025-empathy-peer-review",
         "abousifein-2026-hybrid-peer-review",
-        "barnas-2026-ecology-ai-peer-review"
+        "barnas-2026-ecology-ai-peer-review",
+        "chen-2026-ai-peer-review-governance"
       ]
     },
     {
@@ -3029,6 +3030,53 @@
           "note_zh": "读取Potential benefits/costs与Recommendations等正文选段，区分规范建议和实证证据。"
         }
       ]
+    },
+    {
+      "id": "chen-2026-ai-peer-review-governance",
+      "collection": "ai-core",
+      "title": "The evolution and governance of AI in peer review",
+      "authors": [
+        "Shiji Chen",
+        "Zeru Wang",
+        "Yunlong Yu"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Data Science and Informetrics",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1016/j.dsim.2026.100065",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2694610626000469",
+      "official_url": "https://www.sciencedirect.com/science/article/pii/S2694610626000469",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "institutions",
+        "reliability"
+      ],
+      "summary_zh": "从技术能力、评议流程和AI承担的角色梳理同行评议变化，区分流程自动化、评语分析与决策支持、自动生成评议等阶段。作者讨论各阶段的公平、解释偏差与责任问题，提出由专家主导、可追溯且可核查的人机协作。",
+      "relevance_zh": "直接讨论AI如何改变科研评价中的分工与治理，补充同行评议制度主题。",
+      "limitations_zh": "仅核读官方摘要；这是概念梳理与规范性建议，不能解释为已验证的治理效果或审稿质量提升。未核读具体方法、完整论证及参考文献，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-16",
+      "verification_note_zh": "ScienceDirect原始出版页面的可读索引及KeAi出版商近期文章页确认作者、2026年12月、6(3)与100065。原刊标Research Article；本目录按摘要中的概念与规范论述归perspective。ScienceDirect直连403，正文未取得；编辑委员会负责同行评审。未猜填精确发表日。",
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2694610626000469",
+          "role": "publication",
+          "note_zh": "原始出版页面可读索引确认题名、作者、卷期、文章号和DOI；直连403。"
+        },
+        {
+          "url": "https://www.keaipublishing.com/en/journals/data-science-and-informetrics/recent-articles/",
+          "role": "metadata",
+          "note_zh": "出版商近期文章页交叉确认作者和2026年12月归档。"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2694610626000469",
+          "role": "content",
+          "note_zh": "只读取原始出版页面索引中的摘要，未取得全文。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -3185,6 +3233,13 @@
         "barnas-2026-ecology-ai-peer-review"
       ],
       "scope_zh": "新增生态学AI同行评议观点1篇，明确规范建议而非效果实验。"
+    },
+    {
+      "checked_on": "2026-12-16",
+      "added_ids": [
+        "chen-2026-ai-peer-review-governance"
+      ],
+      "scope_zh": "新增AI同行评议治理概念观点1篇；只读官方摘要，不视为治理效果实证。"
     }
   ]
 }
