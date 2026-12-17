@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 15 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 16 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -24,6 +24,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 13. [Enhancing academic peer review through AI-human hybrid workflows](#abousifein-2026-hybrid-peer-review)（2026）
 14. [Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence](#barnas-2026-ecology-ai-peer-review)（2026）
 15. [The evolution and governance of AI in peer review](#chen-2026-ai-peer-review-governance)（2026）
+16. [PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](#tu-2026-paperaudit)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -473,5 +474,35 @@ ScienceDirect原始出版页面的可读索引及KeAi出版商近期文章页确
 - [publication](https://www.sciencedirect.com/science/article/pii/S2694610626000469)：原始出版页面可读索引确认题名、作者、卷期、文章号和DOI；直连403。
 - [metadata](https://www.keaipublishing.com/en/journals/data-science-and-informetrics/recent-articles/)：出版商近期文章页交叉确认作者和2026年12月归档。
 - [content](https://www.sciencedirect.com/science/article/pii/S2694610626000469)：只读取原始出版页面索引中的摘要，未取得全文。
+
+</details>
+
+<a id="tu-2026-paperaudit"></a>
+
+## PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Songjun Tu; Yiwen Ma; Jiahao Lin; Qichao Zhang; Xiangyuan Lan; Junfeng Li; Nan Xu; Linjing Li; Dongbin Zhao
+
+[论文](https://aclanthology.org/2026.emnlp-main.474/) · [正式来源](https://aclanthology.org/2026.emnlp-main.474/) · [代码](https://github.com/TU2021/PaperAudit)
+
+在科研论文中构造可追踪的错误，评估模型能否定位文档级问题，并把错误证据用于生成评议。将流畅评论与真实发现问题分开，提供错误检测和自动评议的研究基准。
+
+**为什么读：**直接研究AI参与科研质量评价时的能力与局限，适合同行评议可靠性主题。
+
+**限制：**主要基于英文AI/ML论文和人工控制的合成错误；不能代表所有学科或自然错误。真实错误转移研究的标注也不完整；提示与评测设置固定。只读部分正文与限制，未复现，不能据此替代人类评审。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-17 · 部分正文 / 图表</summary>
+
+ACL Anthology正式EMNLP2026主会记录与PDF确认题名、9位作者、页10874–10912和DOI。网页作者字段写Junfeng. Li，正式PDF为Junfeng Li，按PDF保留。读取摘要、数据构建说明及PDF第10页限制/伦理段落，未通读全部实验和附录。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.474/)：正式ACL Anthology主会proceedings，2026年10月。
+- [content](https://aclanthology.org/2026.emnlp-main.474.pdf)：PDF首页作者、数据构建和第10页限制/伦理说明；未核验所有图表及附录。
 
 </details>

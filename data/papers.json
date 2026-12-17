@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -186,7 +186,8 @@
         "sridhar-2025-empathy-peer-review",
         "abousifein-2026-hybrid-peer-review",
         "barnas-2026-ecology-ai-peer-review",
-        "chen-2026-ai-peer-review-governance"
+        "chen-2026-ai-peer-review-governance",
+        "tu-2026-paperaudit"
       ]
     },
     {
@@ -3077,6 +3078,56 @@
           "note_zh": "只读取原始出版页面索引中的摘要，未取得全文。"
         }
       ]
+    },
+    {
+      "id": "tu-2026-paperaudit",
+      "collection": "ai-core",
+      "title": "PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review",
+      "authors": [
+        "Songjun Tu",
+        "Yiwen Ma",
+        "Jiahao Lin",
+        "Qichao Zhang",
+        "Xiangyuan Lan",
+        "Junfeng Li",
+        "Nan Xu",
+        "Linjing Li",
+        "Dongbin Zhao"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "doi": "10.18653/2026.emnlp-main.474",
+      "url": "https://aclanthology.org/2026.emnlp-main.474/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.474/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "在科研论文中构造可追踪的错误，评估模型能否定位文档级问题，并把错误证据用于生成评议。将流畅评论与真实发现问题分开，提供错误检测和自动评议的研究基准。",
+      "relevance_zh": "直接研究AI参与科研质量评价时的能力与局限，适合同行评议可靠性主题。",
+      "limitations_zh": "主要基于英文AI/ML论文和人工控制的合成错误；不能代表所有学科或自然错误。真实错误转移研究的标注也不完整；提示与评测设置固定。只读部分正文与限制，未复现，不能据此替代人类评审。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-17",
+      "verification_note_zh": "ACL Anthology正式EMNLP2026主会记录与PDF确认题名、9位作者、页10874–10912和DOI。网页作者字段写Junfeng. Li，正式PDF为Junfeng Li，按PDF保留。读取摘要、数据构建说明及PDF第10页限制/伦理段落，未通读全部实验和附录。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.474/",
+          "role": "publication",
+          "note_zh": "正式ACL Anthology主会proceedings，2026年10月。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.474.pdf",
+          "role": "content",
+          "note_zh": "PDF首页作者、数据构建和第10页限制/伦理说明；未核验所有图表及附录。"
+        }
+      ],
+      "code_url": "https://github.com/TU2021/PaperAudit"
     }
   ],
   "incremental_updates": [
@@ -3240,6 +3291,13 @@
         "chen-2026-ai-peer-review-governance"
       ],
       "scope_zh": "新增AI同行评议治理概念观点1篇；只读官方摘要，不视为治理效果实证。"
+    },
+    {
+      "checked_on": "2026-12-17",
+      "added_ids": [
+        "tu-2026-paperaudit"
+      ],
+      "scope_zh": "新增PaperAudit-Bench正式主会研究1篇，注明合成错误、学科与评测限制。"
     }
   ]
 }
