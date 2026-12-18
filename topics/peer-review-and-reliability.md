@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 16 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 17 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -25,6 +25,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 14. [Why we should not replace peers in peer review of wildlife ecology papers with artificial intelligence](#barnas-2026-ecology-ai-peer-review)（2026）
 15. [The evolution and governance of AI in peer review](#chen-2026-ai-peer-review-governance)（2026）
 16. [PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](#tu-2026-paperaudit)（2026）
+17. [Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework](#dycke-2026-faulty-reasoning)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -504,5 +505,35 @@ ACL Anthology正式EMNLP2026主会记录与PDF确认题名、9位作者、页108
 
 - [publication](https://aclanthology.org/2026.emnlp-main.474/)：正式ACL Anthology主会proceedings，2026年10月。
 - [content](https://aclanthology.org/2026.emnlp-main.474.pdf)：PDF首页作者、数据构建和第10页限制/伦理说明；未核验所有图表及附录。
+
+</details>
+
+<a id="dycke-2026-faulty-reasoning"></a>
+
+## Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework
+
+**2026 · Transactions of the Association for Computational Linguistics · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Nils Dycke; Iryna Gurevych
+
+[论文](https://aclanthology.org/2026.tacl-1.22/) · [正式来源](https://aclanthology.org/2026.tacl-1.22/) · [代码](https://github.com/UKPLab/tacl2026-counter-review-logic)
+
+把论文原稿与刻意破坏结果、解释和主张之间逻辑关系的版本配对，比较自动审稿系统给出的评议。作者报告，在所测系统和论文中，引入逻辑缺陷后，生成的评议没有出现显著变化。
+
+**为什么读：**通过控制论文中哪一处推理发生变化，检验自动评审能否发现证据不足以支撑结论的情况。
+
+**限制：**设计依赖可提取的论证结构，并假定入选原文的研究逻辑基本成立。人工构造的缺陷无法代表所有自然错误，对其他学科和评审方式的适用性仍待检验。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-18 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 TACL 第 14 卷第 465–488 页、两位作者与 DOI。读取摘要、正式 PDF 第 3–5 页框架和第 12 页限制选段，未逐项复核实验或附录。
+
+- [publication](https://aclanthology.org/2026.tacl-1.22/)：TACL 正式期刊记录，2026 年第 14 卷。
+- [content](https://aclanthology.org/2026.tacl-1.22.pdf)：核读反事实评估流程、推理错误定义与适用范围。
 
 </details>

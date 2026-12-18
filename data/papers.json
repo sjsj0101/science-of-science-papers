@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -187,7 +187,8 @@
         "abousifein-2026-hybrid-peer-review",
         "barnas-2026-ecology-ai-peer-review",
         "chen-2026-ai-peer-review-governance",
-        "tu-2026-paperaudit"
+        "tu-2026-paperaudit",
+        "dycke-2026-faulty-reasoning"
       ]
     },
     {
@@ -3128,6 +3129,48 @@
         }
       ],
       "code_url": "https://github.com/TU2021/PaperAudit"
+    },
+    {
+      "id": "dycke-2026-faulty-reasoning",
+      "collection": "ai-core",
+      "title": "Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework",
+      "authors": [
+        "Nils Dycke",
+        "Iryna Gurevych"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1162/tacl.a.642",
+      "url": "https://aclanthology.org/2026.tacl-1.22/",
+      "official_url": "https://aclanthology.org/2026.tacl-1.22/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "把论文原稿与刻意破坏结果、解释和主张之间逻辑关系的版本配对，比较自动审稿系统给出的评议。作者报告，在所测系统和论文中，引入逻辑缺陷后，生成的评议没有出现显著变化。",
+      "relevance_zh": "通过控制论文中哪一处推理发生变化，检验自动评审能否发现证据不足以支撑结论的情况。",
+      "limitations_zh": "设计依赖可提取的论证结构，并假定入选原文的研究逻辑基本成立。人工构造的缺陷无法代表所有自然错误，对其他学科和评审方式的适用性仍待检验。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-18",
+      "verification_note_zh": "ACL Anthology 核对 TACL 第 14 卷第 465–488 页、两位作者与 DOI。读取摘要、正式 PDF 第 3–5 页框架和第 12 页限制选段，未逐项复核实验或附录。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.tacl-1.22/",
+          "role": "publication",
+          "note_zh": "TACL 正式期刊记录，2026 年第 14 卷。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.tacl-1.22.pdf",
+          "role": "content",
+          "note_zh": "核读反事实评估流程、推理错误定义与适用范围。"
+        }
+      ],
+      "code_url": "https://github.com/UKPLab/tacl2026-counter-review-logic"
     }
   ],
   "incremental_updates": [
@@ -3298,6 +3341,13 @@
         "tu-2026-paperaudit"
       ],
       "scope_zh": "新增PaperAudit-Bench正式主会研究1篇，注明合成错误、学科与评测限制。"
+    },
+    {
+      "checked_on": "2026-12-18",
+      "added_ids": [
+        "dycke-2026-faulty-reasoning"
+      ],
+      "scope_zh": "新增 TACL 自动审稿反事实评估，区分逻辑错误敏感性和评议生成。"
     }
   ]
 }
