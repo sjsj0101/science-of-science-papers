@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**64 篇论文 · 6 个研究主题 · 中文导读**
+**67 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-18**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-20**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 64 |
-| SoS 核心（AI 与科研 / 经典与制度） | 52（28 / 24） |
+| 收录论文 | 67 |
+| SoS 核心（AI 与科研 / 经典与制度） | 55（29 / 26） |
 | 交叉研究 / 技术背景 | 8 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -53,10 +53,10 @@
 | 主题 | 篇数 | 完整条目 |
 | --- | ---: | --- |
 | [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 7 | [主题页](topics/workflow-and-human-ai-roles.md) |
-| [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 4 | [主题页](topics/productivity-and-opportunity.md) |
+| [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 17 | [主题页](topics/peer-review-and-reliability.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 19 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -91,6 +91,7 @@ AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责�
 | 2025 · Science<br>政策分析（含实证） | <a id="kusumegi-2025-scientific-production-llms"></a>[Scientific production in the era of large language models](https://doi.org/10.1126/science.adw3000)<br>[解读与来源](topics/productivity-and-opportunity.md#kusumegi-2025-scientific-production-llms) | 连接 AI 写作、科研产量、语言门槛及评价信号，并提供重要方法争议案例。 | SoS 核心 · AI 与科研 |
 | 2026 · Proceedings of the National Academy of Sciences<br>期刊研究 | <a id="renault-2026-llm-production-timing-bias"></a>[Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics](https://doi.org/10.1073/pnas.2618638123)<br>[解读与来源](topics/productivity-and-opportunity.md#renault-2026-llm-production-timing-bias) | 为 AI 科研生产率文献提供直接的识别审计，应与Kusumegi等原文配对阅读。 | SoS 核心 · AI 与科研 |
 | 2025 · PNAS Nexus<br>期刊研究 | <a id="tang-2025-gender-disparities-generative-ai"></a>[Gender disparities in the impact of generative artificial intelligence: Evidence from academia](https://doi.org/10.1093/pnasnexus/pgae591)<br>[解读与来源](topics/productivity-and-opportunity.md#tang-2025-gender-disparities-generative-ai) | 直接考察生成式 AI 扩散与学术劳动中的机会及产出不平等。 | SoS 核心 · AI 与科研 |
+| 2022 · The Journal of Finance<br>期刊研究 | <a id="sherman-2022-finance-faculty"></a>[Female Representation in the Academic Finance Profession](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094)<br>[解读与来源](topics/productivity-and-opportunity.md#sherman-2022-finance-faculty) | 为研究学术职业发展提供制度背景，提醒读者分别考察发表数量、质量、合作网络与职位。 | SoS 核心 · 经典与科研制度 |
 
 <a id="innovation-and-knowledge-evolution"></a>
 
@@ -159,6 +160,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2026 · Data Science and Informetrics<br>观点 / 评论 | <a id="chen-2026-ai-peer-review-governance"></a>[The evolution and governance of AI in peer review](https://www.sciencedirect.com/science/article/pii/S2694610626000469)<br>[解读与来源](topics/peer-review-and-reliability.md#chen-2026-ai-peer-review-governance) | 直接讨论AI如何改变科研评价中的分工与治理，补充同行评议制度主题。 | SoS 核心 · AI 与科研 |
 | 2026 · EMNLP<br>会议论文 | <a id="tu-2026-paperaudit"></a>[PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](https://aclanthology.org/2026.emnlp-main.474/)<br>[解读与来源](topics/peer-review-and-reliability.md#tu-2026-paperaudit) | 直接研究AI参与科研质量评价时的能力与局限，适合同行评议可靠性主题。 | SoS 核心 · AI 与科研 |
 | 2026 · Transactions of the Association for Computational Linguistics<br>期刊研究 | <a id="dycke-2026-faulty-reasoning"></a>[Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework](https://aclanthology.org/2026.tacl-1.22/)<br>[解读与来源](topics/peer-review-and-reliability.md#dycke-2026-faulty-reasoning) | 通过控制论文中哪一处推理发生变化，检验自动评审能否发现证据不足以支撑结论的情况。 | SoS 核心 · AI 与科研 |
+| 2026 · Findings of EMNLP<br>会议论文 | <a id="hou-2026-review-diversity"></a>[Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](https://aclanthology.org/2026.findings-emnlp.1035/)<br>[解读与来源](topics/peer-review-and-reliability.md#hou-2026-review-diversity) | 可用于评估多个 AI 评审能否提供彼此独立、针对具体论文的反馈。 | SoS 核心 · AI 与科研 |
+| 2026 · EMNLP<br>会议论文 | <a id="barkhordar-2026-language-of-study"></a>[Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews](https://aclanthology.org/2026.emnlp-main.95/)<br>[解读与来源](topics/peer-review-and-reliability.md#barkhordar-2026-language-of-study) | 区分论文研究对象的语言和写作语言，为比较不同研究群体面对的评审要求提供测量方法。 | SoS 核心 · 经典与科研制度 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -187,8 +190,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 28 |
-| SoS 核心 · 经典与科研制度 | 24 |
+| SoS 核心 · AI 与科研 | 29 |
+| SoS 核心 · 经典与科研制度 | 26 |
 | 元研究、理论与治理 | 8 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -197,9 +200,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 4 篇、期刊研究 44 篇、观点 / 评论 13 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 6 篇、期刊研究 45 篇、观点 / 评论 13 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 16 篇、部分正文 / 图表 48 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 17 篇、部分正文 / 图表 50 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 17 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 19 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -26,6 +26,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 15. [The evolution and governance of AI in peer review](#chen-2026-ai-peer-review-governance)（2026）
 16. [PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](#tu-2026-paperaudit)（2026）
 17. [Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework](#dycke-2026-faulty-reasoning)（2026）
+18. [Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](#hou-2026-review-diversity)（2026）
+19. [Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews](#barkhordar-2026-language-of-study)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -535,5 +537,65 @@ ACL Anthology 核对 TACL 第 14 卷第 465–488 页、两位作者与 DOI。�
 
 - [publication](https://aclanthology.org/2026.tacl-1.22/)：TACL 正式期刊记录，2026 年第 14 卷。
 - [content](https://aclanthology.org/2026.tacl-1.22.pdf)：核读反事实评估流程、推理错误定义与适用范围。
+
+</details>
+
+<a id="hou-2026-review-diversity"></a>
+
+## Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review
+
+**2026 · Findings of EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Xuzhe Hou; Shengxin Zhang; Riley Stacy; Emily Black; Varun Chandrasekaran
+
+[论文](https://aclanthology.org/2026.findings-emnlp.1035/) · [正式来源](https://aclanthology.org/2026.findings-emnlp.1035/)
+
+比较人工评审与模型生成的评语，考察褒贬比例和不同论文之间的表述相似度。作者发现，在所测模型中，即使论文主题不同，生成的评语也更容易相似，并且更偏向肯定。
+
+**为什么读：**可用于评估多个 AI 评审能否提供彼此独立、针对具体论文的反馈。
+
+**限制：**研究使用单一会议的英文机器学习论文。评语相似度无法直接衡量评审意见是否正确，也没有测量长期科研创新。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-20 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 EMNLP 2026 Findings 分卷、五位作者和 DOI，第 21856–21885 页。
+
+- [publication](https://aclanthology.org/2026.findings-emnlp.1035/)：ACL Anthology 核对 EMNLP 2026 Findings 分卷、五位作者和 DOI，第 21856–21885 页。
+- [content](https://aclanthology.org/2026.findings-emnlp.1035.pdf)：正式 PDF 第 9 页限制选段与出版摘要。
+
+</details>
+
+<a id="barkhordar-2026-language-of-study"></a>
+
+## Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Ehsan Barkhordar; Abdulfattah Safa; Verena Blaschke; Erika Lombart; Marie-Catherine de Marneffe; Gözde Gül Şahin
+
+[论文](https://aclanthology.org/2026.emnlp-main.95/) · [正式来源](https://aclanthology.org/2026.emnlp-main.95/)
+
+研究评审意见是否因论文所研究的语言而异。作者结合人工标注与模型检测，发现研究英语以外语言的论文更常遭遇偏见，例如被无充分理由地要求证明方法能跨语言推广。
+
+**为什么读：**区分论文研究对象的语言和写作语言，为比较不同研究群体面对的评审要求提供测量方法。
+
+**限制：**模糊案例的保守标注可能漏掉隐性偏见。会议和评审轮次有限，观察到的评语差异不能直接解释录用决定。未复现。
+
+标签：同行评议 / 机会与不平等 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-20 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 页。模型用作检测工具，按评审制度研究归档。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.95/)：ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 页。模型用作检测工具，按评审制度研究归档。
+- [content](https://aclanthology.org/2026.emnlp-main.95.pdf)：正式 PDF 第 9 页限制选段与出版摘要。
 
 </details>

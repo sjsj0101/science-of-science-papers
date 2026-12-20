@@ -5,7 +5,7 @@
 
 技术进入科研后，谁的产出和参与机会发生变化，怎样区分实际收益与测量或识别偏差？以历史信息技术扩散为基线，将 LLM 生产率研究与直接方法批评配对阅读，再考察不同研究者群体的差异。
 
-本主题 4 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 5 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -13,6 +13,7 @@
 2. [Scientific production in the era of large language models](#kusumegi-2025-scientific-production-llms)（2025）
 3. [Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics](#renault-2026-llm-production-timing-bias)（2026）
 4. [Gender disparities in the impact of generative artificial intelligence: Evidence from academia](#tang-2025-gender-disparities-generative-ai)（2025）
+5. [Female Representation in the Academic Finance Profession](#sherman-2022-finance-faculty)（2022）
 
 <a id="ding-2010-it-scientists-productivity"></a>
 
@@ -134,5 +135,35 @@ Chuang Tang; Shaobo (Kevin) Li; Suming Hu; Fue Zeng; Qianzhou Du
 
 - [publication](https://academic.oup.com/pnasnexus/article/4/2/pgae591/7996465)：Oxford正式研究文章记录与卷期、作者、接收和发表日期。
 - [content](https://academic.oup.com/pnasnexus/article/4/2/pgae591/7996465)：可读取主要正文，观察研究设计、SSRN样本、Genderize性别推断及问卷结果。
+
+</details>
+
+<a id="sherman-2022-finance-faculty"></a>
+
+## Female Representation in the Academic Finance Profession
+
+**2022 · The Journal of Finance · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Mila Getmansky Sherman; Heather E. Tookes
+
+[论文](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094) · [正式来源](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094)
+
+作者分析美国商学院金融学教师的任职、发表与合作情况。样本中，在控制论文产出后，女性教师担任正教授的可能性仍较低。作者也观察到合作者构成的差异。
+
+**为什么读：**为研究学术职业发展提供制度背景，提醒读者分别考察发表数量、质量、合作网络与职位。
+
+**限制：**样本限于特定时期的美国商学院，统计调整仍可能遗漏影响职业发展的因素。不能据此确定差异的成因或推断 AI 的影响。未复现。
+
+标签：科研制度与资源 / 科研生产 / 机会与不平等
+
+<details>
+<summary>核验记录 · 2026-12-20 · 摘要</summary>
+
+Wiley 期刊页核对署名、摘要与 DOI。2021 年 11 月 13 日首次在线，按 2022 年第 77 卷第 1 期第 317–365 页归档。
+
+- [publication](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094)：Wiley 期刊页核对署名、摘要与 DOI。2021 年 11 月 13 日首次在线，按 2022 年第 77 卷第 1 期第 317–365 页归档。
+- [content](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094)：期刊页面摘要和样本说明，未核读全部表格。
 
 </details>

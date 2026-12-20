@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-20",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -126,7 +126,8 @@
         "ding-2010-it-scientists-productivity",
         "kusumegi-2025-scientific-production-llms",
         "renault-2026-llm-production-timing-bias",
-        "tang-2025-gender-disparities-generative-ai"
+        "tang-2025-gender-disparities-generative-ai",
+        "sherman-2022-finance-faculty"
       ]
     },
     {
@@ -188,7 +189,9 @@
         "barnas-2026-ecology-ai-peer-review",
         "chen-2026-ai-peer-review-governance",
         "tu-2026-paperaudit",
-        "dycke-2026-faulty-reasoning"
+        "dycke-2026-faulty-reasoning",
+        "hou-2026-review-diversity",
+        "barkhordar-2026-language-of-study"
       ]
     },
     {
@@ -3171,6 +3174,135 @@
         }
       ],
       "code_url": "https://github.com/UKPLab/tacl2026-counter-review-logic"
+    },
+    {
+      "id": "sherman-2022-finance-faculty",
+      "collection": "foundations",
+      "title": "Female Representation in the Academic Finance Profession",
+      "authors": [
+        "Mila Getmansky Sherman",
+        "Heather E. Tookes"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1111/jofi.13094",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094",
+      "tags": [
+        "institutions",
+        "knowledge-production",
+        "inequality"
+      ],
+      "summary_zh": "作者分析美国商学院金融学教师的任职、发表与合作情况。样本中，在控制论文产出后，女性教师担任正教授的可能性仍较低。作者也观察到合作者构成的差异。",
+      "relevance_zh": "为研究学术职业发展提供制度背景，提醒读者分别考察发表数量、质量、合作网络与职位。",
+      "limitations_zh": "样本限于特定时期的美国商学院，统计调整仍可能遗漏影响职业发展的因素。不能据此确定差异的成因或推断 AI 的影响。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "verification_note_zh": "Wiley 期刊页核对署名、摘要与 DOI。2021 年 11 月 13 日首次在线，按 2022 年第 77 卷第 1 期第 317–365 页归档。",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094",
+          "role": "publication",
+          "note_zh": "Wiley 期刊页核对署名、摘要与 DOI。2021 年 11 月 13 日首次在线，按 2022 年第 77 卷第 1 期第 317–365 页归档。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13094",
+          "role": "content",
+          "note_zh": "期刊页面摘要和样本说明，未核读全部表格。"
+        }
+      ]
+    },
+    {
+      "id": "hou-2026-review-diversity",
+      "collection": "ai-core",
+      "title": "Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review",
+      "authors": [
+        "Xuzhe Hou",
+        "Shengxin Zhang",
+        "Riley Stacy",
+        "Emily Black",
+        "Varun Chandrasekaran"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.findings-emnlp.1035",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1035/",
+      "official_url": "https://aclanthology.org/2026.findings-emnlp.1035/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability"
+      ],
+      "summary_zh": "比较人工评审与模型生成的评语，考察褒贬比例和不同论文之间的表述相似度。作者发现，在所测模型中，即使论文主题不同，生成的评语也更容易相似，并且更偏向肯定。",
+      "relevance_zh": "可用于评估多个 AI 评审能否提供彼此独立、针对具体论文的反馈。",
+      "limitations_zh": "研究使用单一会议的英文机器学习论文。评语相似度无法直接衡量评审意见是否正确，也没有测量长期科研创新。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-20",
+      "verification_note_zh": "ACL Anthology 核对 EMNLP 2026 Findings 分卷、五位作者和 DOI，第 21856–21885 页。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1035/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 EMNLP 2026 Findings 分卷、五位作者和 DOI，第 21856–21885 页。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1035.pdf",
+          "role": "content",
+          "note_zh": "正式 PDF 第 9 页限制选段与出版摘要。"
+        }
+      ],
+      "track": "findings"
+    },
+    {
+      "id": "barkhordar-2026-language-of-study",
+      "collection": "foundations",
+      "title": "Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews",
+      "authors": [
+        "Ehsan Barkhordar",
+        "Abdulfattah Safa",
+        "Verena Blaschke",
+        "Erika Lombart",
+        "Marie-Catherine de Marneffe",
+        "Gözde Gül Şahin"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.95",
+      "url": "https://aclanthology.org/2026.emnlp-main.95/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.95/",
+      "tags": [
+        "peer-review",
+        "inequality",
+        "methods"
+      ],
+      "summary_zh": "研究评审意见是否因论文所研究的语言而异。作者结合人工标注与模型检测，发现研究英语以外语言的论文更常遭遇偏见，例如被无充分理由地要求证明方法能跨语言推广。",
+      "relevance_zh": "区分论文研究对象的语言和写作语言，为比较不同研究群体面对的评审要求提供测量方法。",
+      "limitations_zh": "模糊案例的保守标注可能漏掉隐性偏见。会议和评审轮次有限，观察到的评语差异不能直接解释录用决定。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-20",
+      "verification_note_zh": "ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 页。模型用作检测工具，按评审制度研究归档。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.95/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 页。模型用作检测工具，按评审制度研究归档。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.95.pdf",
+          "role": "content",
+          "note_zh": "正式 PDF 第 9 页限制选段与出版摘要。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -3348,6 +3480,15 @@
         "dycke-2026-faulty-reasoning"
       ],
       "scope_zh": "新增 TACL 自动审稿反事实评估，区分逻辑错误敏感性和评议生成。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "added_ids": [
+        "sherman-2022-finance-faculty",
+        "hou-2026-review-diversity",
+        "barkhordar-2026-language-of-study"
+      ],
+      "scope_zh": "新增金融学教职机会、AI 评审多样性和研究语言偏见三篇。区分制度背景和 AI 直接研究。"
     }
   ]
 }

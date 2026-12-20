@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-20",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -475,6 +475,13 @@
       "checked_on": "2026-12-18",
       "scope_zh": "EDITH 四项定向检索命中一篇社论，身份已确认，待核内容。通过期刊记录和论文选段新增自动评议研究一篇。",
       "limitations_zh": "社论下载受限。只核对目标条目和部分正文，没有覆盖全部期刊或复现实验。"
+    },
+    {
+      "query": "AI in science, scientific impact, peer reviewers, research productivity, scientific peer review, review diversity and language-of-study bias",
+      "source": "EDITH, Wiley and ACL Anthology",
+      "checked_on": "2026-12-20",
+      "scope_zh": "EDITH 五项查询返回一条，核对期刊后纳入金融学职业发展研究。网络另收 EMNLP 主会和 Findings 各一篇。",
+      "limitations_zh": "教职研究按正式卷期年收录，结论限于原样本。两项审稿研究只核读摘要和限制选段，未做全卷筛查或复现。"
     }
   ],
   "candidates": [
