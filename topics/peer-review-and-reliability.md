@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 19 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 21 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -28,6 +28,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 17. [Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework](#dycke-2026-faulty-reasoning)（2026）
 18. [Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](#hou-2026-review-diversity)（2026）
 19. [Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews](#barkhordar-2026-language-of-study)（2026）
+20. [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](#vasu-2026-reviewer-bias)（2026）
+21. [Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer Review](#li-2026-review-guidelines)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -597,5 +599,65 @@ ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 �
 
 - [publication](https://aclanthology.org/2026.emnlp-main.95/)：ACL Anthology 核对 EMNLP 2026 主会、六位作者及 DOI，第 2215–2237 页。模型用作检测工具，按评审制度研究归档。
 - [content](https://aclanthology.org/2026.emnlp-main.95.pdf)：正式 PDF 第 9 页限制选段与出版摘要。
+
+</details>
+
+<a id="vasu-2026-reviewer-bias"></a>
+
+## Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews
+
+**2026 · Findings of ACL · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Sai Suresh Macharla Vasu; Ivaxi Sheth; Hui-Po Wang; Ruta Binkyte; Mario Fritz
+
+[论文](https://aclanthology.org/2026.findings-acl.14/) · [正式来源](https://aclanthology.org/2026.findings-acl.14/)
+
+作者固定稿件内容，改变提供给模型的机构、资历等作者信息。在所测模型中，高排名机构更容易获得有利评价，按词元概率计算的评分还显露出部分直接打分未体现的偏好。
+
+**为什么读：**为审稿流程是否隐藏作者信息提供了对照实验，也说明只检查最终评分可能漏掉偏好。
+
+**限制：**研究用合成作者档案模拟单盲计算机科学评审，不能直接推断双盲会议中的实际录用差距。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-21 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 307–330。
+
+- [publication](https://aclanthology.org/2026.findings-acl.14/)：ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 307–330。
+- [content](https://aclanthology.org/2026.findings-acl.14.pdf)：核读出版摘要和正式 PDF 第 6 页 Limitations。
+
+</details>
+
+<a id="li-2026-review-guidelines"></a>
+
+## Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer Review
+
+**2026 · Findings of ACL · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Haowen Li; Yoichi Ishibashi; Masafumi Oyamada
+
+[论文](https://aclanthology.org/2026.findings-acl.1511/) · [正式来源](https://aclanthology.org/2026.findings-acl.1511/)
+
+作者比较会议官方指南和从人工评语中提炼的规则。模型使用官方指南时，评分与人工均分更接近。采用严格分项打分的模仿式指南时，一致性反而下降。
+
+**为什么读：**把评审指南当作可改变的制度条件，检验评分规则如何影响自动评审与人工判断的一致性。
+
+**限制：**样本是 ICLR 2024 英文评审，主要标准是预测分数与人工均分之间的误差。评分吻合不能保证评语有用或判断公平。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-21 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240。
+
+- [publication](https://aclanthology.org/2026.findings-acl.1511/)：ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240。
+- [content](https://aclanthology.org/2026.findings-acl.1511.pdf)：核读出版摘要和正式 PDF 第 5 页 Limitations。
 
 </details>

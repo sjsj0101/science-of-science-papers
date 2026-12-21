@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**67 篇论文 · 6 个研究主题 · 中文导读**
+**69 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-20**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-21**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 67 |
-| SoS 核心（AI 与科研 / 经典与制度） | 55（29 / 26） |
+| 收录论文 | 69 |
+| SoS 核心（AI 与科研 / 经典与制度） | 57（31 / 26） |
 | 交叉研究 / 技术背景 | 8 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -56,7 +56,7 @@
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 19 | [主题页](topics/peer-review-and-reliability.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 21 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -162,6 +162,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2026 · Transactions of the Association for Computational Linguistics<br>期刊研究 | <a id="dycke-2026-faulty-reasoning"></a>[Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework](https://aclanthology.org/2026.tacl-1.22/)<br>[解读与来源](topics/peer-review-and-reliability.md#dycke-2026-faulty-reasoning) | 通过控制论文中哪一处推理发生变化，检验自动评审能否发现证据不足以支撑结论的情况。 | SoS 核心 · AI 与科研 |
 | 2026 · Findings of EMNLP<br>会议论文 | <a id="hou-2026-review-diversity"></a>[Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](https://aclanthology.org/2026.findings-emnlp.1035/)<br>[解读与来源](topics/peer-review-and-reliability.md#hou-2026-review-diversity) | 可用于评估多个 AI 评审能否提供彼此独立、针对具体论文的反馈。 | SoS 核心 · AI 与科研 |
 | 2026 · EMNLP<br>会议论文 | <a id="barkhordar-2026-language-of-study"></a>[Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews](https://aclanthology.org/2026.emnlp-main.95/)<br>[解读与来源](topics/peer-review-and-reliability.md#barkhordar-2026-language-of-study) | 区分论文研究对象的语言和写作语言，为比较不同研究群体面对的评审要求提供测量方法。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Findings of ACL<br>会议论文 | <a id="vasu-2026-reviewer-bias"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/)<br>[解读与来源](topics/peer-review-and-reliability.md#vasu-2026-reviewer-bias) | 为审稿流程是否隐藏作者信息提供了对照实验，也说明只检查最终评分可能漏掉偏好。 | SoS 核心 · AI 与科研 |
+| 2026 · Findings of ACL<br>会议论文 | <a id="li-2026-review-guidelines"></a>[Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer Review](https://aclanthology.org/2026.findings-acl.1511/)<br>[解读与来源](topics/peer-review-and-reliability.md#li-2026-review-guidelines) | 把评审指南当作可改变的制度条件，检验评分规则如何影响自动评审与人工判断的一致性。 | SoS 核心 · AI 与科研 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -190,7 +192,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 29 |
+| SoS 核心 · AI 与科研 | 31 |
 | SoS 核心 · 经典与科研制度 | 26 |
 | 元研究、理论与治理 | 8 |
 | 技术背景与案例 | 4 |
@@ -200,9 +202,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 6 篇、期刊研究 45 篇、观点 / 评论 13 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 8 篇、期刊研究 45 篇、观点 / 评论 13 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 17 篇、部分正文 / 图表 50 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 17 篇、部分正文 / 图表 52 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

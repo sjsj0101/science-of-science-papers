@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-21",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -191,7 +191,9 @@
         "tu-2026-paperaudit",
         "dycke-2026-faulty-reasoning",
         "hou-2026-review-diversity",
-        "barkhordar-2026-language-of-study"
+        "barkhordar-2026-language-of-study",
+        "vasu-2026-reviewer-bias",
+        "li-2026-review-guidelines"
       ]
     },
     {
@@ -3303,6 +3305,94 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "vasu-2026-reviewer-bias",
+      "collection": "ai-core",
+      "title": "Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews",
+      "authors": [
+        "Sai Suresh Macharla Vasu",
+        "Ivaxi Sheth",
+        "Hui-Po Wang",
+        "Ruta Binkyte",
+        "Mario Fritz"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/v1/2026.findings-acl.14",
+      "url": "https://aclanthology.org/2026.findings-acl.14/",
+      "official_url": "https://aclanthology.org/2026.findings-acl.14/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者固定稿件内容，改变提供给模型的机构、资历等作者信息。在所测模型中，高排名机构更容易获得有利评价，按词元概率计算的评分还显露出部分直接打分未体现的偏好。",
+      "relevance_zh": "为审稿流程是否隐藏作者信息提供了对照实验，也说明只检查最终评分可能漏掉偏好。",
+      "limitations_zh": "研究用合成作者档案模拟单盲计算机科学评审，不能直接推断双盲会议中的实际录用差距。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-21",
+      "verification_note_zh": "ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 307–330。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.14/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 307–330。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.14.pdf",
+          "role": "content",
+          "note_zh": "核读出版摘要和正式 PDF 第 6 页 Limitations。"
+        }
+      ],
+      "track": "findings"
+    },
+    {
+      "id": "li-2026-review-guidelines",
+      "collection": "ai-core",
+      "title": "Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer Review",
+      "authors": [
+        "Haowen Li",
+        "Yoichi Ishibashi",
+        "Masafumi Oyamada"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/v1/2026.findings-acl.1511",
+      "url": "https://aclanthology.org/2026.findings-acl.1511/",
+      "official_url": "https://aclanthology.org/2026.findings-acl.1511/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者比较会议官方指南和从人工评语中提炼的规则。模型使用官方指南时，评分与人工均分更接近。采用严格分项打分的模仿式指南时，一致性反而下降。",
+      "relevance_zh": "把评审指南当作可改变的制度条件，检验评分规则如何影响自动评审与人工判断的一致性。",
+      "limitations_zh": "样本是 ICLR 2024 英文评审，主要标准是预测分数与人工均分之间的误差。评分吻合不能保证评语有用或判断公平。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-21",
+      "verification_note_zh": "ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.1511/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.1511.pdf",
+          "role": "content",
+          "note_zh": "核读出版摘要和正式 PDF 第 5 页 Limitations。"
+        }
+      ],
+      "track": "findings"
     }
   ],
   "incremental_updates": [
@@ -3489,6 +3579,14 @@
         "barkhordar-2026-language-of-study"
       ],
       "scope_zh": "新增金融学教职机会、AI 评审多样性和研究语言偏见三篇。区分制度背景和 AI 直接研究。"
+    },
+    {
+      "checked_on": "2026-12-21",
+      "added_ids": [
+        "vasu-2026-reviewer-bias",
+        "li-2026-review-guidelines"
+      ],
+      "scope_zh": "新增两篇 ACL Findings 论文，分别检验作者信息和评审指南对自动审稿的影响。"
     }
   ]
 }
