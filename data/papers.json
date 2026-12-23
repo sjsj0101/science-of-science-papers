@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-23",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -193,7 +193,15 @@
         "hou-2026-review-diversity",
         "barkhordar-2026-language-of-study",
         "vasu-2026-reviewer-bias",
-        "li-2026-review-guidelines"
+        "li-2026-review-guidelines",
+        "brodeur-2020-methods-matter",
+        "kranz-2022-methods-comment",
+        "brodeur-2022-methods-reply",
+        "elliott-2022-detecting-p-hacking",
+        "mitton-2022-methodological-variation",
+        "dellavigna-2022-rcts-scale",
+        "oostrom-2024-funding-reported-efficacy",
+        "wang-2026-evidence-assistants"
       ]
     },
     {
@@ -3393,6 +3401,342 @@
         }
       ],
       "track": "findings"
+    },
+    {
+      "id": "brodeur-2020-methods-matter",
+      "collection": "foundations",
+      "title": "Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics",
+      "authors": [
+        "Abel Brodeur",
+        "Nikolai Cook",
+        "Anthony Heyes"
+      ],
+      "authors_complete": true,
+      "year": 2020,
+      "venue": "American Economic Review",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1257/aer.20190687",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20190687",
+      "official_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20190687",
+      "tags": [
+        "reliability",
+        "methods",
+        "institutions"
+      ],
+      "summary_zh": "作者按因果识别方法分组，比较经济学论文中已发表检验统计量的分布。他们报告，工具变量研究出现较强的选择性报告迹象，双重差分研究的信号较弱。",
+      "relevance_zh": "把发表选择与具体研究设计联系起来。与随后针对取整误差的评论和回复一起读，能看出哪些结果对统计量精度敏感。",
+      "limitations_zh": "分布异常无法识别单篇论文的作者意图，双重差分的部分结果受到取整处理影响。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "美国经济学会原文页，110 卷 11 期，3634–3660 页。页面互链 2022 年评论和回复。",
+      "sources": [
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20190687",
+          "role": "publication",
+          "note_zh": "美国经济学会原文页，110 卷 11 期，3634–3660 页。页面互链 2022 年评论和回复。"
+        },
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20190687",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "kranz-2022-methods-comment",
+      "collection": "foundations",
+      "title": "Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Comment",
+      "authors": [
+        "Sebastian Kranz",
+        "Peter Pütz"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "American Economic Review",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1257/aer.20210121",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20210121",
+      "official_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20210121",
+      "tags": [
+        "reliability",
+        "methods",
+        "institutions"
+      ],
+      "summary_zh": "作者重新处理已发表统计量的取整误差。在原研究的一处显著性门槛附近，调整后双重差分研究的异常聚集证据消失，工具变量研究的证据仍在。",
+      "relevance_zh": "说明报告精度会影响对选择性报告的诊断，为核查原研究提供了具体方法。",
+      "limitations_zh": "结果随显著性门槛和检验方法而异。这是对原样本的评论与再分析。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "美国经济学会标为 Comment，112 卷 9 期，3124–3136 页。对应 2020 年原文。",
+      "sources": [
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20210121",
+          "role": "publication",
+          "note_zh": "美国经济学会标为 Comment，112 卷 9 期，3124–3136 页。对应 2020 年原文。"
+        },
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20210121",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "brodeur-2022-methods-reply",
+      "collection": "foundations",
+      "title": "Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Reply",
+      "authors": [
+        "Abel Brodeur",
+        "Nikolai Cook",
+        "Anthony Heyes"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "American Economic Review",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1257/aer.20220277",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20220277",
+      "official_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20220277",
+      "tags": [
+        "reliability",
+        "methods",
+        "institutions"
+      ],
+      "summary_zh": "原作者回应取整误差的批评，认可双重差分统计量在部分门槛附近的聚集程度会变化，并解释他们为何认为其他主要比较仍然成立。",
+      "relevance_zh": "对照评论与回复可区分双方认可的敏感性结果和仍有分歧的解释。",
+      "limitations_zh": "这是原作者对既有数据分析的回应，不能计作独立样本的重复验证。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "美国经济学会标为 Reply，112 卷 9 期，3137–3139 页。与原文和同卷评论互链。",
+      "sources": [
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20220277",
+          "role": "publication",
+          "note_zh": "美国经济学会标为 Reply，112 卷 9 期，3137–3139 页。与原文和同卷评论互链。"
+        },
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20220277",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "elliott-2022-detecting-p-hacking",
+      "collection": "foundations",
+      "title": "Detecting p-Hacking",
+      "authors": [
+        "Graham Elliott",
+        "Nikolay Kudrin",
+        "Kaspar Wüthrich"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Econometrica",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.3982/ECTA18583",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583",
+      "official_url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583",
+      "tags": [
+        "reliability",
+        "methods",
+        "institutions"
+      ],
+      "summary_zh": "作者研究在没有挑选显著结果时，跨研究的 p 值分布应满足哪些形状限制，并利用 t 检验的性质构造诊断方法。",
+      "relevance_zh": "为从已发表结果中判断研究选择机制提供检验依据，并说明统计量分布能够区分哪些机制。",
+      "limitations_zh": "若同时存在发表偏差，检验针对两种机制的联合影响，难以把异常单独归因于分析者的筛选。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "Wiley 期刊记录与推荐引用，90 卷 2 期，887–906 页。采用期刊 DOI。",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583",
+          "role": "publication",
+          "note_zh": "Wiley 期刊记录与推荐引用，90 卷 2 期，887–906 页。采用期刊 DOI。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "mitton-2022-methodological-variation",
+      "collection": "cross-disciplinary",
+      "title": "Methodological Variation in Empirical Corporate Finance",
+      "authors": [
+        "Todd Mitton"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1093/rfs/hhab030",
+      "url": "https://academic.oup.com/rfs/article-abstract/35/2/527/6174003",
+      "official_url": "https://academic.oup.com/rfs/article-abstract/35/2/527/6174003",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者梳理公司金融论文中常见的回归设定，再用随机生成的变量考察不同分析选择如何影响统计显著性。因变量、变量变换与极端值处理尤其值得关注。",
+      "relevance_zh": "用具体学科的分析流程展示研究者自由度如何影响证据可靠性，可用于设计稳健性报告。",
+      "limitations_zh": "演示揭示的是选择结果的可能空间，不能据此估算实际操纵结果的论文比例。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "Oxford Academic 出版页列 2021 年 3 月 16 日上线，按 2022 年 35 卷 2 期归档，527–575 页。",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/35/2/527/6174003",
+          "role": "publication",
+          "note_zh": "Oxford Academic 出版页列 2021 年 3 月 16 日上线，按 2022 年 35 卷 2 期归档，527–575 页。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/35/2/527/6174003",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "dellavigna-2022-rcts-scale",
+      "collection": "cross-disciplinary",
+      "title": "RCTs to Scale: Comprehensive Evidence From Two Nudge Units",
+      "authors": [
+        "Stefano DellaVigna",
+        "Elizabeth Linos"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Econometrica",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.3982/ECTA18709",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709",
+      "official_url": "https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者把政府行为干预部门实施的试验与学术期刊中的试验对照，通过元分析区分统计功效、干预构成与选择性发表。作者认为发表选择能解释两组效应差距的重要部分。",
+      "relevance_zh": "提供一组有实施记录的试验作为比较对象，帮助解释期刊证据外推到实际项目时为何可能偏乐观。",
+      "limitations_zh": "不同项目与研究样本的可比性会影响解释，各机制贡献的分解依赖元分析模型。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "Wiley 核对 2022 年 90 卷 1 期，81–116 页。",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709",
+          "role": "publication",
+          "note_zh": "Wiley 核对 2022 年 90 卷 1 期，81–116 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "oostrom-2024-funding-reported-efficacy",
+      "collection": "foundations",
+      "title": "Funding of Clinical Trials and Reported Drug Efficacy",
+      "authors": [
+        "Tamar Oostrom"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Journal of Political Economy",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1086/730383",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/730383",
+      "official_url": "https://www.journals.uchicago.edu/doi/10.1086/730383",
+      "tags": [
+        "reliability",
+        "methods",
+        "institutions"
+      ],
+      "summary_zh": "作者比较同一对药物在不同资助安排下的试验结果。在所研究的精神科试验中，厂商资助的研究更常报告有利于其产品的相对疗效，发表选择是作者讨论的重要机制。",
+      "relevance_zh": "把资助激励与能进入公开文献的证据联系起来，便于理解研究注册和结果报告制度的作用。",
+      "limitations_zh": "资助安排与其他试验差异可能共同变化。该研究讨论报告偏差，不能用于判断个体用药效果。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "芝加哥大学出版社期刊页，132 卷 10 期，2024 年，核对作者和 DOI。",
+      "sources": [
+        {
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/730383",
+          "role": "publication",
+          "note_zh": "芝加哥大学出版社期刊页，132 卷 10 期，2024 年，核对作者和 DOI。"
+        },
+        {
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/730383",
+          "role": "content",
+          "note_zh": "核读出版商页面的摘要，未逐表核查。"
+        }
+      ]
+    },
+    {
+      "id": "wang-2026-evidence-assistants",
+      "collection": "ai-core",
+      "title": "From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review",
+      "authors": [
+        "Zhouyang Wang",
+        "Qiujie Xie",
+        "Minjun Zhu",
+        "Shichen Li",
+        "Shulin Huang",
+        "Han Cui",
+        "Yiran Ding",
+        "Panzhong Lu",
+        "Zhenhao Liu",
+        "Fuchen Shen",
+        "Junshu Pan",
+        "Dalv Yin",
+        "Ke Sun",
+        "Zhiyuan Ning",
+        "Yixuan Weng",
+        "Peifeng Li",
+        "Yue Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.1296",
+      "url": "https://aclanthology.org/2026.emnlp-main.1296/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.1296/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者比较模型和人工审稿的证据支持、评分与意见多样性，并测试评审者逐条处理模型建议的流程。作者报告，在人工保留评分权的条件下，辅助流程有助于提出更具体、可操作的意见。",
+      "relevance_zh": "将搜集证据、撰写批评和给出最终判断分开检验，为安排评审责任提供依据。",
+      "limitations_zh": "主要样本来自 ICLR，自动评价受评判模型与证据检索质量影响。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-23",
+      "verification_note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1296/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1296.pdf",
+          "role": "content",
+          "note_zh": "正式 PDF 第 9 页限制选段与出版摘要。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -3587,6 +3931,20 @@
         "li-2026-review-guidelines"
       ],
       "scope_zh": "新增两篇 ACL Findings 论文，分别检验作者信息和评审指南对自动审稿的影响。"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "added_ids": [
+        "brodeur-2020-methods-matter",
+        "kranz-2022-methods-comment",
+        "brodeur-2022-methods-reply",
+        "elliott-2022-detecting-p-hacking",
+        "mitton-2022-methodological-variation",
+        "dellavigna-2022-rcts-scale",
+        "oostrom-2024-funding-reported-efficacy",
+        "wang-2026-evidence-assistants"
+      ],
+      "scope_zh": "新增八条同行评议与证据可靠性文献。原始研究、后续评论和作者回复分别列出，三者围绕同一组检验结果。"
     }
   ]
 }

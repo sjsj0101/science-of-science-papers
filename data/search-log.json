@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-23",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -489,6 +489,13 @@
       "checked_on": "2026-12-21",
       "scope_zh": "EDITH 返回一篇期刊愿景社论，现有证据不足以确认其对科研制度的直接贡献，未纳入。另从 ACL Anthology 核实两篇 Findings 论文。",
       "limitations_zh": "只核读两篇论文的摘要和局限选段。没有逐篇筛查完整卷次，未复现。"
+    },
+    {
+      "query": "AI in peer review, scientific misconduct, publication bias, scientific productivity, journal editors, Methods Matter, AI reviewers and evidence assistants",
+      "source": "EDITH, AEA, Oxford Academic, Wiley, University of Chicago Press and ACL Anthology",
+      "checked_on": "2026-12-23",
+      "scope_zh": "EDITH 返回八条，收录六条，一篇已收，一篇评论待核。网络另补原始研究和 EMNLP 主会论文。",
+      "limitations_zh": "以正式卷期年归档。评论和回复按独立出版物计数，共享原始样本。核对期刊摘要、出版信息和会议论文局限选段，未复现。"
     }
   ],
   "candidates": [

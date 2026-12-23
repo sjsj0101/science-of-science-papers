@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 21 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 29 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -30,6 +30,14 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 19. [Are Non-English Papers Reviewed Fairly? Language-of-Study Bias in NLP Peer Reviews](#barkhordar-2026-language-of-study)（2026）
 20. [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](#vasu-2026-reviewer-bias)（2026）
 21. [Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer Review](#li-2026-review-guidelines)（2026）
+22. [Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics](#brodeur-2020-methods-matter)（2020）
+23. [Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Comment](#kranz-2022-methods-comment)（2022）
+24. [Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Reply](#brodeur-2022-methods-reply)（2022）
+25. [Detecting p-Hacking](#elliott-2022-detecting-p-hacking)（2022）
+26. [Methodological Variation in Empirical Corporate Finance](#mitton-2022-methodological-variation)（2022）
+27. [RCTs to Scale: Comprehensive Evidence From Two Nudge Units](#dellavigna-2022-rcts-scale)（2022）
+28. [Funding of Clinical Trials and Reported Drug Efficacy](#oostrom-2024-funding-reported-efficacy)（2024）
+29. [From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review](#wang-2026-evidence-assistants)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -659,5 +667,245 @@ ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240
 
 - [publication](https://aclanthology.org/2026.findings-acl.1511/)：ACL Anthology 核对 Findings of ACL 2026、作者、DOI 和页码 30223–30240。
 - [content](https://aclanthology.org/2026.findings-acl.1511.pdf)：核读出版摘要和正式 PDF 第 5 页 Limitations。
+
+</details>
+
+<a id="brodeur-2020-methods-matter"></a>
+
+## Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics
+
+**2020 · American Economic Review · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Abel Brodeur; Nikolai Cook; Anthony Heyes
+
+[论文](https://www.aeaweb.org/articles?id=10.1257/aer.20190687) · [正式来源](https://www.aeaweb.org/articles?id=10.1257/aer.20190687)
+
+作者按因果识别方法分组，比较经济学论文中已发表检验统计量的分布。他们报告，工具变量研究出现较强的选择性报告迹象，双重差分研究的信号较弱。
+
+**为什么读：**把发表选择与具体研究设计联系起来。与随后针对取整误差的评论和回复一起读，能看出哪些结果对统计量精度敏感。
+
+**限制：**分布异常无法识别单篇论文的作者意图，双重差分的部分结果受到取整处理影响。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+美国经济学会原文页，110 卷 11 期，3634–3660 页。页面互链 2022 年评论和回复。
+
+- [publication](https://www.aeaweb.org/articles?id=10.1257/aer.20190687)：美国经济学会原文页，110 卷 11 期，3634–3660 页。页面互链 2022 年评论和回复。
+- [content](https://www.aeaweb.org/articles?id=10.1257/aer.20190687)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="kranz-2022-methods-comment"></a>
+
+## Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Comment
+
+**2022 · American Economic Review · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Sebastian Kranz; Peter Pütz
+
+[论文](https://www.aeaweb.org/articles?id=10.1257/aer.20210121) · [正式来源](https://www.aeaweb.org/articles?id=10.1257/aer.20210121)
+
+作者重新处理已发表统计量的取整误差。在原研究的一处显著性门槛附近，调整后双重差分研究的异常聚集证据消失，工具变量研究的证据仍在。
+
+**为什么读：**说明报告精度会影响对选择性报告的诊断，为核查原研究提供了具体方法。
+
+**限制：**结果随显著性门槛和检验方法而异。这是对原样本的评论与再分析。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+美国经济学会标为 Comment，112 卷 9 期，3124–3136 页。对应 2020 年原文。
+
+- [publication](https://www.aeaweb.org/articles?id=10.1257/aer.20210121)：美国经济学会标为 Comment，112 卷 9 期，3124–3136 页。对应 2020 年原文。
+- [content](https://www.aeaweb.org/articles?id=10.1257/aer.20210121)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="brodeur-2022-methods-reply"></a>
+
+## Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Reply
+
+**2022 · American Economic Review · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Abel Brodeur; Nikolai Cook; Anthony Heyes
+
+[论文](https://www.aeaweb.org/articles?id=10.1257/aer.20220277) · [正式来源](https://www.aeaweb.org/articles?id=10.1257/aer.20220277)
+
+原作者回应取整误差的批评，认可双重差分统计量在部分门槛附近的聚集程度会变化，并解释他们为何认为其他主要比较仍然成立。
+
+**为什么读：**对照评论与回复可区分双方认可的敏感性结果和仍有分歧的解释。
+
+**限制：**这是原作者对既有数据分析的回应，不能计作独立样本的重复验证。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+美国经济学会标为 Reply，112 卷 9 期，3137–3139 页。与原文和同卷评论互链。
+
+- [publication](https://www.aeaweb.org/articles?id=10.1257/aer.20220277)：美国经济学会标为 Reply，112 卷 9 期，3137–3139 页。与原文和同卷评论互链。
+- [content](https://www.aeaweb.org/articles?id=10.1257/aer.20220277)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="elliott-2022-detecting-p-hacking"></a>
+
+## Detecting p-Hacking
+
+**2022 · Econometrica · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Graham Elliott; Nikolay Kudrin; Kaspar Wüthrich
+
+[论文](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583) · [正式来源](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583)
+
+作者研究在没有挑选显著结果时，跨研究的 p 值分布应满足哪些形状限制，并利用 t 检验的性质构造诊断方法。
+
+**为什么读：**为从已发表结果中判断研究选择机制提供检验依据，并说明统计量分布能够区分哪些机制。
+
+**限制：**若同时存在发表偏差，检验针对两种机制的联合影响，难以把异常单独归因于分析者的筛选。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+Wiley 期刊记录与推荐引用，90 卷 2 期，887–906 页。采用期刊 DOI。
+
+- [publication](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583)：Wiley 期刊记录与推荐引用，90 卷 2 期，887–906 页。采用期刊 DOI。
+- [content](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18583)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="mitton-2022-methodological-variation"></a>
+
+## Methodological Variation in Empirical Corporate Finance
+
+**2022 · The Review of Financial Studies · 期刊研究**
+
+**研究定位：**元研究、理论与治理
+
+Todd Mitton
+
+[论文](https://academic.oup.com/rfs/article-abstract/35/2/527/6174003) · [正式来源](https://academic.oup.com/rfs/article-abstract/35/2/527/6174003)
+
+作者梳理公司金融论文中常见的回归设定，再用随机生成的变量考察不同分析选择如何影响统计显著性。因变量、变量变换与极端值处理尤其值得关注。
+
+**为什么读：**用具体学科的分析流程展示研究者自由度如何影响证据可靠性，可用于设计稳健性报告。
+
+**限制：**演示揭示的是选择结果的可能空间，不能据此估算实际操纵结果的论文比例。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+Oxford Academic 出版页列 2021 年 3 月 16 日上线，按 2022 年 35 卷 2 期归档，527–575 页。
+
+- [publication](https://academic.oup.com/rfs/article-abstract/35/2/527/6174003)：Oxford Academic 出版页列 2021 年 3 月 16 日上线，按 2022 年 35 卷 2 期归档，527–575 页。
+- [content](https://academic.oup.com/rfs/article-abstract/35/2/527/6174003)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="dellavigna-2022-rcts-scale"></a>
+
+## RCTs to Scale: Comprehensive Evidence From Two Nudge Units
+
+**2022 · Econometrica · 期刊研究**
+
+**研究定位：**元研究、理论与治理
+
+Stefano DellaVigna; Elizabeth Linos
+
+[论文](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709) · [正式来源](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709)
+
+作者把政府行为干预部门实施的试验与学术期刊中的试验对照，通过元分析区分统计功效、干预构成与选择性发表。作者认为发表选择能解释两组效应差距的重要部分。
+
+**为什么读：**提供一组有实施记录的试验作为比较对象，帮助解释期刊证据外推到实际项目时为何可能偏乐观。
+
+**限制：**不同项目与研究样本的可比性会影响解释，各机制贡献的分解依赖元分析模型。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+Wiley 核对 2022 年 90 卷 1 期，81–116 页。
+
+- [publication](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709)：Wiley 核对 2022 年 90 卷 1 期，81–116 页。
+- [content](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="oostrom-2024-funding-reported-efficacy"></a>
+
+## Funding of Clinical Trials and Reported Drug Efficacy
+
+**2024 · Journal of Political Economy · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Tamar Oostrom
+
+[论文](https://www.journals.uchicago.edu/doi/10.1086/730383) · [正式来源](https://www.journals.uchicago.edu/doi/10.1086/730383)
+
+作者比较同一对药物在不同资助安排下的试验结果。在所研究的精神科试验中，厂商资助的研究更常报告有利于其产品的相对疗效，发表选择是作者讨论的重要机制。
+
+**为什么读：**把资助激励与能进入公开文献的证据联系起来，便于理解研究注册和结果报告制度的作用。
+
+**限制：**资助安排与其他试验差异可能共同变化。该研究讨论报告偏差，不能用于判断个体用药效果。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-23 · 摘要</summary>
+
+芝加哥大学出版社期刊页，132 卷 10 期，2024 年，核对作者和 DOI。
+
+- [publication](https://www.journals.uchicago.edu/doi/10.1086/730383)：芝加哥大学出版社期刊页，132 卷 10 期，2024 年，核对作者和 DOI。
+- [content](https://www.journals.uchicago.edu/doi/10.1086/730383)：核读出版商页面的摘要，未逐表核查。
+
+</details>
+
+<a id="wang-2026-evidence-assistants"></a>
+
+## From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Zhouyang Wang; Qiujie Xie; Minjun Zhu; Shichen Li; Shulin Huang; Han Cui; Yiran Ding; Panzhong Lu; Zhenhao Liu; Fuchen Shen; Junshu Pan; Dalv Yin; Ke Sun; Zhiyuan Ning; Yixuan Weng; Peifeng Li; Yue Zhang
+
+[论文](https://aclanthology.org/2026.emnlp-main.1296/) · [正式来源](https://aclanthology.org/2026.emnlp-main.1296/)
+
+作者比较模型和人工审稿的证据支持、评分与意见多样性，并测试评审者逐条处理模型建议的流程。作者报告，在人工保留评分权的条件下，辅助流程有助于提出更具体、可操作的意见。
+
+**为什么读：**将搜集证据、撰写批评和给出最终判断分开检验，为安排评审责任提供依据。
+
+**限制：**主要样本来自 ICLR，自动评价受评判模型与证据检索质量影响。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-23 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.1296/)：ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。
+- [content](https://aclanthology.org/2026.emnlp-main.1296.pdf)：正式 PDF 第 9 页限制选段与出版摘要。
 
 </details>
