@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**77 篇论文 · 6 个研究主题 · 中文导读**
+**80 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-23**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-24**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,9 +28,9 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 77 |
+| 收录论文 | 80 |
 | SoS 核心（AI 与科研 / 经典与制度） | 63（32 / 31） |
-| 交叉研究 / 技术背景 | 10 / 4 |
+| 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
 主题回答“这篇研究在讨论什么”；研究定位说明它与 SoS 主线的关系。两者独立：同一主题可以包含核心研究、元研究和技术背景，后两者会逐条标明。
@@ -56,7 +56,7 @@
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 29 | [主题页](topics/peer-review-and-reliability.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 32 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -172,6 +172,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2022 · Econometrica<br>期刊研究 | <a id="dellavigna-2022-rcts-scale"></a>[RCTs to Scale: Comprehensive Evidence From Two Nudge Units](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709)<br>[解读与来源](topics/peer-review-and-reliability.md#dellavigna-2022-rcts-scale) | 提供一组有实施记录的试验作为比较对象，帮助解释期刊证据外推到实际项目时为何可能偏乐观。 | 元研究、理论与治理 |
 | 2024 · Journal of Political Economy<br>期刊研究 | <a id="oostrom-2024-funding-reported-efficacy"></a>[Funding of Clinical Trials and Reported Drug Efficacy](https://www.journals.uchicago.edu/doi/10.1086/730383)<br>[解读与来源](topics/peer-review-and-reliability.md#oostrom-2024-funding-reported-efficacy) | 把资助激励与能进入公开文献的证据联系起来，便于理解研究注册和结果报告制度的作用。 | SoS 核心 · 经典与科研制度 |
 | 2026 · EMNLP<br>会议论文 | <a id="wang-2026-evidence-assistants"></a>[From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review](https://aclanthology.org/2026.emnlp-main.1296/)<br>[解读与来源](topics/peer-review-and-reliability.md#wang-2026-evidence-assistants) | 将搜集证据、撰写批评和给出最终判断分开检验，为安排评审责任提供依据。 | SoS 核心 · AI 与科研 |
+| 2025 · Journal of Consumer Psychology<br>观点 / 评论 | <a id="mcshane-2025-single-paper-meta"></a>[Single paper meta-analysis is unavoidable](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462)<br>[解读与来源](topics/peer-review-and-reliability.md#mcshane-2025-single-paper-meta) | 帮助读者检查文章结论能否代表全部实验，以及叙述性总结是否掩盖了效应的变动。 | 元研究、理论与治理 |
+| 2025 · Journal of Consumer Psychology<br>观点 / 评论 | <a id="wheeler-2025-single-paper-comments"></a>[Comments on “Single paper meta-analysis is unavoidable”](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002)<br>[解读与来源](topics/peer-review-and-reliability.md#wheeler-2025-single-paper-comments) | 与主文配读，可以追问读者需要了解的是典型效应、结果变动范围，还是与实际决策相关的变化量。 | 元研究、理论与治理 |
+| 2023 · The Journal of Finance<br>期刊研究 | <a id="jensen-2023-replication-finance"></a>[Is There a Replication Crisis in Finance?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)<br>[解读与来源](topics/peer-review-and-reliability.md#jensen-2023-replication-finance) | 提供了金融学中如何界定复现、处理大量相关检验并利用样本外证据的具体案例。 | 元研究、理论与治理 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -202,7 +205,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | --- | ---: |
 | SoS 核心 · AI 与科研 | 32 |
 | SoS 核心 · 经典与科研制度 | 31 |
-| 元研究、理论与治理 | 10 |
+| 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
 
@@ -210,9 +213,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 9 篇、期刊研究 50 篇、观点 / 评论 15 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 9 篇、期刊研究 51 篇、观点 / 评论 17 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 24 篇、部分正文 / 图表 53 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 27 篇、部分正文 / 图表 53 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

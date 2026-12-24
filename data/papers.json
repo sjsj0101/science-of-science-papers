@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-23",
+  "snapshot_date": "2026-12-24",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -201,7 +201,10 @@
         "mitton-2022-methodological-variation",
         "dellavigna-2022-rcts-scale",
         "oostrom-2024-funding-reported-efficacy",
-        "wang-2026-evidence-assistants"
+        "wang-2026-evidence-assistants",
+        "mcshane-2025-single-paper-meta",
+        "wheeler-2025-single-paper-comments",
+        "jensen-2023-replication-finance"
       ]
     },
     {
@@ -3737,6 +3740,138 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "mcshane-2025-single-paper-meta",
+      "collection": "cross-disciplinary",
+      "title": "Single paper meta-analysis is unavoidable",
+      "authors": [
+        "Blakeley B. McShane",
+        "Ulf Böckenholt"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Consumer Psychology",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1002/jcpy.1462",
+      "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462",
+      "official_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者讨论一篇行为研究论文包含多项实验时怎样概括证据。他们建议对同一现象的结果做联合统计分析，同时呈现总体效应和各研究间的差异。",
+      "relevance_zh": "帮助读者检查文章结论能否代表全部实验，以及叙述性总结是否掩盖了效应的变动。",
+      "limitations_zh": "属于方法对话的主张。合并前仍需判断各研究的对象、干预和效应量是否可比。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "verification_note_zh": "Wiley 第 35 卷第 4 期方法对话主文，663–685 页。按方法观点收录。",
+      "sources": [
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462",
+          "role": "publication",
+          "note_zh": "Wiley 第 35 卷第 4 期方法对话主文，663–685 页。按方法观点收录。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462",
+          "role": "content",
+          "note_zh": "核读出版页可见摘要与出版商登记的摘要。未核查全文。"
+        },
+        {
+          "role": "metadata",
+          "url": "https://myscp.onlinelibrary.wiley.com/toc/15327663/35/4",
+          "note_zh": "Wiley 卷期目录核实署名、页码和方法对话的文章顺序。"
+        }
+      ]
+    },
+    {
+      "id": "wheeler-2025-single-paper-comments",
+      "collection": "cross-disciplinary",
+      "title": "Comments on “Single paper meta-analysis is unavoidable”",
+      "authors": [
+        "S. Christian Wheeler",
+        "John G. Lynch",
+        "Duane T. Wegener",
+        "Jolynn Pek",
+        "Mark Matthews",
+        "Joel Huber"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Consumer Psychology",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1002/jcpy.70002",
+      "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002",
+      "official_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "评论作者讨论怎样在同一篇文章里解释多项研究。有评论支持用效应大小和估计区间展示差异，也有评论强调选择能够表达实际含义的指标。",
+      "relevance_zh": "与主文配读，可以追问读者需要了解的是典型效应、结果变动范围，还是与实际决策相关的变化量。",
+      "limitations_zh": "多位作者分别评论，不能据此推定统一共识或独立重复验证。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "verification_note_zh": "Wiley 第 35 卷第 4 期，686–695 页。2025 年 8 月 26 日首次上线，出版商注明同年 9 月 10 日修订摘要。本条采用修订后的说明。",
+      "sources": [
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002",
+          "role": "publication",
+          "note_zh": "Wiley 第 35 卷第 4 期，686–695 页。2025 年 8 月 26 日首次上线，出版商注明同年 9 月 10 日修订摘要。本条采用修订后的说明。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002",
+          "role": "content",
+          "note_zh": "核读出版页可见摘要与出版商登记的摘要。未核查全文。"
+        },
+        {
+          "role": "metadata",
+          "url": "https://myscp.onlinelibrary.wiley.com/toc/15327663/35/4",
+          "note_zh": "Wiley 卷期目录核实署名、页码和方法对话的文章顺序。"
+        }
+      ]
+    },
+    {
+      "id": "jensen-2023-replication-finance",
+      "collection": "cross-disciplinary",
+      "title": "Is There a Replication Crisis in Finance?",
+      "authors": [
+        "Theis Ingerslev Jensen",
+        "Bryan Kelly",
+        "Lasse Heje Pedersen"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1111/jofi.13249",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "作者用贝叶斯模型重新评估资产定价因子的重复验证，并把相关因子按主题归组。他们报告，多数所测因子能够复现，在其他国家的样本中也有预测信息。",
+      "relevance_zh": "提供了金融学中如何界定复现、处理大量相关检验并利用样本外证据的具体案例。",
+      "limitations_zh": "结论依赖因子集合、分组方式与模型假设。它不代表全部金融研究都可复现。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "verification_note_zh": "Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249",
+          "role": "publication",
+          "note_zh": "Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249",
+          "role": "content",
+          "note_zh": "核对出版摘要和期刊目录。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -3945,6 +4080,15 @@
         "wang-2026-evidence-assistants"
       ],
       "scope_zh": "新增八条同行评议与证据可靠性文献。原始研究、后续评论和作者回复分别列出，三者围绕同一组检验结果。"
+    },
+    {
+      "checked_on": "2026-12-24",
+      "added_ids": [
+        "mcshane-2025-single-paper-meta",
+        "wheeler-2025-single-paper-comments",
+        "jensen-2023-replication-finance"
+      ],
+      "scope_zh": "新增单篇论文元分析的方法对话、配套评论和金融学复现研究。按独立出版物计数，评论不作独立实证。"
     }
   ]
 }

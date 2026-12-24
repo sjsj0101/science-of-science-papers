@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 29 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 32 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -38,6 +38,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 27. [RCTs to Scale: Comprehensive Evidence From Two Nudge Units](#dellavigna-2022-rcts-scale)（2022）
 28. [Funding of Clinical Trials and Reported Drug Efficacy](#oostrom-2024-funding-reported-efficacy)（2024）
 29. [From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review](#wang-2026-evidence-assistants)（2026）
+30. [Single paper meta-analysis is unavoidable](#mcshane-2025-single-paper-meta)（2025）
+31. [Comments on “Single paper meta-analysis is unavoidable”](#wheeler-2025-single-paper-comments)（2025）
+32. [Is There a Replication Crisis in Finance?](#jensen-2023-replication-finance)（2023）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -907,5 +910,97 @@ ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。
 
 - [publication](https://aclanthology.org/2026.emnlp-main.1296/)：ACL Anthology 核对 EMNLP 主会、作者、DOI 和 29494–29519 页。
 - [content](https://aclanthology.org/2026.emnlp-main.1296.pdf)：正式 PDF 第 9 页限制选段与出版摘要。
+
+</details>
+
+<a id="mcshane-2025-single-paper-meta"></a>
+
+## Single paper meta-analysis is unavoidable
+
+**2025 · Journal of Consumer Psychology · 观点 / 评论**
+
+**研究定位：**元研究、理论与治理
+
+Blakeley B. McShane; Ulf Böckenholt
+
+[论文](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462) · [正式来源](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462)
+
+作者讨论一篇行为研究论文包含多项实验时怎样概括证据。他们建议对同一现象的结果做联合统计分析，同时呈现总体效应和各研究间的差异。
+
+**为什么读：**帮助读者检查文章结论能否代表全部实验，以及叙述性总结是否掩盖了效应的变动。
+
+**限制：**属于方法对话的主张。合并前仍需判断各研究的对象、干预和效应量是否可比。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-24 · 摘要</summary>
+
+Wiley 第 35 卷第 4 期方法对话主文，663–685 页。按方法观点收录。
+
+- [publication](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462)：Wiley 第 35 卷第 4 期方法对话主文，663–685 页。按方法观点收录。
+- [content](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462)：核读出版页可见摘要与出版商登记的摘要。未核查全文。
+- [metadata](https://myscp.onlinelibrary.wiley.com/toc/15327663/35/4)：Wiley 卷期目录核实署名、页码和方法对话的文章顺序。
+
+</details>
+
+<a id="wheeler-2025-single-paper-comments"></a>
+
+## Comments on “Single paper meta-analysis is unavoidable”
+
+**2025 · Journal of Consumer Psychology · 观点 / 评论**
+
+**研究定位：**元研究、理论与治理
+
+S. Christian Wheeler; John G. Lynch; Duane T. Wegener; Jolynn Pek; Mark Matthews; Joel Huber
+
+[论文](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002) · [正式来源](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002)
+
+评论作者讨论怎样在同一篇文章里解释多项研究。有评论支持用效应大小和估计区间展示差异，也有评论强调选择能够表达实际含义的指标。
+
+**为什么读：**与主文配读，可以追问读者需要了解的是典型效应、结果变动范围，还是与实际决策相关的变化量。
+
+**限制：**多位作者分别评论，不能据此推定统一共识或独立重复验证。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-24 · 摘要</summary>
+
+Wiley 第 35 卷第 4 期，686–695 页。2025 年 8 月 26 日首次上线，出版商注明同年 9 月 10 日修订摘要。本条采用修订后的说明。
+
+- [publication](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002)：Wiley 第 35 卷第 4 期，686–695 页。2025 年 8 月 26 日首次上线，出版商注明同年 9 月 10 日修订摘要。本条采用修订后的说明。
+- [content](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002)：核读出版页可见摘要与出版商登记的摘要。未核查全文。
+- [metadata](https://myscp.onlinelibrary.wiley.com/toc/15327663/35/4)：Wiley 卷期目录核实署名、页码和方法对话的文章顺序。
+
+</details>
+
+<a id="jensen-2023-replication-finance"></a>
+
+## Is There a Replication Crisis in Finance?
+
+**2023 · The Journal of Finance · 期刊研究**
+
+**研究定位：**元研究、理论与治理
+
+Theis Ingerslev Jensen; Bryan Kelly; Lasse Heje Pedersen
+
+[论文](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249) · [正式来源](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)
+
+作者用贝叶斯模型重新评估资产定价因子的重复验证，并把相关因子按主题归组。他们报告，多数所测因子能够复现，在其他国家的样本中也有预测信息。
+
+**为什么读：**提供了金融学中如何界定复现、处理大量相关检验并利用样本外证据的具体案例。
+
+**限制：**结论依赖因子集合、分组方式与模型假设。它不代表全部金融研究都可复现。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-24 · 摘要</summary>
+
+Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。
+
+- [publication](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)：Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。
+- [content](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)：核对出版摘要和期刊目录。
 
 </details>
