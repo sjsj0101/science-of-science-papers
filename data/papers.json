@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -204,7 +204,10 @@
         "wang-2026-evidence-assistants",
         "mcshane-2025-single-paper-meta",
         "wheeler-2025-single-paper-comments",
-        "jensen-2023-replication-finance"
+        "jensen-2023-replication-finance",
+        "islamaj-2026-ai-peer-review",
+        "howell-2026-prestige-audit",
+        "purkayastha-2026-reviewing-reviewer"
       ]
     },
     {
@@ -3872,6 +3875,140 @@
           "note_zh": "核对出版摘要和期刊目录。"
         }
       ]
+    },
+    {
+      "id": "islamaj-2026-ai-peer-review",
+      "collection": "ai-core",
+      "title": "Artificial intelligence for peer review",
+      "authors": [
+        "Rezarta Islamaj",
+        "Donald C. Comeau",
+        "Lana Yeganova",
+        "Shubo Tian",
+        "Won Kim",
+        "Thomas Lemberger",
+        "Kiril Gashteovski",
+        "Zhiyong Lu"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Nature Computational Science",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1038/s43588-026-01085-8",
+      "url": "https://www.nature.com/articles/s43588-026-01085-8",
+      "official_url": "https://www.nature.com/articles/s43588-026-01085-8",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability"
+      ],
+      "summary_zh": "作者结合已有研究与出版政策，把审稿任务分为可自动核查的项目、需人工复核的辅助分析，以及由人负责的评价判断。",
+      "relevance_zh": "讨论哪些任务有明确核对标准，以及编辑与评审人应在哪些环节承担责任。",
+      "limitations_zh": "这篇观点文章提出分工框架，实施效果仍需用实际审稿过程检验。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-25",
+      "verification_note_zh": "期刊页面可读索引标明 Perspective，2026 年 12 月 15 日上线。按出版社登记核对作者和 DOI。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s43588-026-01085-8",
+          "role": "publication",
+          "note_zh": "期刊页面可读索引标明 Perspective，2026 年 12 月 15 日上线。按出版社登记核对作者和 DOI。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43588-026-01085-8",
+          "role": "content",
+          "note_zh": "期刊页面索引中的摘要、研究清单与政策资料说明。"
+        }
+      ]
+    },
+    {
+      "id": "howell-2026-prestige-audit",
+      "collection": "ai-core",
+      "title": "Prestige over merit: an adapted audit of LLM bias in peer review",
+      "authors": [
+        "Anthony Howell",
+        "Jieshu Wang",
+        "Luyu Du",
+        "Julia Melkers",
+        "Varshil Shah"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1038/s41598-026-75468-2",
+      "url": "https://www.nature.com/articles/s41598-026-75468-2",
+      "official_url": "https://www.nature.com/articles/s41598-026-75468-2",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "inequality",
+        "methods"
+      ],
+      "summary_zh": "研究随机改变稿件上的作者身份，让多个模型角色评审内容相同的论文。作者报告，公开身份时的拒稿建议少于匿名条件，机构声望是影响建议的重要线索。",
+      "relevance_zh": "保持稿件内容不变，有助于判断评审建议对署名信息的敏感性。",
+      "limitations_zh": "模拟使用特定学科的高质量稿件，模型给出的建议与真实编辑决定仍有距离。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-25",
+      "verification_note_zh": "期刊页面可读索引及出版登记核对，2026 年 12 月 21 日上线，第 16 卷，文章号 43468。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41598-026-75468-2",
+          "role": "publication",
+          "note_zh": "期刊页面可读索引及出版登记核对，2026 年 12 月 21 日上线，第 16 卷，文章号 43468。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-026-75468-2",
+          "role": "content",
+          "note_zh": "期刊页面索引中的研究摘要，含随机分配身份和匿名对照。"
+        }
+      ]
+    },
+    {
+      "id": "purkayastha-2026-reviewing-reviewer",
+      "collection": "ai-core",
+      "title": "Reviewing the Reviewer : LLM-Assisted Reviewer Feedback Generation for Guideline Compliance",
+      "authors": [
+        "Sukannya Purkayastha",
+        "Qile Wan",
+        "Anne Lauscher",
+        "Lizhen Qu",
+        "Iryna Gurevych"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.1317",
+      "url": "https://aclanthology.org/2026.emnlp-main.1317/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.1317/",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "methods"
+      ],
+      "summary_zh": "研究将审稿意见拆成论证片段，识别批评笼统、理由欠缺等问题，再按评审指南给审稿人提出针对性反馈。作者在受控改写任务中观察到违规项减少。",
+      "relevance_zh": "把模型评价对象换成审稿意见本身，可以单独检验反馈是否更具体、更符合规范。",
+      "limitations_zh": "语料来自 ACL Rolling Review，文本合规程度无法直接代表录用决策质量。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "verification_note_zh": "ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1317/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1317.pdf",
+          "role": "content",
+          "note_zh": "出版摘要和正式 PDF 第 10 页的数据范围限制。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -4089,6 +4226,15 @@
         "jensen-2023-replication-finance"
       ],
       "scope_zh": "新增单篇论文元分析的方法对话、配套评论和金融学复现研究。按独立出版物计数，评论不作独立实证。"
+    },
+    {
+      "checked_on": "2026-12-25",
+      "added_ids": [
+        "islamaj-2026-ai-peer-review",
+        "howell-2026-prestige-audit",
+        "purkayastha-2026-reviewing-reviewer"
+      ],
+      "scope_zh": "新增一篇同行评审分工观点、一项作者身份模拟审计和一篇审稿反馈研究。"
     }
   ]
 }

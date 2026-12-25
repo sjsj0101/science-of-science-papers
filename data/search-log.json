@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -503,6 +503,13 @@
       "checked_on": "2026-12-24",
       "scope_zh": "EDITH 返回四条，将同一篇金融复现研究的两条记录合并，另核实方法对话主文和评论的独立署名与页码。共收三条。",
       "limitations_zh": "依据期刊卷期目录、出版商摘要和正式登记核验。评论采用修订后摘要。没有独立重跑分析。"
+    },
+    {
+      "query": "publication process, peer review quality, reviewer bias, replication studies, reproducibility crisis",
+      "source": "EDITH, ACL Anthology, Nature Computational Science, Scientific Reports and Crossref",
+      "checked_on": "2026-12-25",
+      "scope_zh": "EDITH 未命中。比对审稿流程、作者身份和质量反馈研究，新增两篇期刊文章与一篇 EMNLP 主会论文。",
+      "limitations_zh": "通过期刊原页索引与出版登记核对观点和模拟审计。主会论文另读正式 PDF 局限段落。未复现。"
     }
   ],
   "candidates": [

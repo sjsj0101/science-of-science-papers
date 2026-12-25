@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**80 篇论文 · 6 个研究主题 · 中文导读**
+**83 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-24**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-25**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 80 |
-| SoS 核心（AI 与科研 / 经典与制度） | 63（32 / 31） |
+| 收录论文 | 83 |
+| SoS 核心（AI 与科研 / 经典与制度） | 66（35 / 31） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -56,7 +56,7 @@
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 32 | [主题页](topics/peer-review-and-reliability.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 35 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -175,6 +175,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2025 · Journal of Consumer Psychology<br>观点 / 评论 | <a id="mcshane-2025-single-paper-meta"></a>[Single paper meta-analysis is unavoidable](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1462)<br>[解读与来源](topics/peer-review-and-reliability.md#mcshane-2025-single-paper-meta) | 帮助读者检查文章结论能否代表全部实验，以及叙述性总结是否掩盖了效应的变动。 | 元研究、理论与治理 |
 | 2025 · Journal of Consumer Psychology<br>观点 / 评论 | <a id="wheeler-2025-single-paper-comments"></a>[Comments on “Single paper meta-analysis is unavoidable”](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.70002)<br>[解读与来源](topics/peer-review-and-reliability.md#wheeler-2025-single-paper-comments) | 与主文配读，可以追问读者需要了解的是典型效应、结果变动范围，还是与实际决策相关的变化量。 | 元研究、理论与治理 |
 | 2023 · The Journal of Finance<br>期刊研究 | <a id="jensen-2023-replication-finance"></a>[Is There a Replication Crisis in Finance?](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)<br>[解读与来源](topics/peer-review-and-reliability.md#jensen-2023-replication-finance) | 提供了金融学中如何界定复现、处理大量相关检验并利用样本外证据的具体案例。 | 元研究、理论与治理 |
+| 2026 · Nature Computational Science<br>观点 / 评论 | <a id="islamaj-2026-ai-peer-review"></a>[Artificial intelligence for peer review](https://www.nature.com/articles/s43588-026-01085-8)<br>[解读与来源](topics/peer-review-and-reliability.md#islamaj-2026-ai-peer-review) | 讨论哪些任务有明确核对标准，以及编辑与评审人应在哪些环节承担责任。 | SoS 核心 · AI 与科研 |
+| 2026 · Scientific Reports<br>期刊研究 | <a id="howell-2026-prestige-audit"></a>[Prestige over merit: an adapted audit of LLM bias in peer review](https://www.nature.com/articles/s41598-026-75468-2)<br>[解读与来源](topics/peer-review-and-reliability.md#howell-2026-prestige-audit) | 保持稿件内容不变，有助于判断评审建议对署名信息的敏感性。 | SoS 核心 · AI 与科研 |
+| 2026 · EMNLP<br>会议论文 | <a id="purkayastha-2026-reviewing-reviewer"></a>[Reviewing the Reviewer : LLM-Assisted Reviewer Feedback Generation for Guideline Compliance](https://aclanthology.org/2026.emnlp-main.1317/)<br>[解读与来源](topics/peer-review-and-reliability.md#purkayastha-2026-reviewing-reviewer) | 把模型评价对象换成审稿意见本身，可以单独检验反馈是否更具体、更符合规范。 | SoS 核心 · AI 与科研 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -203,7 +206,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 32 |
+| SoS 核心 · AI 与科研 | 35 |
 | SoS 核心 · 经典与科研制度 | 31 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
@@ -213,9 +216,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 9 篇、期刊研究 51 篇、观点 / 评论 17 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
+已发表条目类型：会议论文 10 篇、期刊研究 52 篇、观点 / 评论 18 篇、政策分析（含实证） 1 篇、综述 2 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 27 篇、部分正文 / 图表 53 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 29 篇、部分正文 / 图表 54 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

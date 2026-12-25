@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 32 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 35 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -41,6 +41,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 30. [Single paper meta-analysis is unavoidable](#mcshane-2025-single-paper-meta)（2025）
 31. [Comments on “Single paper meta-analysis is unavoidable”](#wheeler-2025-single-paper-comments)（2025）
 32. [Is There a Replication Crisis in Finance?](#jensen-2023-replication-finance)（2023）
+33. [Artificial intelligence for peer review](#islamaj-2026-ai-peer-review)（2026）
+34. [Prestige over merit: an adapted audit of LLM bias in peer review](#howell-2026-prestige-audit)（2026）
+35. [Reviewing the Reviewer : LLM-Assisted Reviewer Feedback Generation for Guideline Compliance](#purkayastha-2026-reviewing-reviewer)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1002,5 +1005,95 @@ Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。
 
 - [publication](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)：Wiley 列 2023 年 5 月 26 日首次在线，78 卷 5 期，2465–2518 页。
 - [content](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13249)：核对出版摘要和期刊目录。
+
+</details>
+
+<a id="islamaj-2026-ai-peer-review"></a>
+
+## Artificial intelligence for peer review
+
+**2026 · Nature Computational Science · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Rezarta Islamaj; Donald C. Comeau; Lana Yeganova; Shubo Tian; Won Kim; Thomas Lemberger; Kiril Gashteovski; Zhiyong Lu
+
+[论文](https://www.nature.com/articles/s43588-026-01085-8) · [正式来源](https://www.nature.com/articles/s43588-026-01085-8)
+
+作者结合已有研究与出版政策，把审稿任务分为可自动核查的项目、需人工复核的辅助分析，以及由人负责的评价判断。
+
+**为什么读：**讨论哪些任务有明确核对标准，以及编辑与评审人应在哪些环节承担责任。
+
+**限制：**这篇观点文章提出分工框架，实施效果仍需用实际审稿过程检验。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-25 · 摘要</summary>
+
+期刊页面可读索引标明 Perspective，2026 年 12 月 15 日上线。按出版社登记核对作者和 DOI。
+
+- [publication](https://www.nature.com/articles/s43588-026-01085-8)：期刊页面可读索引标明 Perspective，2026 年 12 月 15 日上线。按出版社登记核对作者和 DOI。
+- [content](https://www.nature.com/articles/s43588-026-01085-8)：期刊页面索引中的摘要、研究清单与政策资料说明。
+
+</details>
+
+<a id="howell-2026-prestige-audit"></a>
+
+## Prestige over merit: an adapted audit of LLM bias in peer review
+
+**2026 · Scientific Reports · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Anthony Howell; Jieshu Wang; Luyu Du; Julia Melkers; Varshil Shah
+
+[论文](https://www.nature.com/articles/s41598-026-75468-2) · [正式来源](https://www.nature.com/articles/s41598-026-75468-2)
+
+研究随机改变稿件上的作者身份，让多个模型角色评审内容相同的论文。作者报告，公开身份时的拒稿建议少于匿名条件，机构声望是影响建议的重要线索。
+
+**为什么读：**保持稿件内容不变，有助于判断评审建议对署名信息的敏感性。
+
+**限制：**模拟使用特定学科的高质量稿件，模型给出的建议与真实编辑决定仍有距离。未复现。
+
+标签：AI 与科研 / 同行评议 / 机会与不平等 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-25 · 摘要</summary>
+
+期刊页面可读索引及出版登记核对，2026 年 12 月 21 日上线，第 16 卷，文章号 43468。
+
+- [publication](https://www.nature.com/articles/s41598-026-75468-2)：期刊页面可读索引及出版登记核对，2026 年 12 月 21 日上线，第 16 卷，文章号 43468。
+- [content](https://www.nature.com/articles/s41598-026-75468-2)：期刊页面索引中的研究摘要，含随机分配身份和匿名对照。
+
+</details>
+
+<a id="purkayastha-2026-reviewing-reviewer"></a>
+
+## Reviewing the Reviewer : LLM-Assisted Reviewer Feedback Generation for Guideline Compliance
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Sukannya Purkayastha; Qile Wan; Anne Lauscher; Lizhen Qu; Iryna Gurevych
+
+[论文](https://aclanthology.org/2026.emnlp-main.1317/) · [正式来源](https://aclanthology.org/2026.emnlp-main.1317/)
+
+研究将审稿意见拆成论证片段，识别批评笼统、理由欠缺等问题，再按评审指南给审稿人提出针对性反馈。作者在受控改写任务中观察到违规项减少。
+
+**为什么读：**把模型评价对象换成审稿意见本身，可以单独检验反馈是否更具体、更符合规范。
+
+**限制：**语料来自 ACL Rolling Review，文本合规程度无法直接代表录用决策质量。未复现。
+
+标签：AI 与科研 / 同行评议 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-25 · 部分正文 / 图表</summary>
+
+ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.1317/)：ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。
+- [content](https://aclanthology.org/2026.emnlp-main.1317.pdf)：出版摘要和正式 PDF 第 10 页的数据范围限制。
 
 </details>
