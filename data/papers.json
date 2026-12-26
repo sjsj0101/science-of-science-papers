@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-25",
+  "snapshot_date": "2026-12-26",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -115,7 +115,8 @@
         "messeri-2024-illusions-understanding",
         "lu-2026-end-to-end-ai-research",
         "shao-2026-sciscigpt",
-        "liu-2026-scientific-maturity"
+        "liu-2026-scientific-maturity",
+        "liu-2026-science-of-science-agents"
       ]
     },
     {
@@ -207,7 +208,10 @@
         "jensen-2023-replication-finance",
         "islamaj-2026-ai-peer-review",
         "howell-2026-prestige-audit",
-        "purkayastha-2026-reviewing-reviewer"
+        "purkayastha-2026-reviewing-reviewer",
+        "gupta-2022-editorial-discretion",
+        "heo-2026-acceptance-process",
+        "kuznetsov-2026-review-quality"
       ]
     },
     {
@@ -4009,6 +4013,180 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "gupta-2022-editorial-discretion",
+      "collection": "foundations",
+      "title": "Editorial: There Are Promises to Keep and Miles to Go Before I Leave…",
+      "authors": [
+        "Alok Gupta"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Information Systems Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1287/isre.2022.1173",
+      "url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1173",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1173",
+      "tags": [
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "卸任主编回顾期刊如何处理评审分歧。他描述了送审前让编辑提前沟通的做法，并鼓励资深编辑在审稿人意见长期不一致时承担裁决责任。",
+      "relevance_zh": "这篇社论提供了编辑如何分配决策责任的一手叙述，便于区分审稿建议与最终裁决。",
+      "limitations_zh": "材料来自一位主编的任期回顾，不能据此估计制度变化对录用公平性或审稿速度的影响。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "verification_note_zh": "INFORMS 标注 Editorial，2022 年 12 月 1 日上线，第 33 卷第 4 期，1119–1125 页。",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1173",
+          "role": "publication",
+          "note_zh": "INFORMS 标注 Editorial，2022 年 12 月 1 日上线，第 33 卷第 4 期，1119–1125 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/isre.2022.1173#page=3",
+          "role": "content",
+          "note_zh": "正式 PDF 第 1 页的申诉经历和第 3 页的编辑分工、审稿分歧与裁决说明。"
+        }
+      ]
+    },
+    {
+      "id": "heo-2026-acceptance-process",
+      "collection": "foundations",
+      "title": "What Drives Paper Acceptance? A Process-Centric Analysis of Modern Peer Review",
+      "authors": [
+        "Inbum Heo",
+        "Goun Pyeon",
+        "Hyungjin Ahn",
+        "Sangkeun Jung"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.1123",
+      "url": "https://aclanthology.org/2026.emnlp-main.1123/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.1123/",
+      "tags": [
+        "peer-review",
+        "methods"
+      ],
+      "summary_zh": "作者把投稿文本、提交时点、答辩交流和审稿人分歧放在同一条评审时间线上。分析 ICLR 的公开记录后，作者发现，及时回应实质问题、化解分歧与较高录用概率相关。",
+      "relevance_zh": "同样的初评意见可能对应不同的后续讨论，忽略答辩环节会漏掉影响评审过程的重要信息。",
+      "limitations_zh": "观察数据只涵盖 ICLR 公开互动，线下沟通与未观测的稿件质量都可能影响结果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "verification_note_zh": "ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 25711–25731。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1123/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 25711–25731。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1123.pdf",
+          "role": "content",
+          "note_zh": "出版摘要与正式 PDF 第 8 页的相关性和数据覆盖限制。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.25701",
+          "role": "metadata",
+          "note_zh": "同题预印本的作者顺序与出版版不同，本条采用正式署名顺序。"
+        }
+      ],
+      "track": "main"
+    },
+    {
+      "id": "kuznetsov-2026-review-quality",
+      "collection": "foundations",
+      "title": "Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time",
+      "authors": [
+        "Ilia Kuznetsov",
+        "Rohan Kumar Nayak",
+        "Alla Rozovskaya",
+        "Iryna Gurevych"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.1273",
+      "url": "https://aclanthology.org/2026.emnlp-main.1273/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.1273/",
+      "tags": [
+        "peer-review",
+        "methods",
+        "reliability"
+      ],
+      "summary_zh": "作者从编辑和作者能否用上审稿意见出发，用语言模型和轻量指标估计评审质量，再与人工评分比较。按这些指标衡量，所考察的会议与年份之间没有一致的质量中位数下降趋势。",
+      "relevance_zh": "把投稿量增长与审稿质量的长期变化分开检验，并提供了人工校验的参照。",
+      "limitations_zh": "不同维度的合并方式会影响结果，中位数稳定仍可能掩盖部分领域或低质量评审的变化。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "verification_note_zh": "ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1273/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1273.pdf",
+          "role": "content",
+          "note_zh": "出版摘要与正式 PDF 第 9 页对质量代理指标和聚合方法的讨论。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2601.15172",
+          "role": "metadata",
+          "note_zh": "预印本第二作者采用简写，署名以正式论文集为准。"
+        }
+      ],
+      "track": "main"
+    },
+    {
+      "id": "liu-2026-science-of-science-agents",
+      "collection": "ai-core",
+      "title": "AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges",
+      "authors": [
+        "Yixuan Liu",
+        "Yicheng Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "review",
+      "publication_status": "published",
+      "doi": "10.18653/v1/2026.findings-acl.1804",
+      "url": "https://aclanthology.org/2026.findings-acl.1804/",
+      "official_url": "https://aclanthology.org/2026.findings-acl.1804/",
+      "tags": [
+        "ai-science",
+        "knowledge-production",
+        "methods"
+      ],
+      "summary_zh": "作者按研究任务梳理智能体在科学学研究中的用途，区分模拟引用与合作行为的系统，以及协助研究者分析文献数据的工具。综述指出，数据偏差和评估标准会影响两类结果的可信度。",
+      "relevance_zh": "研究合作网络形成时，应分别核对模拟能否解释真实网络、分析工具能否准确处理观测数据。",
+      "limitations_zh": "综述聚焦为科学学设计的系统，不能据此推断采用智能体对科研产出的因果影响。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "verification_note_zh": "ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–36211。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.1804/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–36211。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-acl.1804.pdf",
+          "role": "content",
+          "note_zh": "出版摘要与正式 PDF 第 9 页对系统纳入范围的说明。"
+        }
+      ],
+      "track": "findings"
     }
   ],
   "incremental_updates": [
@@ -4235,6 +4413,16 @@
         "purkayastha-2026-reviewing-reviewer"
       ],
       "scope_zh": "新增一篇同行评审分工观点、一项作者身份模拟审计和一篇审稿反馈研究。"
+    },
+    {
+      "checked_on": "2026-12-26",
+      "added_ids": [
+        "gupta-2022-editorial-discretion",
+        "heo-2026-acceptance-process",
+        "kuznetsov-2026-review-quality",
+        "liu-2026-science-of-science-agents"
+      ],
+      "scope_zh": "新增一篇编辑裁决社论、两篇同行评审过程与质量研究、一篇科学学智能体综述。"
     }
   ]
 }

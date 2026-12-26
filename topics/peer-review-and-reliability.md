@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 35 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 38 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -44,6 +44,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 33. [Artificial intelligence for peer review](#islamaj-2026-ai-peer-review)（2026）
 34. [Prestige over merit: an adapted audit of LLM bias in peer review](#howell-2026-prestige-audit)（2026）
 35. [Reviewing the Reviewer : LLM-Assisted Reviewer Feedback Generation for Guideline Compliance](#purkayastha-2026-reviewing-reviewer)（2026）
+36. [Editorial: There Are Promises to Keep and Miles to Go Before I Leave…](#gupta-2022-editorial-discretion)（2022）
+37. [What Drives Paper Acceptance? A Process-Centric Analysis of Modern Peer Review](#heo-2026-acceptance-process)（2026）
+38. [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](#kuznetsov-2026-review-quality)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1095,5 +1098,97 @@ ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。
 
 - [publication](https://aclanthology.org/2026.emnlp-main.1317/)：ACL Anthology 核实 EMNLP 2026 主会、DOI 及页码 29968–30008。
 - [content](https://aclanthology.org/2026.emnlp-main.1317.pdf)：出版摘要和正式 PDF 第 10 页的数据范围限制。
+
+</details>
+
+<a id="gupta-2022-editorial-discretion"></a>
+
+## Editorial: There Are Promises to Keep and Miles to Go Before I Leave…
+
+**2022 · Information Systems Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Alok Gupta
+
+[论文](https://pubsonline.informs.org/doi/10.1287/isre.2022.1173) · [正式来源](https://pubsonline.informs.org/doi/10.1287/isre.2022.1173)
+
+卸任主编回顾期刊如何处理评审分歧。他描述了送审前让编辑提前沟通的做法，并鼓励资深编辑在审稿人意见长期不一致时承担裁决责任。
+
+**为什么读：**这篇社论提供了编辑如何分配决策责任的一手叙述，便于区分审稿建议与最终裁决。
+
+**限制：**材料来自一位主编的任期回顾，不能据此估计制度变化对录用公平性或审稿速度的影响。未复现。
+
+标签：同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-26 · 部分正文 / 图表</summary>
+
+INFORMS 标注 Editorial，2022 年 12 月 1 日上线，第 33 卷第 4 期，1119–1125 页。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/isre.2022.1173)：INFORMS 标注 Editorial，2022 年 12 月 1 日上线，第 33 卷第 4 期，1119–1125 页。
+- [content](https://pubsonline.informs.org/doi/pdf/10.1287/isre.2022.1173#page=3)：正式 PDF 第 1 页的申诉经历和第 3 页的编辑分工、审稿分歧与裁决说明。
+
+</details>
+
+<a id="heo-2026-acceptance-process"></a>
+
+## What Drives Paper Acceptance? A Process-Centric Analysis of Modern Peer Review
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Inbum Heo; Goun Pyeon; Hyungjin Ahn; Sangkeun Jung
+
+[论文](https://aclanthology.org/2026.emnlp-main.1123/) · [正式来源](https://aclanthology.org/2026.emnlp-main.1123/)
+
+作者把投稿文本、提交时点、答辩交流和审稿人分歧放在同一条评审时间线上。分析 ICLR 的公开记录后，作者发现，及时回应实质问题、化解分歧与较高录用概率相关。
+
+**为什么读：**同样的初评意见可能对应不同的后续讨论，忽略答辩环节会漏掉影响评审过程的重要信息。
+
+**限制：**观察数据只涵盖 ICLR 公开互动，线下沟通与未观测的稿件质量都可能影响结果。未复现。
+
+标签：同行评议 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-26 · 部分正文 / 图表</summary>
+
+ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 25711–25731。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.1123/)：ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 25711–25731。
+- [content](https://aclanthology.org/2026.emnlp-main.1123.pdf)：出版摘要与正式 PDF 第 8 页的相关性和数据覆盖限制。
+- [metadata](https://arxiv.org/abs/2509.25701)：同题预印本的作者顺序与出版版不同，本条采用正式署名顺序。
+
+</details>
+
+<a id="kuznetsov-2026-review-quality"></a>
+
+## Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Ilia Kuznetsov; Rohan Kumar Nayak; Alla Rozovskaya; Iryna Gurevych
+
+[论文](https://aclanthology.org/2026.emnlp-main.1273/) · [正式来源](https://aclanthology.org/2026.emnlp-main.1273/)
+
+作者从编辑和作者能否用上审稿意见出发，用语言模型和轻量指标估计评审质量，再与人工评分比较。按这些指标衡量，所考察的会议与年份之间没有一致的质量中位数下降趋势。
+
+**为什么读：**把投稿量增长与审稿质量的长期变化分开检验，并提供了人工校验的参照。
+
+**限制：**不同维度的合并方式会影响结果，中位数稳定仍可能掩盖部分领域或低质量评审的变化。未复现。
+
+标签：同行评议 / 测量与识别 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-26 · 部分正文 / 图表</summary>
+
+ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.1273/)：ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。
+- [content](https://aclanthology.org/2026.emnlp-main.1273.pdf)：出版摘要与正式 PDF 第 9 页对质量代理指标和聚合方法的讨论。
+- [metadata](https://arxiv.org/abs/2601.15172)：预印本第二作者采用简写，署名以正式论文集为准。
 
 </details>

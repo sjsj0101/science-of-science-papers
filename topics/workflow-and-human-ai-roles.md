@@ -5,7 +5,7 @@
 
 AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责任？从科学学的问题地图出发，对照技术综述、学科实践框架、认知风险和自动化系统案例；能力演示与规范建议不等于真实科研收益已得到验证。
 
-本主题 7 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 8 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -16,6 +16,7 @@ AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责�
 5. [Towards end-to-end automation of AI research](#lu-2026-end-to-end-ai-research)（2026）
 6. [SciSciGPT: advancing human–AI collaboration in the science of science](#shao-2026-sciscigpt)（2026）
 7. [AI-driven scientific discovery requires scientific maturity beyond model opacity](#liu-2026-scientific-maturity)（2026）
+8. [AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges](#liu-2026-science-of-science-agents)（2026）
 
 <a id="fortunato-2018-science-of-science"></a>
 
@@ -224,5 +225,35 @@ Yuqiang Liu; Siguang Zhang
 
 - [publication](https://link.springer.com/article/10.1007/s44163-026-02577-2)：官方最终出版身份与摘要直接核验；不是预印本、新闻或系统性能基准。
 - [content](https://link.springer.com/article/10.1007/s44163-026-02577-2)：引言、四维框架及案例选择/比较选段；未通读全部引文和争议原文，不将框架转成已验证评分工具。
+
+</details>
+
+<a id="liu-2026-science-of-science-agents"></a>
+
+## AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges
+
+**2026 · Findings of ACL · 综述**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Yixuan Liu; Yicheng Zhang
+
+[论文](https://aclanthology.org/2026.findings-acl.1804/) · [正式来源](https://aclanthology.org/2026.findings-acl.1804/)
+
+作者按研究任务梳理智能体在科学学研究中的用途，区分模拟引用与合作行为的系统，以及协助研究者分析文献数据的工具。综述指出，数据偏差和评估标准会影响两类结果的可信度。
+
+**为什么读：**研究合作网络形成时，应分别核对模拟能否解释真实网络、分析工具能否准确处理观测数据。
+
+**限制：**综述聚焦为科学学设计的系统，不能据此推断采用智能体对科研产出的因果影响。未复现。
+
+标签：AI 与科研 / 科研生产 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-26 · 部分正文 / 图表</summary>
+
+ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–36211。
+
+- [publication](https://aclanthology.org/2026.findings-acl.1804/)：ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–36211。
+- [content](https://aclanthology.org/2026.findings-acl.1804.pdf)：出版摘要与正式 PDF 第 9 页对系统纳入范围的说明。
 
 </details>
