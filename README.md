@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**87 篇论文 · 6 个研究主题 · 中文导读**
+**96 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-26**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-27**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 87 |
-| SoS 核心（AI 与科研 / 经典与制度） | 70（36 / 34） |
+| 收录论文 | 96 |
+| SoS 核心（AI 与科研 / 经典与制度） | 79（38 / 41） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -54,10 +54,10 @@
 | --- | ---: | --- |
 | [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 8 | [主题页](topics/workflow-and-human-ai-roles.md) |
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
-| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 10 | [主题页](topics/innovation-and-knowledge-evolution.md) |
-| [科学文献：形成、传播与失真](#scientific-literature) | 14 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 38 | [主题页](topics/peer-review-and-reliability.md) |
-| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 12 | [主题页](topics/organizations-resources-and-incentives.md) |
+| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 11 | [主题页](topics/innovation-and-knowledge-evolution.md) |
+| [科学文献：形成、传播与失真](#scientific-literature) | 16 | [主题页](topics/scientific-literature.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 43 | [主题页](topics/peer-review-and-reliability.md) |
+| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 13 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
 
@@ -112,6 +112,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2026 · Research Policy<br>期刊研究 | <a id="bianchini-2026-ai-science-when-where"></a>[AI in science: When and where it makes a difference](https://doi.org/10.1016/j.respol.2026.105478)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#bianchini-2026-ai-science-when-where) | 把“AI是否促进科学”细化为领域条件与知识结构下的异质性问题。 | SoS 核心 · AI 与科研 |
 | 2026 · Nature<br>期刊研究 | <a id="hao-2026-ai-impact-science-focus"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://doi.org/10.1038/s41586-025-09922-y)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#hao-2026-ai-impact-science-focus) | 同时连接 AI 工具采用、科研职业收益、研究多样性和知识集中度。 | SoS 核心 · AI 与科研 |
 | 2025 · Econometrica<br>期刊研究 | <a id="carnehl-2025-quest-knowledge"></a>[A Quest for Knowledge](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#carnehl-2025-quest-knowledge) | 直接研究科学知识积累和探索激励，作为SoS理论基础，帮助区分当前发现价值与对后续研究的外部影响。 | SoS 核心 · 经典与科研制度 |
+| 2023 · MIS Quarterly<br>观点 / 评论 | <a id="burton-jones-2023-editing-innovation"></a>[Editor's Comments: Editing Innovation in MIS Quarterly](https://aisel.aisnet.org/misq/vol47/iss3/2/)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#burton-jones-2023-editing-innovation) | 把期刊本身作为创新的研究对象，有助于区分办刊流程变化与所发表论文的新颖性。 | SoS 核心 · 经典与科研制度 |
 
 <a id="scientific-literature"></a>
 
@@ -135,6 +136,8 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2026 · Integrating Materials and Manufacturing Innovation<br>期刊研究 | <a id="schneider-2026-agentic-paper"></a>[Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora](https://link.springer.com/article/10.1007/s40192-026-00487-w)<br>[解读与来源](topics/scientific-literature.md#schneider-2026-agentic-paper) | 主要对象是AI参与下的科研知识组织与传播，而非材料预测精度，因此归AI与科研核心；并不作为科研生产率改善的证据。 | SoS 核心 · AI 与科研 |
 | 2026 · Journal of Documentation<br>期刊研究 | <a id="pugliese-2026-agentic-publications"></a>[Agentic publications: redesigning scientific publishing in the age of thinking large language models](https://www.emerald.com/jd/article/82/7/125/1340431/Agentic-publications-redesigning-scientific)<br>[解读与来源](topics/scientific-literature.md#pugliese-2026-agentic-publications) | 直接讨论AI参与下的科研知识组织、传播与出版制度，归AI与科研核心；与Agentic Paper为不同作者和DOI的独立工作。 | SoS 核心 · AI 与科研 |
 | 2026 · npj Digital Medicine<br>观点 / 评论 | <a id="feng-2026-writing-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8)<br>[解读与来源](topics/scientific-literature.md#feng-2026-writing-empirical-evaluation) | 直接连接AI辅助写作、科学传播及参与机会；提供观察性描述与评价框架。 | SoS 核心 · AI 与科研 |
+| 2026 · EMNLP<br>会议论文 | <a id="liu-2026-citing-less-critically"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/)<br>[解读与来源](topics/scientific-literature.md#liu-2026-citing-less-critically) | 同一个引用总量可以对应不同的批评程度与知识来源，评价辅助写作时应同时看引用对象和引用方式。 | SoS 核心 · AI 与科研 |
+| 2026 · EMNLP<br>会议论文 | <a id="kunilovskaya-2026-annotation-reporting"></a>[Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](https://aclanthology.org/2026.emnlp-main.396/)<br>[解读与来源](topics/scientific-literature.md#kunilovskaya-2026-annotation-reporting) | 把注意力从数据集规模转向产生这些数据的人员与过程，便于比较不同会议和年份的报告规范。 | SoS 核心 · 经典与科研制度 |
 
 <a id="peer-review-and-reliability"></a>
 
@@ -182,6 +185,11 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2022 · Information Systems Research<br>观点 / 评论 | <a id="gupta-2022-editorial-discretion"></a>[Editorial: There Are Promises to Keep and Miles to Go Before I Leave…](https://pubsonline.informs.org/doi/10.1287/isre.2022.1173)<br>[解读与来源](topics/peer-review-and-reliability.md#gupta-2022-editorial-discretion) | 这篇社论提供了编辑如何分配决策责任的一手叙述，便于区分审稿建议与最终裁决。 | SoS 核心 · 经典与科研制度 |
 | 2026 · EMNLP<br>会议论文 | <a id="heo-2026-acceptance-process"></a>[What Drives Paper Acceptance? A Process-Centric Analysis of Modern Peer Review](https://aclanthology.org/2026.emnlp-main.1123/)<br>[解读与来源](topics/peer-review-and-reliability.md#heo-2026-acceptance-process) | 同样的初评意见可能对应不同的后续讨论，忽略答辩环节会漏掉影响评审过程的重要信息。 | SoS 核心 · 经典与科研制度 |
 | 2026 · EMNLP<br>会议论文 | <a id="kuznetsov-2026-review-quality"></a>[Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](topics/peer-review-and-reliability.md#kuznetsov-2026-review-quality) | 把投稿量增长与审稿质量的长期变化分开检验，并提供了人工校验的参照。 | SoS 核心 · 经典与科研制度 |
+| 2022 · Marketing Science<br>观点 / 评论 | <a id="toubia-2022-marketing-science-review"></a>[Editorial: A New Chapter or a New Page for Marketing Science?](https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338)<br>[解读与来源](topics/peer-review-and-reliability.md#toubia-2022-marketing-science-review) | 把出版时效拆成可观察的编辑步骤，便于讨论缩短等待与维持评审质量如何兼顾。 | SoS 核心 · 经典与科研制度 |
+| 2022 · Marketing Science<br>观点 / 评论 | <a id="aribarg-2022-frontiers-review"></a>[Editorial: Next Steps for Frontiers in Marketing Science](https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377)<br>[解读与来源](topics/peer-review-and-reliability.md#aribarg-2022-frontiers-review) | 栏目定位、篇幅和编辑分工共同决定了新研究进入期刊的路径。 | SoS 核心 · 经典与科研制度 |
+| 2024 · Journal of Consumer Research<br>观点 / 评论 | <a id="schmitt-2024-human-editors"></a>[Will We Be the Last Human Editors of JCR?](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115)<br>[解读与来源](topics/peer-review-and-reliability.md#schmitt-2024-human-editors) | 适合研究生成式 AI 进入出版流程后，编辑怎样界定哪些判断必须由人承担。 | SoS 核心 · AI 与科研 |
+| 2024 · MIS Quarterly<br>观点 / 评论 | <a id="brown-2024-misq-community"></a>[Editors Comments: A Community-Based View of MIS Quarterly](https://aisel.aisnet.org/misq/vol48/iss1/2/)<br>[解读与来源](topics/peer-review-and-reliability.md#brown-2024-misq-community) | 把单轮审稿速度与文章走完出版流程的总时间分开，便于解释两项指标为何可能不同步。 | SoS 核心 · 经典与科研制度 |
+| 2025 · MIS Quarterly<br>观点 / 评论 | <a id="sun-2025-novelty-rigor"></a>[Rebalancing Novelty with Rigor and Relevance in Information Systems Research](https://aisel.aisnet.org/misq/vol49/iss3/4/)<br>[解读与来源](topics/peer-review-and-reliability.md#sun-2025-novelty-rigor) | 可用于分析“缺少新意”这类评语能否明确指出理论、方法或现实问题上的不足。 | SoS 核心 · 经典与科研制度 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -203,6 +211,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2022 · Management Science<br>期刊研究 | <a id="mohnen-2022-stars-brokers"></a>[Stars and Brokers: Knowledge Spillovers Among Medical Scientists](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4032)<br>[解读与来源](topics/organizations-resources-and-incentives.md#mohnen-2022-stars-brokers) | 为研究科研团队中的知识流动和网络桥梁提供基础对照，帮助区分合作数量与非冗余信息渠道。 | SoS 核心 · 经典与科研制度 |
 | 2026 · Management Science<br>期刊研究 | <a id="denrell-2026-absorptive-capacity"></a>[The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)<br>[解读与来源](topics/organizations-resources-and-incentives.md#denrell-2026-absorptive-capacity) | 为理解学术知识共享与自主研究投入的关系提供机制参照；论文主要是一般组织学习理论，学术界是适用情境之一，归交叉研究而不计入SoS核心。 | 元研究、理论与治理 |
 | 2026 · Scientific Reports<br>期刊研究 | <a id="bianchini-2026-ai-supercomputing"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7)<br>[解读与来源](topics/organizations-resources-and-incentives.md#bianchini-2026-ai-supercomputing) | 把AI科研产出与计算基础设施、资源分布联系起来，可用于研究科研机会和制度条件。 | SoS 核心 · AI 与科研 |
+| 2024 · Journal of Consumer Research<br>观点 / 评论 | <a id="giesler-2024-jcr-epistemic-culture"></a>[Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](https://academic.oup.com/jcr/article/51/1/204/7672988)<br>[解读与来源](topics/organizations-resources-and-incentives.md#giesler-2024-jcr-epistemic-culture) | 提供了一个观察学术共同体如何形成贡献标准，以及新成员如何学习这些标准的案例。 | SoS 核心 · 经典与科研制度 |
 
 <a id="evidence-and-scope"></a>
 
@@ -210,8 +219,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 36 |
-| SoS 核心 · 经典与科研制度 | 34 |
+| SoS 核心 · AI 与科研 | 38 |
+| SoS 核心 · 经典与科研制度 | 41 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -220,9 +229,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 12 篇、期刊研究 52 篇、观点 / 评论 19 篇、政策分析（含实证） 1 篇、综述 3 篇。观点与综述分别标注。
+已发表条目类型：会议论文 14 篇、期刊研究 52 篇、观点 / 评论 26 篇、政策分析（含实证） 1 篇、综述 3 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 29 篇、部分正文 / 图表 58 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 30 篇、部分正文 / 图表 66 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -21,6 +21,7 @@
 10. [Stars and Brokers: Knowledge Spillovers Among Medical Scientists](#mohnen-2022-stars-brokers)（2022）
 11. [The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](#denrell-2026-absorptive-capacity)（2026）
 12. [Scientific discovery in the age of AI and supercomputing](#bianchini-2026-ai-supercomputing)（2026）
+13. [Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](#giesler-2024-jcr-epistemic-culture)（2024）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -381,5 +382,35 @@ Stefano Bianchini; Aldo Geuna; Fazliddin Shermatov
 
 - [publication](https://www.nature.com/articles/s41598-026-63438-7)：官方文章元数据确认正式发表身份。
 - [content](https://www.nature.com/articles/s41598-026-63438-7)：读取AI/HPC识别、结果、讨论局限和方法选段；补充材料未完整审阅。
+
+</details>
+
+<a id="giesler-2024-jcr-epistemic-culture"></a>
+
+## Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture
+
+**2024 · Journal of Consumer Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Markus Giesler
+
+[论文](https://academic.oup.com/jcr/article/51/1/204/7672988) · [正式来源](https://academic.oup.com/jcr/article/51/1/204/7672988)
+
+作者结合反思性文献和研究者访谈，讨论这本期刊如何界定合适的理论范围、差异化见解、有意义的影响与多学科视角。
+
+**为什么读：**提供了一个观察学术共同体如何形成贡献标准，以及新成员如何学习这些标准的案例。
+
+**限制：**本文是单一期刊的反思文章，不能把被访者的经验推广到整个消费研究领域。未复现。
+
+标签：科研制度与资源 / 科研生产
+
+<details>
+<summary>核验记录 · 2026-12-27 · 摘要</summary>
+
+Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209 页。按内容归为观点。
+
+- [publication](https://academic.oup.com/jcr/article/51/1/204/7672988)：Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209 页。按内容归为观点。
+- [content](https://academic.oup.com/jcr/article/51/1/204/7672988)：核读期刊页面可检索摘要，未读完整访谈内容。
 
 </details>

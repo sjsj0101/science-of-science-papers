@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -145,7 +145,8 @@
         "bianchini-2022-ai-emerging-method-invention",
         "bianchini-2026-ai-science-when-where",
         "hao-2026-ai-impact-science-focus",
-        "carnehl-2025-quest-knowledge"
+        "carnehl-2025-quest-knowledge",
+        "burton-jones-2023-editing-innovation"
       ]
     },
     {
@@ -166,7 +167,9 @@
         "choi-2026-submission-caps",
         "schneider-2026-agentic-paper",
         "pugliese-2026-agentic-publications",
-        "feng-2026-writing-empirical-evaluation"
+        "feng-2026-writing-empirical-evaluation",
+        "liu-2026-citing-less-critically",
+        "kunilovskaya-2026-annotation-reporting"
       ]
     },
     {
@@ -211,7 +214,12 @@
         "purkayastha-2026-reviewing-reviewer",
         "gupta-2022-editorial-discretion",
         "heo-2026-acceptance-process",
-        "kuznetsov-2026-review-quality"
+        "kuznetsov-2026-review-quality",
+        "toubia-2022-marketing-science-review",
+        "aribarg-2022-frontiers-review",
+        "schmitt-2024-human-editors",
+        "brown-2024-misq-community",
+        "sun-2025-novelty-rigor"
       ]
     },
     {
@@ -230,7 +238,8 @@
         "whited-2025-institutional-ties",
         "mohnen-2022-stars-brokers",
         "denrell-2026-absorptive-capacity",
-        "bianchini-2026-ai-supercomputing"
+        "bianchini-2026-ai-supercomputing",
+        "giesler-2024-jcr-epistemic-culture"
       ]
     }
   ],
@@ -4187,6 +4196,393 @@
         }
       ],
       "track": "findings"
+    },
+    {
+      "id": "toubia-2022-marketing-science-review",
+      "collection": "foundations",
+      "title": "Editorial: A New Chapter or a New Page for Marketing Science?",
+      "authors": [
+        "Olivier Toubia"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Marketing Science",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1287/mksc.2021.1338",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338",
+      "tags": [
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "新任主编把从投稿到接收的等待时间拆到编辑分派和评审轮次等环节，提出检查各环节耗时，并继续投入 Frontiers 栏目。",
+      "relevance_zh": "把出版时效拆成可观察的编辑步骤，便于讨论缩短等待与维持评审质量如何兼顾。",
+      "limitations_zh": "社论提出任期计划，实际执行情况及净效果需要另查流程数据。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "INFORMS 标为 Editorial，2021 年 11 月 30 日上线，按第 41 卷第 1 期（2022 年，1–6 页）归档。",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338",
+          "role": "publication",
+          "note_zh": "INFORMS 标为 Editorial，2021 年 11 月 30 日上线，按第 41 卷第 1 期（2022 年，1–6 页）归档。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2021.1338",
+          "role": "content",
+          "note_zh": "出版摘要及正式 PDF 关于分配评审人和评审轮次的选段。"
+        }
+      ]
+    },
+    {
+      "id": "aribarg-2022-frontiers-review",
+      "collection": "foundations",
+      "title": "Editorial: Next Steps for Frontiers in Marketing Science",
+      "authors": [
+        "Anocha Aribarg",
+        "Tat Chan",
+        "Preyas S. Desai",
+        "Nitin Mehta",
+        "Upender Subramanian",
+        "Olivier Toubia",
+        "Kenneth C. Wilbur"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Marketing Science",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1287/mksc.2022.1377",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377",
+      "tags": [
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "作者回顾 Frontiers 栏目后，说明哪些时效性问题适合短文，并提出让常规稿件的资深编辑团队共同分担该栏目的审理。",
+      "relevance_zh": "栏目定位、篇幅和编辑分工共同决定了新研究进入期刊的路径。",
+      "limitations_zh": "文中介绍的是栏目调整和过渡安排，未提供改革前后可比的效果估计。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "INFORMS 标为 Editorial，2022 年 8 月 8 日上线，第 41 卷第 5 期，871–872 页。",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377",
+          "role": "publication",
+          "note_zh": "INFORMS 标为 Editorial，2022 年 8 月 8 日上线，第 41 卷第 5 期，871–872 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2022.1377",
+          "role": "content",
+          "note_zh": "正式 PDF 第 3.1、3.2 节关于选题、篇幅和编辑分工。"
+        }
+      ]
+    },
+    {
+      "id": "schmitt-2024-human-editors",
+      "collection": "ai-core",
+      "title": "Will We Be the Last Human Editors of JCR?",
+      "authors": [
+        "Bernd Schmitt",
+        "June Cotte",
+        "Markus Giesler",
+        "Andrew T Stephen",
+        "Stacy Wood"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Journal of Consumer Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1093/jcr/ucae053",
+      "url": "https://academic.oup.com/jcr/article-abstract/51/3/451/7758115",
+      "official_url": "https://academic.oup.com/jcr/article-abstract/51/3/451/7758115",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "编辑团队以未来由谁主编期刊为引子，把 AI 参与研究、审稿与出版分开讨论，主张在每个环节说明人工贡献与工具的责任边界。",
+      "relevance_zh": "适合研究生成式 AI 进入出版流程后，编辑怎样界定哪些判断必须由人承担。",
+      "limitations_zh": "这是编辑团队的观点，无法据此推算人工岗位变化或评审质量。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "Oxford Academic 及出版登记核实 2024 年 9 月 16 日上线，第 51 卷第 3 期，451–454 页。作者在正文中明确称为社论。",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/jcr/article-abstract/51/3/451/7758115",
+          "role": "publication",
+          "note_zh": "Oxford Academic 及出版登记核实 2024 年 9 月 16 日上线，第 51 卷第 3 期，451–454 页。作者在正文中明确称为社论。"
+        },
+        {
+          "url": "https://academic.oup.com/jcr/article-abstract/51/3/451/7758115",
+          "role": "content",
+          "note_zh": "核读出版页面开放的开篇选段，未核读完整付费正文。"
+        }
+      ]
+    },
+    {
+      "id": "giesler-2024-jcr-epistemic-culture",
+      "collection": "foundations",
+      "title": "Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture",
+      "authors": [
+        "Markus Giesler"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Journal of Consumer Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1093/jcr/ucae016",
+      "url": "https://academic.oup.com/jcr/article/51/1/204/7672988",
+      "official_url": "https://academic.oup.com/jcr/article/51/1/204/7672988",
+      "tags": [
+        "institutions",
+        "knowledge-production"
+      ],
+      "summary_zh": "作者结合反思性文献和研究者访谈，讨论这本期刊如何界定合适的理论范围、差异化见解、有意义的影响与多学科视角。",
+      "relevance_zh": "提供了一个观察学术共同体如何形成贡献标准，以及新成员如何学习这些标准的案例。",
+      "limitations_zh": "本文是单一期刊的反思文章，不能把被访者的经验推广到整个消费研究领域。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209 页。按内容归为观点。",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/jcr/article/51/1/204/7672988",
+          "role": "publication",
+          "note_zh": "Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209 页。按内容归为观点。"
+        },
+        {
+          "url": "https://academic.oup.com/jcr/article/51/1/204/7672988",
+          "role": "content",
+          "note_zh": "核读期刊页面可检索摘要，未读完整访谈内容。"
+        }
+      ]
+    },
+    {
+      "id": "brown-2024-misq-community",
+      "collection": "foundations",
+      "title": "Editors Comments: A Community-Based View of MIS Quarterly",
+      "authors": [
+        "Sue Brown"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "MIS Quarterly",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://aisel.aisnet.org/misq/vol48/iss1/2/",
+      "official_url": "https://aisel.aisnet.org/misq/vol48/iss1/2/",
+      "tags": [
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "Brown 从期刊与学术共同体的关系出发，指出作者经历的等待取决于每轮耗时和总轮数，改善时效需要编辑与评审人共同参与。",
+      "relevance_zh": "把单轮审稿速度与文章走完出版流程的总时间分开，便于解释两项指标为何可能不同步。",
+      "limitations_zh": "这是新任主编的工作设想，未核验后续改革成效。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "AIS 期刊目录标为编辑评论，第 48 卷第 1 期，i–vi 页。作者按目录写作 Sue Brown，目录未列 DOI。",
+      "sources": [
+        {
+          "url": "https://aisel.aisnet.org/misq/vol48/iss1/2/",
+          "role": "publication",
+          "note_zh": "AIS 期刊目录标为编辑评论，第 48 卷第 1 期，i–vi 页。作者按目录写作 Sue Brown，目录未列 DOI。"
+        },
+        {
+          "url": "https://aisel.aisnet.org/misq/vol48/iss1/2/",
+          "role": "content",
+          "note_zh": "出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。"
+        }
+      ]
+    },
+    {
+      "id": "burton-jones-2023-editing-innovation",
+      "collection": "foundations",
+      "title": "Editor's Comments: Editing Innovation in MIS Quarterly",
+      "authors": [
+        "Andrew Burton-Jones"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "MIS Quarterly",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://aisel.aisnet.org/misq/vol47/iss3/2/",
+      "official_url": "https://aisel.aisnet.org/misq/vol47/iss3/2/",
+      "tags": [
+        "institutions",
+        "innovation"
+      ],
+      "summary_zh": "作者从主编任期经验讨论期刊创新，区分通过约稿、专刊和评审支持新成果，以及改变期刊自身的组织和运作方式。",
+      "relevance_zh": "把期刊本身作为创新的研究对象，有助于区分办刊流程变化与所发表论文的新颖性。",
+      "limitations_zh": "开篇提供分析框架和历史背景，无法据此比较不同改革措施的效果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录未列 DOI。",
+      "sources": [
+        {
+          "url": "https://aisel.aisnet.org/misq/vol47/iss3/2/",
+          "role": "publication",
+          "note_zh": "AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录未列 DOI。"
+        },
+        {
+          "url": "https://aisel.aisnet.org/misq/vol47/iss3/2/",
+          "role": "content",
+          "note_zh": "出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。"
+        }
+      ]
+    },
+    {
+      "id": "sun-2025-novelty-rigor",
+      "collection": "foundations",
+      "title": "Rebalancing Novelty with Rigor and Relevance in Information Systems Research",
+      "authors": [
+        "Heshan Sun",
+        "Wen Wen",
+        "Jason Bennett Thatcher",
+        "Michael Chau",
+        "Susan A. Brown"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "MIS Quarterly",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://aisel.aisnet.org/misq/vol49/iss3/4/",
+      "official_url": "https://aisel.aisnet.org/misq/vol49/iss3/4/",
+      "tags": [
+        "peer-review",
+        "innovation"
+      ],
+      "summary_zh": "编辑团队讨论新颖性在不同研究范式中的表现，提醒评审人具体说明新增贡献，避免把意外、复杂或有趣直接当成创新。",
+      "relevance_zh": "可用于分析“缺少新意”这类评语能否明确指出理论、方法或现实问题上的不足。",
+      "limitations_zh": "这些判断来自编辑经验，尚不能说明使用该框架会提高评审一致性。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名按目录核对，未列 DOI。",
+      "sources": [
+        {
+          "url": "https://aisel.aisnet.org/misq/vol49/iss3/4/",
+          "role": "publication",
+          "note_zh": "AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名按目录核对，未列 DOI。"
+        },
+        {
+          "url": "https://aisel.aisnet.org/misq/vol49/iss3/4/",
+          "role": "content",
+          "note_zh": "出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。"
+        }
+      ]
+    },
+    {
+      "id": "liu-2026-citing-less-critically",
+      "collection": "ai-core",
+      "title": "Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation",
+      "authors": [
+        "Yixuan Liu",
+        "Lin Chen",
+        "Zhuoqi Liu",
+        "Jianglin Lu",
+        "Dakota Murray"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.725",
+      "url": "https://aclanthology.org/2026.emnlp-main.725/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.725/",
+      "tags": [
+        "ai-science",
+        "scientific-literature",
+        "scholarly-communication"
+      ],
+      "summary_zh": "研究遮住原论文的引用句，让模型在相同上下文中重写，再比较引用立场与被引作者的合作距离。作者报告，模型较少作对照性引用，偏向较早且较热门的论文，同时会引用合作关系较远的作者。",
+      "relevance_zh": "同一个引用总量可以对应不同的批评程度与知识来源，评价辅助写作时应同时看引用对象和引用方式。",
+      "limitations_zh": "结果来自自然语言处理论文的局部重写任务，引用立场也依赖自动分类，无法直接推断真实作者采用工具后的长期行为。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 16853–16872。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.725/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 16853–16872。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.725.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要和 PDF 第 5 页关于引用立场及论文章节差异的结果。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.01432",
+          "role": "metadata",
+          "note_zh": "同题预印本与正式论文合并计数，署名和年份按正式版。"
+        }
+      ],
+      "track": "main"
+    },
+    {
+      "id": "kunilovskaya-2026-annotation-reporting",
+      "collection": "foundations",
+      "title": "Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025",
+      "authors": [
+        "Maria Kunilovskaya",
+        "Gagan Bhatia",
+        "Lisa Sophie Albertelli",
+        "Yanran Chen",
+        "Christian Greisinger",
+        "Lotta Kiefer",
+        "Christoph Leiter",
+        "Subhadeep Roy",
+        "Tewodros Achamaleh Bizuneh",
+        "Muhammad Arslan Manzoor",
+        "Sebastian Pohl",
+        "Yufang Hou",
+        "Steffen Eger"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": "10.18653/2026.emnlp-main.396",
+      "url": "https://aclanthology.org/2026.emnlp-main.396/",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.396/",
+      "tags": [
+        "reliability",
+        "methods",
+        "scientific-literature"
+      ],
+      "summary_zh": "研究按标注任务审查论文是否交代人员背景、培训、分歧裁决和一致性。作者发现，流程细节的报告有改善，但判断标注有效性所需的信息仍经常缺失。",
+      "relevance_zh": "把注意力从数据集规模转向产生这些数据的人员与过程，便于比较不同会议和年份的报告规范。",
+      "limitations_zh": "自动抽取依赖论文写法，缺少报告不能直接解释为研究者没有执行该步骤。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "verification_note_zh": "ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.396/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.396.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要和 PDF 第 9 页关于分类体系与抽取一致性的局限。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.02255",
+          "role": "metadata",
+          "note_zh": "同题预印本与正式论文合并计数，署名和年份按正式版。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -4423,6 +4819,21 @@
         "liu-2026-science-of-science-agents"
       ],
       "scope_zh": "新增一篇编辑裁决社论、两篇同行评审过程与质量研究、一篇科学学智能体综述。"
+    },
+    {
+      "checked_on": "2026-12-27",
+      "added_ids": [
+        "toubia-2022-marketing-science-review",
+        "aribarg-2022-frontiers-review",
+        "schmitt-2024-human-editors",
+        "giesler-2024-jcr-epistemic-culture",
+        "brown-2024-misq-community",
+        "burton-jones-2023-editing-innovation",
+        "sun-2025-novelty-rigor",
+        "liu-2026-citing-less-critically",
+        "kunilovskaya-2026-annotation-reporting"
+      ],
+      "scope_zh": "新增七篇期刊观点和两篇 EMNLP 主会研究，关注编辑流程、创新评价、引用与标注报告。"
     }
   ]
 }

@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 16 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -23,6 +23,8 @@
 12. [Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora](#schneider-2026-agentic-paper)（2026）
 13. [Agentic publications: redesigning scientific publishing in the age of thinking large language models](#pugliese-2026-agentic-publications)（2026）
 14. [LLM-assisted writing deserves empirical evaluation](#feng-2026-writing-empirical-evaluation)（2026）
+15. [Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](#liu-2026-citing-less-critically)（2026）
+16. [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](#kunilovskaya-2026-annotation-reporting)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -445,5 +447,67 @@ Xuan Zhong Feng; Yi Lin; Yiye Zhang; Chunhua Weng; Yifan Peng
 
 - [publication](https://www.nature.com/articles/s41746-026-03556-8)：官方文章页确认Comment类型、作者、DOI及最终版日期。
 - [content](https://www.nature.com/articles/s41746-026-03556-8)：读取Introduction、分组比较与结论选段；分类器代理测量与观察性边界明确。
+
+</details>
+
+<a id="liu-2026-citing-less-critically"></a>
+
+## Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Yixuan Liu; Lin Chen; Zhuoqi Liu; Jianglin Lu; Dakota Murray
+
+[论文](https://aclanthology.org/2026.emnlp-main.725/) · [正式来源](https://aclanthology.org/2026.emnlp-main.725/)
+
+研究遮住原论文的引用句，让模型在相同上下文中重写，再比较引用立场与被引作者的合作距离。作者报告，模型较少作对照性引用，偏向较早且较热门的论文，同时会引用合作关系较远的作者。
+
+**为什么读：**同一个引用总量可以对应不同的批评程度与知识来源，评价辅助写作时应同时看引用对象和引用方式。
+
+**限制：**结果来自自然语言处理论文的局部重写任务，引用立场也依赖自动分类，无法直接推断真实作者采用工具后的长期行为。未复现。
+
+标签：AI 与科研 / 科学文献 / 学术传播
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 16853–16872。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.725/)：ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 16853–16872。
+- [content](https://aclanthology.org/2026.emnlp-main.725.pdf)：核读正式摘要和 PDF 第 5 页关于引用立场及论文章节差异的结果。
+- [metadata](https://arxiv.org/abs/2609.01432)：同题预印本与正式论文合并计数，署名和年份按正式版。
+
+</details>
+
+<a id="kunilovskaya-2026-annotation-reporting"></a>
+
+## Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025
+
+**2026 · EMNLP · 会议论文**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Maria Kunilovskaya; Gagan Bhatia; Lisa Sophie Albertelli; Yanran Chen; Christian Greisinger; Lotta Kiefer; Christoph Leiter; Subhadeep Roy; Tewodros Achamaleh Bizuneh; Muhammad Arslan Manzoor; Sebastian Pohl; Yufang Hou; Steffen Eger
+
+[论文](https://aclanthology.org/2026.emnlp-main.396/) · [正式来源](https://aclanthology.org/2026.emnlp-main.396/)
+
+研究按标注任务审查论文是否交代人员背景、培训、分歧裁决和一致性。作者发现，流程细节的报告有改善，但判断标注有效性所需的信息仍经常缺失。
+
+**为什么读：**把注意力从数据集规模转向产生这些数据的人员与过程，便于比较不同会议和年份的报告规范。
+
+**限制：**自动抽取依赖论文写法，缺少报告不能直接解释为研究者没有执行该步骤。未复现。
+
+标签：科研可靠性 / 测量与识别 / 科学文献
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120。
+
+- [publication](https://aclanthology.org/2026.emnlp-main.396/)：ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120。
+- [content](https://aclanthology.org/2026.emnlp-main.396.pdf)：核读正式摘要和 PDF 第 9 页关于分类体系与抽取一致性的局限。
+- [metadata](https://arxiv.org/abs/2606.02255)：同题预印本与正式论文合并计数，署名和年份按正式版。
 
 </details>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -517,6 +517,13 @@
       "checked_on": "2026-12-26",
       "scope_zh": "EDITH 查询累计命中五次，四条记录归并为三篇，两篇已收，新增一篇编辑社论。另核实两篇 EMNLP 主会论文和一篇 ACL Findings 综述。",
       "limitations_zh": "仅核读出版记录及部分正文。编辑社论记录任期经验，ICLR 讨论与录用的关系仅按相关性解读。未复现。"
+    },
+    {
+      "query": "science of science, scientific collaboration, scientific teams, academic publishing, publication bias in, research evaluation, EMNLP 2026 scientific citation, human annotation reporting NLP",
+      "source": "EDITH, INFORMS, Oxford Academic, AIS eLibrary, ACL Anthology and Crossref",
+      "checked_on": "2026-12-27",
+      "scope_zh": "EDITH 命中 17 条。7 篇已收，新增 7 篇期刊观点，另 3 篇 Journal of Marketing 文章暂缓。网络另收两篇 EMNLP 主会论文。",
+      "limitations_zh": "三篇 MIS Quarterly 编辑评论按官方目录核实出版信息，仅核读本地留存的开篇选段。Marketing Science 主编社论于 2021 年上线，按 2022 年卷期归档。观点和实证结果分开，未复现。"
     }
   ],
   "candidates": [

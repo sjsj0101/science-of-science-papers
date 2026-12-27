@@ -5,7 +5,7 @@
 
 AI 是否改变研究者探索的问题、知识组合与科学整体的多样性？先理解新颖性、颠覆性及其测量争议，再比较构思框架、人机互补策略和跨领域观察证据；个人影响力增长与集体知识拓展分别判断。
 
-本主题 10 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -19,6 +19,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 8. [AI in science: When and where it makes a difference](#bianchini-2026-ai-science-when-where)（2026）
 9. [Artificial intelligence tools expand scientists’ impact but contract science’s focus](#hao-2026-ai-impact-science-focus)（2026）
 10. [A Quest for Knowledge](#carnehl-2025-quest-knowledge)（2025）
+11. [Editor's Comments: Editing Innovation in MIS Quarterly](#burton-jones-2023-editing-innovation)（2023）
 
 <a id="uzzi-2013-atypical-combinations"></a>
 
@@ -324,5 +325,35 @@ Wiley原始页面可读索引核验两位作者、Original Articles、2025-03-29
 - [publication](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)：原始出版页可读记录的作者、文章类型、发表日期和卷期。
 - [content](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)：摘要、引言及研究者选择问题与努力的模型设定选段；未通读证明。
 - [metadata](https://api.crossref.org/works/10.3982/ECTA22144)：出版社登记交叉确认题名、作者、DOI及2025年卷期。
+
+</details>
+
+<a id="burton-jones-2023-editing-innovation"></a>
+
+## Editor's Comments: Editing Innovation in MIS Quarterly
+
+**2023 · MIS Quarterly · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Andrew Burton-Jones
+
+[论文](https://aisel.aisnet.org/misq/vol47/iss3/2/) · [正式来源](https://aisel.aisnet.org/misq/vol47/iss3/2/)
+
+作者从主编任期经验讨论期刊创新，区分通过约稿、专刊和评审支持新成果，以及改变期刊自身的组织和运作方式。
+
+**为什么读：**把期刊本身作为创新的研究对象，有助于区分办刊流程变化与所发表论文的新颖性。
+
+**限制：**开篇提供分析框架和历史背景，无法据此比较不同改革措施的效果。未复现。
+
+标签：科研制度与资源 / 创新
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录未列 DOI。
+
+- [publication](https://aisel.aisnet.org/misq/vol47/iss3/2/)：AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录未列 DOI。
+- [content](https://aisel.aisnet.org/misq/vol47/iss3/2/)：出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。
 
 </details>

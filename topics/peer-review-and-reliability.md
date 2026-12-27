@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 38 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 43 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -47,6 +47,11 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 36. [Editorial: There Are Promises to Keep and Miles to Go Before I Leave…](#gupta-2022-editorial-discretion)（2022）
 37. [What Drives Paper Acceptance? A Process-Centric Analysis of Modern Peer Review](#heo-2026-acceptance-process)（2026）
 38. [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](#kuznetsov-2026-review-quality)（2026）
+39. [Editorial: A New Chapter or a New Page for Marketing Science?](#toubia-2022-marketing-science-review)（2022）
+40. [Editorial: Next Steps for Frontiers in Marketing Science](#aribarg-2022-frontiers-review)（2022）
+41. [Will We Be the Last Human Editors of JCR?](#schmitt-2024-human-editors)（2024）
+42. [Editors Comments: A Community-Based View of MIS Quarterly](#brown-2024-misq-community)（2024）
+43. [Rebalancing Novelty with Rigor and Relevance in Information Systems Research](#sun-2025-novelty-rigor)（2025）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1190,5 +1195,155 @@ ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。
 - [publication](https://aclanthology.org/2026.emnlp-main.1273/)：ACL Anthology 核实 EMNLP 2026 主会论文、DOI 与页码 29017–29056。
 - [content](https://aclanthology.org/2026.emnlp-main.1273.pdf)：出版摘要与正式 PDF 第 9 页对质量代理指标和聚合方法的讨论。
 - [metadata](https://arxiv.org/abs/2601.15172)：预印本第二作者采用简写，署名以正式论文集为准。
+
+</details>
+
+<a id="toubia-2022-marketing-science-review"></a>
+
+## Editorial: A New Chapter or a New Page for Marketing Science?
+
+**2022 · Marketing Science · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Olivier Toubia
+
+[论文](https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338) · [正式来源](https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338)
+
+新任主编把从投稿到接收的等待时间拆到编辑分派和评审轮次等环节，提出检查各环节耗时，并继续投入 Frontiers 栏目。
+
+**为什么读：**把出版时效拆成可观察的编辑步骤，便于讨论缩短等待与维持评审质量如何兼顾。
+
+**限制：**社论提出任期计划，实际执行情况及净效果需要另查流程数据。未复现。
+
+标签：同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+INFORMS 标为 Editorial，2021 年 11 月 30 日上线，按第 41 卷第 1 期（2022 年，1–6 页）归档。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mksc.2021.1338)：INFORMS 标为 Editorial，2021 年 11 月 30 日上线，按第 41 卷第 1 期（2022 年，1–6 页）归档。
+- [content](https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2021.1338)：出版摘要及正式 PDF 关于分配评审人和评审轮次的选段。
+
+</details>
+
+<a id="aribarg-2022-frontiers-review"></a>
+
+## Editorial: Next Steps for Frontiers in Marketing Science
+
+**2022 · Marketing Science · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Anocha Aribarg; Tat Chan; Preyas S. Desai; Nitin Mehta; Upender Subramanian; Olivier Toubia; Kenneth C. Wilbur
+
+[论文](https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377) · [正式来源](https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377)
+
+作者回顾 Frontiers 栏目后，说明哪些时效性问题适合短文，并提出让常规稿件的资深编辑团队共同分担该栏目的审理。
+
+**为什么读：**栏目定位、篇幅和编辑分工共同决定了新研究进入期刊的路径。
+
+**限制：**文中介绍的是栏目调整和过渡安排，未提供改革前后可比的效果估计。未复现。
+
+标签：同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+INFORMS 标为 Editorial，2022 年 8 月 8 日上线，第 41 卷第 5 期，871–872 页。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mksc.2022.1377)：INFORMS 标为 Editorial，2022 年 8 月 8 日上线，第 41 卷第 5 期，871–872 页。
+- [content](https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2022.1377)：正式 PDF 第 3.1、3.2 节关于选题、篇幅和编辑分工。
+
+</details>
+
+<a id="schmitt-2024-human-editors"></a>
+
+## Will We Be the Last Human Editors of JCR?
+
+**2024 · Journal of Consumer Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Bernd Schmitt; June Cotte; Markus Giesler; Andrew T Stephen; Stacy Wood
+
+[论文](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115) · [正式来源](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115)
+
+编辑团队以未来由谁主编期刊为引子，把 AI 参与研究、审稿与出版分开讨论，主张在每个环节说明人工贡献与工具的责任边界。
+
+**为什么读：**适合研究生成式 AI 进入出版流程后，编辑怎样界定哪些判断必须由人承担。
+
+**限制：**这是编辑团队的观点，无法据此推算人工岗位变化或评审质量。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+Oxford Academic 及出版登记核实 2024 年 9 月 16 日上线，第 51 卷第 3 期，451–454 页。作者在正文中明确称为社论。
+
+- [publication](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115)：Oxford Academic 及出版登记核实 2024 年 9 月 16 日上线，第 51 卷第 3 期，451–454 页。作者在正文中明确称为社论。
+- [content](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115)：核读出版页面开放的开篇选段，未核读完整付费正文。
+
+</details>
+
+<a id="brown-2024-misq-community"></a>
+
+## Editors Comments: A Community-Based View of MIS Quarterly
+
+**2024 · MIS Quarterly · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Sue Brown
+
+[论文](https://aisel.aisnet.org/misq/vol48/iss1/2/) · [正式来源](https://aisel.aisnet.org/misq/vol48/iss1/2/)
+
+Brown 从期刊与学术共同体的关系出发，指出作者经历的等待取决于每轮耗时和总轮数，改善时效需要编辑与评审人共同参与。
+
+**为什么读：**把单轮审稿速度与文章走完出版流程的总时间分开，便于解释两项指标为何可能不同步。
+
+**限制：**这是新任主编的工作设想，未核验后续改革成效。未复现。
+
+标签：同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+AIS 期刊目录标为编辑评论，第 48 卷第 1 期，i–vi 页。作者按目录写作 Sue Brown，目录未列 DOI。
+
+- [publication](https://aisel.aisnet.org/misq/vol48/iss1/2/)：AIS 期刊目录标为编辑评论，第 48 卷第 1 期，i–vi 页。作者按目录写作 Sue Brown，目录未列 DOI。
+- [content](https://aisel.aisnet.org/misq/vol48/iss1/2/)：出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。
+
+</details>
+
+<a id="sun-2025-novelty-rigor"></a>
+
+## Rebalancing Novelty with Rigor and Relevance in Information Systems Research
+
+**2025 · MIS Quarterly · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Heshan Sun; Wen Wen; Jason Bennett Thatcher; Michael Chau; Susan A. Brown
+
+[论文](https://aisel.aisnet.org/misq/vol49/iss3/4/) · [正式来源](https://aisel.aisnet.org/misq/vol49/iss3/4/)
+
+编辑团队讨论新颖性在不同研究范式中的表现，提醒评审人具体说明新增贡献，避免把意外、复杂或有趣直接当成创新。
+
+**为什么读：**可用于分析“缺少新意”这类评语能否明确指出理论、方法或现实问题上的不足。
+
+**限制：**这些判断来自编辑经验，尚不能说明使用该框架会提高评审一致性。未复现。
+
+标签：同行评议 / 创新
+
+<details>
+<summary>核验记录 · 2026-12-27 · 部分正文 / 图表</summary>
+
+AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名按目录核对，未列 DOI。
+
+- [publication](https://aisel.aisnet.org/misq/vol49/iss3/4/)：AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名按目录核对，未列 DOI。
+- [content](https://aisel.aisnet.org/misq/vol49/iss3/4/)：出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。
 
 </details>
