@@ -5,7 +5,7 @@
 
 AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责任？从科学学的问题地图出发，对照技术综述、学科实践框架、认知风险和自动化系统案例；能力演示与规范建议不等于真实科研收益已得到验证。
 
-本主题 8 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 9 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -17,6 +17,7 @@ AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责�
 6. [SciSciGPT: advancing human–AI collaboration in the science of science](#shao-2026-sciscigpt)（2026）
 7. [AI-driven scientific discovery requires scientific maturity beyond model opacity](#liu-2026-scientific-maturity)（2026）
 8. [AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges](#liu-2026-science-of-science-agents)（2026）
+9. [Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation](#liang-2026-puzzles-paradigms)（2026）
 
 <a id="fortunato-2018-science-of-science"></a>
 
@@ -255,5 +256,35 @@ ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–3
 
 - [publication](https://aclanthology.org/2026.findings-acl.1804/)：ACL Anthology 核实 Findings of ACL 2026 综述论文、DOI 与页码 36196–36211。
 - [content](https://aclanthology.org/2026.findings-acl.1804.pdf)：出版摘要与正式 PDF 第 9 页对系统纳入范围的说明。
+
+</details>
+
+<a id="liang-2026-puzzles-paradigms"></a>
+
+## Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation
+
+**2026 · Findings of EMNLP · 综述**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Zhenni Liang; Haoxuan Zhang; Haihua Chen; Ting Xiao; Junhua Ding; Yang Zhang
+
+[论文](https://aclanthology.org/2026.findings-emnlp.1645/) · [正式来源](https://aclanthology.org/2026.findings-emnlp.1645/)
+
+作者将协作研究中的分工与协调问题放到不同科学任务中考察。综述讨论了流程逐渐偏离目标、用易算的指标代替研究目的、不同解释被压成单一结论等风险。
+
+**为什么读：**评价科研分工时，可以追问人在哪些节点有权修改目标、保留异议或质疑证据。
+
+**限制：**框架来自对已有系统和基准的整理，尚需在实际科研团队中检验其预测能力。未复现。
+
+标签：AI 与科研 / 科研生产 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-28 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 EMNLP 2026 Findings 分卷和页码 35017–35041。
+
+- [publication](https://aclanthology.org/2026.findings-emnlp.1645/)：ACL Anthology 核对 EMNLP 2026 Findings 分卷和页码 35017–35041。
+- [content](https://aclanthology.org/2026.findings-emnlp.1645.pdf)：摘要和正文开篇的研究问题与协调框架。
 
 </details>

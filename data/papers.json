@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-27",
+  "snapshot_date": "2026-12-28",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -116,7 +116,8 @@
         "lu-2026-end-to-end-ai-research",
         "shao-2026-sciscigpt",
         "liu-2026-scientific-maturity",
-        "liu-2026-science-of-science-agents"
+        "liu-2026-science-of-science-agents",
+        "liang-2026-puzzles-paradigms"
       ]
     },
     {
@@ -169,7 +170,8 @@
         "pugliese-2026-agentic-publications",
         "feng-2026-writing-empirical-evaluation",
         "liu-2026-citing-less-critically",
-        "kunilovskaya-2026-annotation-reporting"
+        "kunilovskaya-2026-annotation-reporting",
+        "zhao-2026-hallucinated-citations"
       ]
     },
     {
@@ -219,7 +221,8 @@
         "aribarg-2022-frontiers-review",
         "schmitt-2024-human-editors",
         "brown-2024-misq-community",
-        "sun-2025-novelty-rigor"
+        "sun-2025-novelty-rigor",
+        "al-khalifa-2026-iaa-reporting"
       ]
     },
     {
@@ -239,7 +242,8 @@
         "mohnen-2022-stars-brokers",
         "denrell-2026-absorptive-capacity",
         "bianchini-2026-ai-supercomputing",
-        "giesler-2024-jcr-epistemic-culture"
+        "giesler-2024-jcr-epistemic-culture",
+        "sarker-2023-inclusive-path"
       ]
     }
   ],
@@ -4583,6 +4587,174 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "sarker-2023-inclusive-path",
+      "collection": "foundations",
+      "title": "Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor",
+      "authors": [
+        "Suprateek Sarker"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Information Systems Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1287/isre.2023.1207",
+      "url": "https://pubsonline.informs.org/doi/10.1287/isre.2023.1207",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/isre.2023.1207",
+      "tags": [
+        "institutions",
+        "peer-review"
+      ],
+      "summary_zh": "主编介绍期刊如何组织审稿人、培养后续编辑人选，并要求作者解释论文对学术讨论和实践的贡献。评审委员会的设置也让原先较少参与编辑工作的研究者有机会进入期刊的评审体系。",
+      "relevance_zh": "可用于研究审稿人来源和筛稿标准如何影响哪些贡献更容易得到关注。",
+      "limitations_zh": "这是主编提出的制度安排，其对录用结果与研究多样性的影响仍需数据评估。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-28",
+      "verification_note_zh": "INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出版 PDF 与 Crossref 登记相符。",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/isre.2023.1207",
+          "role": "publication",
+          "note_zh": "INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出版 PDF 与 Crossref 登记相符。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/isre.2023.1207",
+          "role": "content",
+          "note_zh": "核读期刊 PDF 前两页关于编委会、审稿人来源和贡献说明的段落。"
+        }
+      ]
+    },
+    {
+      "id": "zhao-2026-hallucinated-citations",
+      "collection": "ai-core",
+      "title": "Large language model use distorts the scientific record with hallucinated citations",
+      "authors": [
+        "Zhenyue Zhao",
+        "Yihe Wang",
+        "Toby Stuart",
+        "Mathijs de Vaan",
+        "Paul Ginsparg",
+        "Yian Yin"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Nature",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1038/s41586-026-11457-9",
+      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "official_url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "tags": [
+        "ai-science",
+        "scientific-literature",
+        "reliability",
+        "inequality"
+      ],
+      "summary_zh": "作者分析 arXiv、bioRxiv、SSRN 和 PubMed Central 的参考文献，报告大语言模型普及后，指向不存在论文的引文增加。虚构条目有时会写上真实学者的名字，其中已有较高知名度的学者更常被提及。",
+      "relevance_zh": "引文核查既关乎读者能否找到证据，也关乎学术声誉如何分配。可将文献是否存在和实际作者归属分开审计。",
+      "limitations_zh": "语料覆盖和引文匹配会影响估计。时间趋势与写作特征无法确定某条错误由模型生成，也不足以单独识别采用模型的因果效应。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-28",
+      "verification_note_zh": "Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表。对照署名、机构与引用栏，直接访问全文页受限。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "role": "publication",
+          "note_zh": "Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表。对照署名、机构与引用栏，直接访问全文页受限。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "role": "content",
+          "note_zh": "核读期刊索引中的摘要、扩展数据图注和数据说明，未核查全部匹配规则或补充材料。"
+        }
+      ]
+    },
+    {
+      "id": "liang-2026-puzzles-paradigms",
+      "collection": "ai-core",
+      "title": "Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation",
+      "authors": [
+        "Zhenni Liang",
+        "Haoxuan Zhang",
+        "Haihua Chen",
+        "Ting Xiao",
+        "Junhua Ding",
+        "Yang Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "review",
+      "publication_status": "published",
+      "doi": "10.18653/2026.findings-emnlp.1645",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1645/",
+      "official_url": "https://aclanthology.org/2026.findings-emnlp.1645/",
+      "tags": [
+        "ai-science",
+        "knowledge-production",
+        "methods"
+      ],
+      "summary_zh": "作者将协作研究中的分工与协调问题放到不同科学任务中考察。综述讨论了流程逐渐偏离目标、用易算的指标代替研究目的、不同解释被压成单一结论等风险。",
+      "relevance_zh": "评价科研分工时，可以追问人在哪些节点有权修改目标、保留异议或质疑证据。",
+      "limitations_zh": "框架来自对已有系统和基准的整理，尚需在实际科研团队中检验其预测能力。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-28",
+      "verification_note_zh": "ACL Anthology 核对 EMNLP 2026 Findings 分卷和页码 35017–35041。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1645/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 EMNLP 2026 Findings 分卷和页码 35017–35041。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1645.pdf",
+          "role": "content",
+          "note_zh": "摘要和正文开篇的研究问题与协调框架。"
+        }
+      ],
+      "track": "findings"
+    },
+    {
+      "id": "al-khalifa-2026-iaa-reporting",
+      "collection": "foundations",
+      "title": "Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices",
+      "authors": [
+        "Hend Al-Khalifa"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "IJCNLP-AACL",
+      "publication_type": "review",
+      "publication_status": "published",
+      "doi": "10.18653/2026.aacl-long.27",
+      "url": "https://aclanthology.org/2026.aacl-long.27/",
+      "official_url": "https://aclanthology.org/2026.aacl-long.27/",
+      "tags": [
+        "methods",
+        "reliability",
+        "scientific-literature"
+      ],
+      "summary_zh": "作者从 ACL Anthology 检索标注一致性研究，按任务梳理系数选择与报告方式。研究区分了仅在正文列出指标和全文未提指标两种情况，还发现置信区间的报告较少。",
+      "relevance_zh": "摘要检索可能漏掉已经报告标注方法的论文。审查领域规范时，需要将资料可发现性与方法是否报告分别编码。",
+      "limitations_zh": "关键词检索和可读全文的范围影响统计。部分比例的分母需对照样本筛选过程，不能外推至全部 NLP 论文。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-28",
+      "verification_note_zh": "ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.27/",
+          "role": "publication",
+          "note_zh": "ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.27.pdf",
+          "role": "content",
+          "note_zh": "摘要及 PDF 开篇对任务、指标与报告缺口的说明。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -4834,6 +5006,16 @@
         "kunilovskaya-2026-annotation-reporting"
       ],
       "scope_zh": "新增七篇期刊观点和两篇 EMNLP 主会研究，关注编辑流程、创新评价、引用与标注报告。"
+    },
+    {
+      "checked_on": "2026-12-28",
+      "added_ids": [
+        "sarker-2023-inclusive-path",
+        "zhao-2026-hallucinated-citations",
+        "liang-2026-puzzles-paradigms",
+        "al-khalifa-2026-iaa-reporting"
+      ],
+      "scope_zh": "新增虚构引文实证研究、信息系统期刊社论、科研协作综述和标注一致性报告研究。"
     }
   ]
 }

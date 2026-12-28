@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -22,6 +22,7 @@
 11. [The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](#denrell-2026-absorptive-capacity)（2026）
 12. [Scientific discovery in the age of AI and supercomputing](#bianchini-2026-ai-supercomputing)（2026）
 13. [Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](#giesler-2024-jcr-epistemic-culture)（2024）
+14. [Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor](#sarker-2023-inclusive-path)（2023）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -412,5 +413,35 @@ Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209
 
 - [publication](https://academic.oup.com/jcr/article/51/1/204/7672988)：Oxford Academic 期刊索引及出版登记核对第 51 卷第 1 期，204–209 页。按内容归为观点。
 - [content](https://academic.oup.com/jcr/article/51/1/204/7672988)：核读期刊页面可检索摘要，未读完整访谈内容。
+
+</details>
+
+<a id="sarker-2023-inclusive-path"></a>
+
+## Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor
+
+**2023 · Information Systems Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Suprateek Sarker
+
+[论文](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207) · [正式来源](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207)
+
+主编介绍期刊如何组织审稿人、培养后续编辑人选，并要求作者解释论文对学术讨论和实践的贡献。评审委员会的设置也让原先较少参与编辑工作的研究者有机会进入期刊的评审体系。
+
+**为什么读：**可用于研究审稿人来源和筛稿标准如何影响哪些贡献更容易得到关注。
+
+**限制：**这是主编提出的制度安排，其对录用结果与研究多样性的影响仍需数据评估。未复现。
+
+标签：科研制度与资源 / 同行评议
+
+<details>
+<summary>核验记录 · 2026-12-28 · 部分正文 / 图表</summary>
+
+INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出版 PDF 与 Crossref 登记相符。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207)：INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出版 PDF 与 Crossref 登记相符。
+- [content](https://pubsonline.informs.org/doi/pdf/10.1287/isre.2023.1207)：核读期刊 PDF 前两页关于编委会、审稿人来源和贡献说明的段落。
 
 </details>

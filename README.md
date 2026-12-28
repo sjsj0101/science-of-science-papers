@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**96 篇论文 · 6 个研究主题 · 中文导读**
+**100 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-27**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-28**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 96 |
-| SoS 核心（AI 与科研 / 经典与制度） | 79（38 / 41） |
+| 收录论文 | 100 |
+| SoS 核心（AI 与科研 / 经典与制度） | 83（40 / 43） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -52,12 +52,12 @@
 
 | 主题 | 篇数 | 完整条目 |
 | --- | ---: | --- |
-| [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 8 | [主题页](topics/workflow-and-human-ai-roles.md) |
+| [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 9 | [主题页](topics/workflow-and-human-ai-roles.md) |
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 11 | [主题页](topics/innovation-and-knowledge-evolution.md) |
-| [科学文献：形成、传播与失真](#scientific-literature) | 16 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 43 | [主题页](topics/peer-review-and-reliability.md) |
-| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 13 | [主题页](topics/organizations-resources-and-incentives.md) |
+| [科学文献：形成、传播与失真](#scientific-literature) | 17 | [主题页](topics/scientific-literature.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 44 | [主题页](topics/peer-review-and-reliability.md) |
+| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 14 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
 
@@ -79,6 +79,7 @@ AI 可以进入哪些科研环节，研究者应保留哪些判断与解释责�
 | 2026 · Nature Computational Science<br>期刊研究 | <a id="shao-2026-sciscigpt"></a>[SciSciGPT: advancing human–AI collaboration in the science of science](https://www.nature.com/articles/s43588-025-00906-6)<br>[解读与来源](topics/workflow-and-human-ai-roles.md#shao-2026-sciscigpt) | 作为领域化科研协作的技术案例，帮助比较工具编排、研究者监督与可追溯流程；不把系统案例当作科研生态或采用效果的普遍证据。 | 技术背景与案例 |
 | 2026 · Discover Artificial Intelligence<br>期刊研究 | <a id="liu-2026-scientific-maturity"></a>[AI-driven scientific discovery requires scientific maturity beyond model opacity](https://link.springer.com/article/10.1007/s44163-026-02577-2)<br>[解读与来源](topics/workflow-and-human-ai-roles.md#liu-2026-scientific-maturity) | 直接研究AI产出如何取得科学地位，以及验证资源、解释与责任的分工，不是仅展示某领域模型性能。 | SoS 核心 · AI 与科研 |
 | 2026 · Findings of ACL<br>综述 | <a id="liu-2026-science-of-science-agents"></a>[AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges](https://aclanthology.org/2026.findings-acl.1804/)<br>[解读与来源](topics/workflow-and-human-ai-roles.md#liu-2026-science-of-science-agents) | 研究合作网络形成时，应分别核对模拟能否解释真实网络、分析工具能否准确处理观测数据。 | SoS 核心 · AI 与科研 |
+| 2026 · Findings of EMNLP<br>综述 | <a id="liang-2026-puzzles-paradigms"></a>[Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation](https://aclanthology.org/2026.findings-emnlp.1645/)<br>[解读与来源](topics/workflow-and-human-ai-roles.md#liang-2026-puzzles-paradigms) | 评价科研分工时，可以追问人在哪些节点有权修改目标、保留异议或质疑证据。 | SoS 核心 · AI 与科研 |
 
 <a id="productivity-and-opportunity"></a>
 
@@ -138,6 +139,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2026 · npj Digital Medicine<br>观点 / 评论 | <a id="feng-2026-writing-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8)<br>[解读与来源](topics/scientific-literature.md#feng-2026-writing-empirical-evaluation) | 直接连接AI辅助写作、科学传播及参与机会；提供观察性描述与评价框架。 | SoS 核心 · AI 与科研 |
 | 2026 · EMNLP<br>会议论文 | <a id="liu-2026-citing-less-critically"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/)<br>[解读与来源](topics/scientific-literature.md#liu-2026-citing-less-critically) | 同一个引用总量可以对应不同的批评程度与知识来源，评价辅助写作时应同时看引用对象和引用方式。 | SoS 核心 · AI 与科研 |
 | 2026 · EMNLP<br>会议论文 | <a id="kunilovskaya-2026-annotation-reporting"></a>[Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](https://aclanthology.org/2026.emnlp-main.396/)<br>[解读与来源](topics/scientific-literature.md#kunilovskaya-2026-annotation-reporting) | 把注意力从数据集规模转向产生这些数据的人员与过程，便于比较不同会议和年份的报告规范。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Nature<br>期刊研究 | <a id="zhao-2026-hallucinated-citations"></a>[Large language model use distorts the scientific record with hallucinated citations](https://www.nature.com/articles/s41586-026-11457-9)<br>[解读与来源](topics/scientific-literature.md#zhao-2026-hallucinated-citations) | 引文核查既关乎读者能否找到证据，也关乎学术声誉如何分配。可将文献是否存在和实际作者归属分开审计。 | SoS 核心 · AI 与科研 |
 
 <a id="peer-review-and-reliability"></a>
 
@@ -190,6 +192,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2024 · Journal of Consumer Research<br>观点 / 评论 | <a id="schmitt-2024-human-editors"></a>[Will We Be the Last Human Editors of JCR?](https://academic.oup.com/jcr/article-abstract/51/3/451/7758115)<br>[解读与来源](topics/peer-review-and-reliability.md#schmitt-2024-human-editors) | 适合研究生成式 AI 进入出版流程后，编辑怎样界定哪些判断必须由人承担。 | SoS 核心 · AI 与科研 |
 | 2024 · MIS Quarterly<br>观点 / 评论 | <a id="brown-2024-misq-community"></a>[Editors Comments: A Community-Based View of MIS Quarterly](https://aisel.aisnet.org/misq/vol48/iss1/2/)<br>[解读与来源](topics/peer-review-and-reliability.md#brown-2024-misq-community) | 把单轮审稿速度与文章走完出版流程的总时间分开，便于解释两项指标为何可能不同步。 | SoS 核心 · 经典与科研制度 |
 | 2025 · MIS Quarterly<br>观点 / 评论 | <a id="sun-2025-novelty-rigor"></a>[Rebalancing Novelty with Rigor and Relevance in Information Systems Research](https://aisel.aisnet.org/misq/vol49/iss3/4/)<br>[解读与来源](topics/peer-review-and-reliability.md#sun-2025-novelty-rigor) | 可用于分析“缺少新意”这类评语能否明确指出理论、方法或现实问题上的不足。 | SoS 核心 · 经典与科研制度 |
+| 2026 · IJCNLP-AACL<br>综述 | <a id="al-khalifa-2026-iaa-reporting"></a>[Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](https://aclanthology.org/2026.aacl-long.27/)<br>[解读与来源](topics/peer-review-and-reliability.md#al-khalifa-2026-iaa-reporting) | 摘要检索可能漏掉已经报告标注方法的论文。审查领域规范时，需要将资料可发现性与方法是否报告分别编码。 | SoS 核心 · 经典与科研制度 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -212,6 +215,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2026 · Management Science<br>期刊研究 | <a id="denrell-2026-absorptive-capacity"></a>[The Need for Absorptive Capacity Alleviates the Free-Rider Problem in Knowledge Production](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06471)<br>[解读与来源](topics/organizations-resources-and-incentives.md#denrell-2026-absorptive-capacity) | 为理解学术知识共享与自主研究投入的关系提供机制参照；论文主要是一般组织学习理论，学术界是适用情境之一，归交叉研究而不计入SoS核心。 | 元研究、理论与治理 |
 | 2026 · Scientific Reports<br>期刊研究 | <a id="bianchini-2026-ai-supercomputing"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7)<br>[解读与来源](topics/organizations-resources-and-incentives.md#bianchini-2026-ai-supercomputing) | 把AI科研产出与计算基础设施、资源分布联系起来，可用于研究科研机会和制度条件。 | SoS 核心 · AI 与科研 |
 | 2024 · Journal of Consumer Research<br>观点 / 评论 | <a id="giesler-2024-jcr-epistemic-culture"></a>[Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](https://academic.oup.com/jcr/article/51/1/204/7672988)<br>[解读与来源](topics/organizations-resources-and-incentives.md#giesler-2024-jcr-epistemic-culture) | 提供了一个观察学术共同体如何形成贡献标准，以及新成员如何学习这些标准的案例。 | SoS 核心 · 经典与科研制度 |
+| 2023 · Information Systems Research<br>观点 / 评论 | <a id="sarker-2023-inclusive-path"></a>[Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207)<br>[解读与来源](topics/organizations-resources-and-incentives.md#sarker-2023-inclusive-path) | 可用于研究审稿人来源和筛稿标准如何影响哪些贡献更容易得到关注。 | SoS 核心 · 经典与科研制度 |
 
 <a id="evidence-and-scope"></a>
 
@@ -219,8 +223,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 38 |
-| SoS 核心 · 经典与科研制度 | 41 |
+| SoS 核心 · AI 与科研 | 40 |
+| SoS 核心 · 经典与科研制度 | 43 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -229,9 +233,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 14 篇、期刊研究 52 篇、观点 / 评论 26 篇、政策分析（含实证） 1 篇、综述 3 篇。观点与综述分别标注。
+已发表条目类型：会议论文 14 篇、期刊研究 53 篇、观点 / 评论 27 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 30 篇、部分正文 / 图表 66 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 30 篇、部分正文 / 图表 70 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

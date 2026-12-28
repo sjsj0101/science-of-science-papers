@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 43 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 44 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -52,6 +52,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 41. [Will We Be the Last Human Editors of JCR?](#schmitt-2024-human-editors)（2024）
 42. [Editors Comments: A Community-Based View of MIS Quarterly](#brown-2024-misq-community)（2024）
 43. [Rebalancing Novelty with Rigor and Relevance in Information Systems Research](#sun-2025-novelty-rigor)（2025）
+44. [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](#al-khalifa-2026-iaa-reporting)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1345,5 +1346,35 @@ AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名
 
 - [publication](https://aisel.aisnet.org/misq/vol49/iss3/4/)：AIS 期刊目录标为编辑评论，第 49 卷第 3 期，iii–xi 页。署名按目录核对，未列 DOI。
 - [content](https://aisel.aisnet.org/misq/vol49/iss3/4/)：出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。
+
+</details>
+
+<a id="al-khalifa-2026-iaa-reporting"></a>
+
+## Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices
+
+**2026 · IJCNLP-AACL · 综述**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Hend Al-Khalifa
+
+[论文](https://aclanthology.org/2026.aacl-long.27/) · [正式来源](https://aclanthology.org/2026.aacl-long.27/)
+
+作者从 ACL Anthology 检索标注一致性研究，按任务梳理系数选择与报告方式。研究区分了仅在正文列出指标和全文未提指标两种情况，还发现置信区间的报告较少。
+
+**为什么读：**摘要检索可能漏掉已经报告标注方法的论文。审查领域规范时，需要将资料可发现性与方法是否报告分别编码。
+
+**限制：**关键词检索和可读全文的范围影响统计。部分比例的分母需对照样本筛选过程，不能外推至全部 NLP 论文。未复现。
+
+标签：测量与识别 / 科研可靠性 / 科学文献
+
+<details>
+<summary>核验记录 · 2026-12-28 · 部分正文 / 图表</summary>
+
+ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。
+
+- [publication](https://aclanthology.org/2026.aacl-long.27/)：ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。
+- [content](https://aclanthology.org/2026.aacl-long.27.pdf)：摘要及 PDF 开篇对任务、指标与报告缺口的说明。
 
 </details>

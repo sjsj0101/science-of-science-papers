@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 16 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 17 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -25,6 +25,7 @@
 14. [LLM-assisted writing deserves empirical evaluation](#feng-2026-writing-empirical-evaluation)（2026）
 15. [Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](#liu-2026-citing-less-critically)（2026）
 16. [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](#kunilovskaya-2026-annotation-reporting)（2026）
+17. [Large language model use distorts the scientific record with hallucinated citations](#zhao-2026-hallucinated-citations)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -509,5 +510,35 @@ ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120�
 - [publication](https://aclanthology.org/2026.emnlp-main.396/)：ACL Anthology 主会论文集核实分轨、作者、DOI 及页码 9085–9120。
 - [content](https://aclanthology.org/2026.emnlp-main.396.pdf)：核读正式摘要和 PDF 第 9 页关于分类体系与抽取一致性的局限。
 - [metadata](https://arxiv.org/abs/2606.02255)：同题预印本与正式论文合并计数，署名和年份按正式版。
+
+</details>
+
+<a id="zhao-2026-hallucinated-citations"></a>
+
+## Large language model use distorts the scientific record with hallucinated citations
+
+**2026 · Nature · 期刊研究**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Zhenyue Zhao; Yihe Wang; Toby Stuart; Mathijs de Vaan; Paul Ginsparg; Yian Yin
+
+[论文](https://www.nature.com/articles/s41586-026-11457-9) · [正式来源](https://www.nature.com/articles/s41586-026-11457-9)
+
+作者分析 arXiv、bioRxiv、SSRN 和 PubMed Central 的参考文献，报告大语言模型普及后，指向不存在论文的引文增加。虚构条目有时会写上真实学者的名字，其中已有较高知名度的学者更常被提及。
+
+**为什么读：**引文核查既关乎读者能否找到证据，也关乎学术声誉如何分配。可将文献是否存在和实际作者归属分开审计。
+
+**限制：**语料覆盖和引文匹配会影响估计。时间趋势与写作特征无法确定某条错误由模型生成，也不足以单独识别采用模型的因果效应。未复现。
+
+标签：AI 与科研 / 科学文献 / 科研可靠性 / 机会与不平等
+
+<details>
+<summary>核验记录 · 2026-12-28 · 部分正文 / 图表</summary>
+
+Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表。对照署名、机构与引用栏，直接访问全文页受限。
+
+- [publication](https://www.nature.com/articles/s41586-026-11457-9)：Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表。对照署名、机构与引用栏，直接访问全文页受限。
+- [content](https://www.nature.com/articles/s41586-026-11457-9)：核读期刊索引中的摘要、扩展数据图注和数据说明，未核查全部匹配规则或补充材料。
 
 </details>
