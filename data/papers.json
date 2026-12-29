@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-28",
+  "snapshot_date": "2026-12-29",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -222,7 +222,13 @@
         "schmitt-2024-human-editors",
         "brown-2024-misq-community",
         "sun-2025-novelty-rigor",
-        "al-khalifa-2026-iaa-reporting"
+        "al-khalifa-2026-iaa-reporting",
+        "perignon-2024-computational-reproducibility",
+        "thomadsen-2026-jmr-vision",
+        "steenkamp-2026-empirical-execution",
+        "wen-2026-review-reports",
+        "marcus-2026-retraction-speed",
+        "shan-2026-denominator-gaming"
       ]
     },
     {
@@ -243,7 +249,11 @@
         "denrell-2026-absorptive-capacity",
         "bianchini-2026-ai-supercomputing",
         "giesler-2024-jcr-epistemic-culture",
-        "sarker-2023-inclusive-path"
+        "sarker-2023-inclusive-path",
+        "loch-2025-research-transparency",
+        "burton-jones-2023-tuum-est",
+        "hamilton-2024-marketing-research-risks",
+        "lamberton-2025-jm-community"
       ]
     }
   ],
@@ -4755,6 +4765,417 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "perignon-2024-computational-reproducibility",
+      "collection": "foundations",
+      "title": "Computational Reproducibility in Finance: Evidence from 1,000 Tests",
+      "authors": [
+        "Christophe Pérignon",
+        "Olivier Akmansoy",
+        "Christophe Hurlin",
+        "Anna Dreber",
+        "Felix Holzmeister",
+        "Jürgen Huber",
+        "Magnus Johannesson",
+        "Michael Kirchler",
+        "Albert J Menkveld",
+        "Michael Razen",
+        "Utz Weitzel"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1093/rfs/hhae029",
+      "url": "https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104",
+      "official_url": "https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104",
+      "tags": [
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "研究者用原始数据重新运行多个金融研究团队提交的代码。作者发现，部分结果无法精确重现，研究人员对自己结果的可复现性往往过于乐观。",
+      "relevance_zh": "同一批任务可以比较团队自评和实际运行结果，也能帮助期刊确定哪些材料需要提交前检查。",
+      "limitations_zh": "原数据与原代码能否重跑，和换样本后结论能否成立是两个问题。代码复杂度与复现结果的关联不足以证明因果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "Oxford Academic 与 Crossref 均确认 2024 年 6 月 21 日发表，37 卷 11 期，3558–3593 页。",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104",
+          "role": "publication",
+          "note_zh": "Oxford Academic 与 Crossref 均确认 2024 年 6 月 21 日发表，37 卷 11 期，3558–3593 页。"
+        },
+        {
+          "url": "https://www.felixholzmeister.com/resources/articles/perignon_etal_2024.pdf",
+          "role": "content",
+          "note_zh": "期刊摘要及合著者留存的期刊排印版开篇，核对任务设计和精确重现的定义。"
+        }
+      ]
+    },
+    {
+      "id": "thomadsen-2026-jmr-vision",
+      "collection": "foundations",
+      "title": "A Vision Editorial for the 2026–2029 JMR Team",
+      "authors": [
+        "Raphael Thomadsen"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Journal of Marketing Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222437261434156",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00222437261434156",
+      "official_url": "https://journals.sagepub.com/doi/full/10.1177/00222437261434156",
+      "tags": [
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "主编提出把更多筛选工作前移到编辑初审，缩短多轮修改过程，同时鼓励短文以及跨市场营销研究传统的稿件。",
+      "relevance_zh": "期刊把修改工作安排在投稿前还是外审后，会改变作者和审稿人各自承担的工作，适合作为后续政策评估的时间起点。",
+      "limitations_zh": "社论描述编辑方针，稿件处理时间和录用结构是否改变仍需独立数据。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "SAGE 标注为 Editorial，2026 年 3 月 25 日首次在线发表。",
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00222437261434156",
+          "role": "publication",
+          "note_zh": "SAGE 标注为 Editorial，2026 年 3 月 25 日首次在线发表。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00222437261434156",
+          "role": "content",
+          "note_zh": "核读期刊正文中关于编辑初筛、修订轮次和稿件篇幅的说明。"
+        }
+      ]
+    },
+    {
+      "id": "loch-2025-research-transparency",
+      "collection": "foundations",
+      "title": "Reinforcing Research Transparency at Management Science",
+      "authors": [
+        "Christoph Loch"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Management Science",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1287/mnsc.2025.editorial.v71.n9",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9",
+      "tags": [
+        "institutions",
+        "reliability"
+      ],
+      "summary_zh": "编辑部回顾代码与数据披露政策，讨论如何在重跑分析之外核验实验原始数据，并说明用于维持核查工作的经费安排。",
+      "relevance_zh": "把复现要求放回期刊运营中，可以追问谁负责核查、覆盖哪些材料以及成本由谁承担。",
+      "limitations_zh": "社论转述既有核查结果，不能用来单独估计收费或披露政策的效果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "INFORMS 正式社论，第 71 卷第 9 期 vii–viii 页，2025 年。",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9",
+          "role": "publication",
+          "note_zh": "INFORMS 正式社论，第 71 卷第 9 期 vii–viii 页，2025 年。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.2025.editorial.v71.n9",
+          "role": "content",
+          "note_zh": "核读正式 PDF 首页的政策沿革、数据核验与经费说明。"
+        }
+      ]
+    },
+    {
+      "id": "burton-jones-2023-tuum-est",
+      "collection": "foundations",
+      "title": "Editor's Comments: Tuum Est",
+      "authors": [
+        "Andrew Burton-Jones"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "MIS Quarterly",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://aisel.aisnet.org/misq/vol47/iss4/2/",
+      "official_url": "https://aisel.aisnet.org/misq/vol47/iss4/2/",
+      "tags": [
+        "institutions",
+        "knowledge-production"
+      ],
+      "summary_zh": "卸任主编从作者、学界以外的读者和科学共同体出发，讨论期刊提供学术服务的责任，以及研究者与外部参与者彼此学习的机会。",
+      "relevance_zh": "可用来比较不同期刊怎样界定受众、编辑职责和学术贡献。",
+      "limitations_zh": "个人任期回顾只反映编辑视角，不能代表投稿者和读者的实际经历。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "AIS eLibrary 确认题名、署名、2023 年 47 卷第 4 期及 i–xiii 页，目录未列 DOI。",
+      "sources": [
+        {
+          "url": "https://aisel.aisnet.org/misq/vol47/iss4/2/",
+          "role": "publication",
+          "note_zh": "AIS eLibrary 确认题名、署名、2023 年 47 卷第 4 期及 i–xiii 页，目录未列 DOI。"
+        },
+        {
+          "url": "https://aisel.aisnet.org/misq/vol47/iss4/2/",
+          "role": "content",
+          "note_zh": "核读本地留存的原文开篇，限于任期回顾和利益相关者段落。"
+        }
+      ]
+    },
+    {
+      "id": "hamilton-2024-marketing-research-risks",
+      "collection": "foundations",
+      "title": "Leveraging Opportunities and Managing Risks in Marketing Research",
+      "authors": [
+        "Rebecca W. Hamilton"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Journal of Marketing Research",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222437231221425",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00222437231221425",
+      "official_url": "https://journals.sagepub.com/doi/full/10.1177/00222437231221425",
+      "tags": [
+        "institutions",
+        "methods"
+      ],
+      "summary_zh": "编辑部讨论新数据和工具带来的机会，以及研究领域分割和可信度下降的风险。作者鼓励联系不同研究传统，并用不同方法和数据源相互核对发现。",
+      "relevance_zh": "可与后续编辑任期对照，观察期刊如何向投稿人解释什么算作有说服力的证据。",
+      "limitations_zh": "这是编辑倡议，尚不能推断多方法研究的质量或实际采用程度。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "SAGE 社论 2023 年 12 月 21 日上线，按 2024 年卷期归档，61 卷 1 期 1–4 页。",
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00222437231221425",
+          "role": "publication",
+          "note_zh": "SAGE 社论 2023 年 12 月 21 日上线，按 2024 年卷期归档，61 卷 1 期 1–4 页。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00222437231221425",
+          "role": "content",
+          "note_zh": "核读正文对整合文献和多种数据来源相互验证的说明。"
+        }
+      ]
+    },
+    {
+      "id": "lamberton-2025-jm-community",
+      "collection": "foundations",
+      "title": "From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic",
+      "authors": [
+        "Cait Lamberton",
+        "Detelina Marinova",
+        "Shrihari Sridhar",
+        "Vanitha Swaminathan"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Marketing",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222429251336054",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/00222429251336054",
+      "official_url": "https://journals.sagepub.com/doi/abs/10.1177/00222429251336054",
+      "tags": [
+        "institutions",
+        "knowledge-production"
+      ],
+      "summary_zh": "作者回顾期刊如何组织不同研究传统与业界参与者围绕同一个问题展开讨论，并以论文和配套评论为例，解释共同体怎样参与新观点的形成。",
+      "relevance_zh": "可用于考察编辑部如何通过选题和邀请评论连接实践经验与学术争论。",
+      "limitations_zh": "任期回顾选取了特定案例，无法据此判断全体作者的经历或整个学科的变化。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。",
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/00222429251336054",
+          "role": "publication",
+          "note_zh": "SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222429251336054",
+          "role": "content",
+          "note_zh": "核读出版 PDF 前两页及原文开篇，重点为配套评论和共同体角色。"
+        }
+      ]
+    },
+    {
+      "id": "steenkamp-2026-empirical-execution",
+      "collection": "foundations",
+      "title": "Cementing JM’s Impact on the Marketing Ecosystem: Empirical Execution",
+      "authors": [
+        "Jan-Benedict E.M. Steenkamp",
+        "Marc Fischer",
+        "Kelly L. Haws",
+        "Maura L. Scott",
+        "Rebecca J. Slotegraaf"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Journal of Marketing",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1177/00222429261426047",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047",
+      "official_url": "https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047",
+      "tags": [
+        "institutions",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "编辑部将实证研究要求分成两部分，一部分关乎研究过程能否透明核查，另一部分要求说明发现的大小及其实质意义。",
+      "relevance_zh": "为审稿时区分证据能否复核、效应是否重要提供了明确的期刊政策背景。",
+      "limitations_zh": "政策目标和审稿实践可能有差距，需要另查投稿数据和执行记录。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "SAGE 出版 PDF 与 Crossref 登记，2026 年第 90 卷第 3 期 1–12 页，文类为社论。",
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047",
+          "role": "publication",
+          "note_zh": "SAGE 出版 PDF 与 Crossref 登记，2026 年第 90 卷第 3 期 1–12 页，文类为社论。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047",
+          "role": "content",
+          "note_zh": "核读正式论文开篇对透明度、完整性与实质意义的区分。"
+        }
+      ]
+    },
+    {
+      "id": "wen-2026-review-reports",
+      "collection": "foundations",
+      "title": "Evaluation focuses and manuscript defects identified in published peer-review reports: a case study of Acta Editologica",
+      "authors": [
+        "Fangfang Wen",
+        "Yimeng Wang",
+        "Yueming Zhao"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "doi": "10.1038/s41598-026-67981-1",
+      "url": "https://www.nature.com/articles/s41598-026-67981-1",
+      "official_url": "https://www.nature.com/articles/s41598-026-67981-1",
+      "tags": [
+        "peer-review",
+        "methods",
+        "reliability"
+      ],
+      "summary_zh": "作者用主题模型提取《编辑学报》公开优秀审稿意见关注的问题，再通过质性编码整理稿件缺陷，考察评价重点与具体问题的对应关系。",
+      "relevance_zh": "把审稿人关心的维度与实际指出的缺陷分别编码，便于分析反馈能否帮助作者定位需要修改的地方。",
+      "limitations_zh": "单一期刊挑选公开的优秀审稿报告存在选择性，不能代表日常审稿，也没有直接测量修改后的论文质量。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "出版商原页索引与 Crossref 核对 2026 年 12 月 17 日出版、卷 16、文章 42990，直接页面受限。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41598-026-67981-1",
+          "role": "publication",
+          "note_zh": "出版商原页索引与 Crossref 核对 2026 年 12 月 17 日出版、卷 16、文章 42990，直接页面受限。"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-026-67981-1.pdf",
+          "role": "content",
+          "note_zh": "核读出版商索引中的摘要和期刊 PDF 选段，确认样本与编码方法。"
+        }
+      ]
+    },
+    {
+      "id": "marcus-2026-retraction-speed",
+      "collection": "foundations",
+      "title": "Speed up retractions — or slow down publication",
+      "authors": [
+        "Adam Marcus"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Nature",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": "10.1038/d41586-026-04144-2",
+      "url": "https://www.nature.com/articles/d41586-026-04144-2",
+      "official_url": "https://www.nature.com/articles/d41586-026-04144-2",
+      "tags": [
+        "institutions",
+        "reliability"
+      ],
+      "summary_zh": "作者建议期刊将处理撤稿所用时间与原稿审理时间联系起来，引导出版机构同时关注发表速度和事后纠错速度。",
+      "relevance_zh": "比较审稿、发现问题和作出撤稿决定的不同时间节点，有助于把期刊的纠错责任转成可观察的问题。",
+      "limitations_zh": "这是署名评论中的提议。处理时长还受调查难度和证据可得性影响，文章未验证统一时限的效果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "Nature 将其列为 World View，2026 年 12 月 18 日发表。出版商索引和 Crossref 署名一致。",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/d41586-026-04144-2",
+          "role": "publication",
+          "note_zh": "Nature 将其列为 World View，2026 年 12 月 18 日发表。出版商索引和 Crossref 署名一致。"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-04144-2",
+          "role": "content",
+          "note_zh": "核读期刊原页可读索引中讨论撤稿时限与同行评审周期的段落，直接页面受限。"
+        }
+      ]
+    },
+    {
+      "id": "shan-2026-denominator-gaming",
+      "collection": "ai-core",
+      "title": "Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents",
+      "authors": [
+        "Rong Shan",
+        "Te Gao",
+        "Hang Zheng",
+        "Yunjia Xi",
+        "Jiachen Zhu",
+        "Zeyu Zheng",
+        "Yong Yu",
+        "Weinan Zhang",
+        "Jianghao Lin"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/shan26e.html",
+      "official_url": "https://proceedings.mlr.press/v306/shan26e.html",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "作者提出一种会议治理风险。若录用比例相对固定，自动化系统带来的投稿量增长可能同时影响审稿负担和录用机会。论文讨论了改变审核流程与激励规则的必要性。",
+      "relevance_zh": "提醒研究者同时看投稿构成和审稿资源，单看录用率可能掩盖筛选条件的变化。",
+      "limitations_zh": "这是一篇立场论文。论证依赖会议政策与投稿行为假设，不能据此认定现实中已发生此类操纵。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "verification_note_zh": "PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 论文。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/shan26e.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 论文。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/shan26e.html",
+          "role": "content",
+          "note_zh": "核读正式摘要和首页的问题设定。"
+        }
+      ],
+      "track": "position"
     }
   ],
   "incremental_updates": [
@@ -5016,6 +5437,22 @@
         "al-khalifa-2026-iaa-reporting"
       ],
       "scope_zh": "新增虚构引文实证研究、信息系统期刊社论、科研协作综述和标注一致性报告研究。"
+    },
+    {
+      "checked_on": "2026-12-29",
+      "added_ids": [
+        "perignon-2024-computational-reproducibility",
+        "thomadsen-2026-jmr-vision",
+        "loch-2025-research-transparency",
+        "burton-jones-2023-tuum-est",
+        "hamilton-2024-marketing-research-risks",
+        "lamberton-2025-jm-community",
+        "steenkamp-2026-empirical-execution",
+        "wen-2026-review-reports",
+        "marcus-2026-retraction-speed",
+        "shan-2026-denominator-gaming"
+      ],
+      "scope_zh": "新增科研复现、编辑政策、同行评审与纠错研究和评论，区分实证研究与观点。"
     }
   ]
 }

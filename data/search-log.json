@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-28",
+  "snapshot_date": "2026-12-29",
   "coverage_claim": "none",
   "method_zh": "按用户选择的 AI 科研主线进行 EDITH 库内检索、网络补充、正式版本核验与方法争议追踪。首版为网络精选；2026-10-08 增补轮已重新实际查询 EDITH。并非按 venue-year 或数据库全量筛查。只保存可公开的查询与原创筛选说明，不存原文全文。",
   "searches": [
@@ -531,6 +531,13 @@
       "checked_on": "2026-12-28",
       "scope_zh": "EDITH 命中 3 条，合并同一社论的两条记录后共 2 篇。MIS Quarterly 编辑评论已收，新增 ISR 社论。网络另收 Nature 研究、EMNLP Findings 综述和 IJCNLP-AACL 主会长文各一篇。",
       "limitations_zh": "Nature 直连受限，核读期刊原页的可读索引。引用错误的形成原因和编辑制度的实际效果仍需单独分析。定向核验，未复现。"
+    },
+    {
+      "query": "research integrity, scientific misconduct, retraction of, reviewer behavior, peer review process, research transparency, editorial decision making, Acta Editologica review reports, retraction speed Nature, ICML 2026 conference review policy agents",
+      "source": "EDITH, Oxford Academic, INFORMS, SAGE, AIS eLibrary, Nature, PMLR and Crossref",
+      "checked_on": "2026-12-29",
+      "scope_zh": "EDITH 命中 9 条，2 篇已收。新增金融研究复现论文和 6 篇编辑评论。网络另收 1 篇审稿报告研究、1 篇撤稿评论和 1 篇 ICML 立场论文。",
+      "limitations_zh": "RFS 文章按正式出版年 2024 归档。MISQ 评论查阅官方目录与本地开篇。两篇 12 月出版的文章核读出版商原页索引和出版登记。研究结果与治理建议分开，未复现。"
     }
   ],
   "candidates": [

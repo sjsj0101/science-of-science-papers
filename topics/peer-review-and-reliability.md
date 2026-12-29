@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 44 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 50 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -53,6 +53,12 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 42. [Editors Comments: A Community-Based View of MIS Quarterly](#brown-2024-misq-community)（2024）
 43. [Rebalancing Novelty with Rigor and Relevance in Information Systems Research](#sun-2025-novelty-rigor)（2025）
 44. [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](#al-khalifa-2026-iaa-reporting)（2026）
+45. [Computational Reproducibility in Finance: Evidence from 1,000 Tests](#perignon-2024-computational-reproducibility)（2024）
+46. [A Vision Editorial for the 2026–2029 JMR Team](#thomadsen-2026-jmr-vision)（2026）
+47. [Cementing JM’s Impact on the Marketing Ecosystem: Empirical Execution](#steenkamp-2026-empirical-execution)（2026）
+48. [Evaluation focuses and manuscript defects identified in published peer-review reports: a case study of Acta Editologica](#wen-2026-review-reports)（2026）
+49. [Speed up retractions — or slow down publication](#marcus-2026-retraction-speed)（2026）
+50. [Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents](#shan-2026-denominator-gaming)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1376,5 +1382,185 @@ ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。
 
 - [publication](https://aclanthology.org/2026.aacl-long.27/)：ACL Anthology 核对 IJCNLP-AACL 2026 主会长文，页码 579–602。
 - [content](https://aclanthology.org/2026.aacl-long.27.pdf)：摘要及 PDF 开篇对任务、指标与报告缺口的说明。
+
+</details>
+
+<a id="perignon-2024-computational-reproducibility"></a>
+
+## Computational Reproducibility in Finance: Evidence from 1,000 Tests
+
+**2024 · The Review of Financial Studies · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Christophe Pérignon; Olivier Akmansoy; Christophe Hurlin; Anna Dreber; Felix Holzmeister; Jürgen Huber; Magnus Johannesson; Michael Kirchler; Albert J Menkveld; Michael Razen; Utz Weitzel
+
+[论文](https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104) · [正式来源](https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104)
+
+研究者用原始数据重新运行多个金融研究团队提交的代码。作者发现，部分结果无法精确重现，研究人员对自己结果的可复现性往往过于乐观。
+
+**为什么读：**同一批任务可以比较团队自评和实际运行结果，也能帮助期刊确定哪些材料需要提交前检查。
+
+**限制：**原数据与原代码能否重跑，和换样本后结论能否成立是两个问题。代码复杂度与复现结果的关联不足以证明因果。未复现。
+
+标签：科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+Oxford Academic 与 Crossref 均确认 2024 年 6 月 21 日发表，37 卷 11 期，3558–3593 页。
+
+- [publication](https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104)：Oxford Academic 与 Crossref 均确认 2024 年 6 月 21 日发表，37 卷 11 期，3558–3593 页。
+- [content](https://www.felixholzmeister.com/resources/articles/perignon_etal_2024.pdf)：期刊摘要及合著者留存的期刊排印版开篇，核对任务设计和精确重现的定义。
+
+</details>
+
+<a id="thomadsen-2026-jmr-vision"></a>
+
+## A Vision Editorial for the 2026–2029 JMR Team
+
+**2026 · Journal of Marketing Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Raphael Thomadsen
+
+[论文](https://journals.sagepub.com/doi/full/10.1177/00222437261434156) · [正式来源](https://journals.sagepub.com/doi/full/10.1177/00222437261434156)
+
+主编提出把更多筛选工作前移到编辑初审，缩短多轮修改过程，同时鼓励短文以及跨市场营销研究传统的稿件。
+
+**为什么读：**期刊把修改工作安排在投稿前还是外审后，会改变作者和审稿人各自承担的工作，适合作为后续政策评估的时间起点。
+
+**限制：**社论描述编辑方针，稿件处理时间和录用结构是否改变仍需独立数据。未复现。
+
+标签：同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+SAGE 标注为 Editorial，2026 年 3 月 25 日首次在线发表。
+
+- [publication](https://journals.sagepub.com/doi/full/10.1177/00222437261434156)：SAGE 标注为 Editorial，2026 年 3 月 25 日首次在线发表。
+- [content](https://journals.sagepub.com/doi/full/10.1177/00222437261434156)：核读期刊正文中关于编辑初筛、修订轮次和稿件篇幅的说明。
+
+</details>
+
+<a id="steenkamp-2026-empirical-execution"></a>
+
+## Cementing JM’s Impact on the Marketing Ecosystem: Empirical Execution
+
+**2026 · Journal of Marketing · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Jan-Benedict E.M. Steenkamp; Marc Fischer; Kelly L. Haws; Maura L. Scott; Rebecca J. Slotegraaf
+
+[论文](https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047) · [正式来源](https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047)
+
+编辑部将实证研究要求分成两部分，一部分关乎研究过程能否透明核查，另一部分要求说明发现的大小及其实质意义。
+
+**为什么读：**为审稿时区分证据能否复核、效应是否重要提供了明确的期刊政策背景。
+
+**限制：**政策目标和审稿实践可能有差距，需要另查投稿数据和执行记录。未复现。
+
+标签：科研制度与资源 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+SAGE 出版 PDF 与 Crossref 登记，2026 年第 90 卷第 3 期 1–12 页，文类为社论。
+
+- [publication](https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047)：SAGE 出版 PDF 与 Crossref 登记，2026 年第 90 卷第 3 期 1–12 页，文类为社论。
+- [content](https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047)：核读正式论文开篇对透明度、完整性与实质意义的区分。
+
+</details>
+
+<a id="wen-2026-review-reports"></a>
+
+## Evaluation focuses and manuscript defects identified in published peer-review reports: a case study of Acta Editologica
+
+**2026 · Scientific Reports · 期刊研究**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Fangfang Wen; Yimeng Wang; Yueming Zhao
+
+[论文](https://www.nature.com/articles/s41598-026-67981-1) · [正式来源](https://www.nature.com/articles/s41598-026-67981-1)
+
+作者用主题模型提取《编辑学报》公开优秀审稿意见关注的问题，再通过质性编码整理稿件缺陷，考察评价重点与具体问题的对应关系。
+
+**为什么读：**把审稿人关心的维度与实际指出的缺陷分别编码，便于分析反馈能否帮助作者定位需要修改的地方。
+
+**限制：**单一期刊挑选公开的优秀审稿报告存在选择性，不能代表日常审稿，也没有直接测量修改后的论文质量。未复现。
+
+标签：同行评议 / 测量与识别 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+出版商原页索引与 Crossref 核对 2026 年 12 月 17 日出版、卷 16、文章 42990，直接页面受限。
+
+- [publication](https://www.nature.com/articles/s41598-026-67981-1)：出版商原页索引与 Crossref 核对 2026 年 12 月 17 日出版、卷 16、文章 42990，直接页面受限。
+- [content](https://www.nature.com/articles/s41598-026-67981-1.pdf)：核读出版商索引中的摘要和期刊 PDF 选段，确认样本与编码方法。
+
+</details>
+
+<a id="marcus-2026-retraction-speed"></a>
+
+## Speed up retractions — or slow down publication
+
+**2026 · Nature · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Adam Marcus
+
+[论文](https://www.nature.com/articles/d41586-026-04144-2) · [正式来源](https://www.nature.com/articles/d41586-026-04144-2)
+
+作者建议期刊将处理撤稿所用时间与原稿审理时间联系起来，引导出版机构同时关注发表速度和事后纠错速度。
+
+**为什么读：**比较审稿、发现问题和作出撤稿决定的不同时间节点，有助于把期刊的纠错责任转成可观察的问题。
+
+**限制：**这是署名评论中的提议。处理时长还受调查难度和证据可得性影响，文章未验证统一时限的效果。未复现。
+
+标签：科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+Nature 将其列为 World View，2026 年 12 月 18 日发表。出版商索引和 Crossref 署名一致。
+
+- [publication](https://www.nature.com/articles/d41586-026-04144-2)：Nature 将其列为 World View，2026 年 12 月 18 日发表。出版商索引和 Crossref 署名一致。
+- [content](https://www.nature.com/articles/d41586-026-04144-2)：核读期刊原页可读索引中讨论撤稿时限与同行评审周期的段落，直接页面受限。
+
+</details>
+
+<a id="shan-2026-denominator-gaming"></a>
+
+## Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents
+
+**2026 · ICML · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Rong Shan; Te Gao; Hang Zheng; Yunjia Xi; Jiachen Zhu; Zeyu Zheng; Yong Yu; Weinan Zhang; Jianghao Lin
+
+[论文](https://proceedings.mlr.press/v306/shan26e.html) · [正式来源](https://proceedings.mlr.press/v306/shan26e.html)
+
+作者提出一种会议治理风险。若录用比例相对固定，自动化系统带来的投稿量增长可能同时影响审稿负担和录用机会。论文讨论了改变审核流程与激励规则的必要性。
+
+**为什么读：**提醒研究者同时看投稿构成和审稿资源，单看录用率可能掩盖筛选条件的变化。
+
+**限制：**这是一篇立场论文。论证依赖会议政策与投稿行为假设，不能据此认定现实中已发生此类操纵。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 论文。
+
+- [publication](https://proceedings.mlr.press/v306/shan26e.html)：PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 论文。
+- [content](https://proceedings.mlr.press/v306/shan26e.html)：核读正式摘要和首页的问题设定。
 
 </details>

@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**100 篇论文 · 6 个研究主题 · 中文导读**
+**110 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-28**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-29**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 100 |
-| SoS 核心（AI 与科研 / 经典与制度） | 83（40 / 43） |
+| 收录论文 | 110 |
+| SoS 核心（AI 与科研 / 经典与制度） | 93（41 / 52） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -56,8 +56,8 @@
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 11 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 17 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 44 | [主题页](topics/peer-review-and-reliability.md) |
-| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 14 | [主题页](topics/organizations-resources-and-incentives.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 50 | [主题页](topics/peer-review-and-reliability.md) |
+| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 18 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
 
@@ -193,6 +193,12 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2024 · MIS Quarterly<br>观点 / 评论 | <a id="brown-2024-misq-community"></a>[Editors Comments: A Community-Based View of MIS Quarterly](https://aisel.aisnet.org/misq/vol48/iss1/2/)<br>[解读与来源](topics/peer-review-and-reliability.md#brown-2024-misq-community) | 把单轮审稿速度与文章走完出版流程的总时间分开，便于解释两项指标为何可能不同步。 | SoS 核心 · 经典与科研制度 |
 | 2025 · MIS Quarterly<br>观点 / 评论 | <a id="sun-2025-novelty-rigor"></a>[Rebalancing Novelty with Rigor and Relevance in Information Systems Research](https://aisel.aisnet.org/misq/vol49/iss3/4/)<br>[解读与来源](topics/peer-review-and-reliability.md#sun-2025-novelty-rigor) | 可用于分析“缺少新意”这类评语能否明确指出理论、方法或现实问题上的不足。 | SoS 核心 · 经典与科研制度 |
 | 2026 · IJCNLP-AACL<br>综述 | <a id="al-khalifa-2026-iaa-reporting"></a>[Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](https://aclanthology.org/2026.aacl-long.27/)<br>[解读与来源](topics/peer-review-and-reliability.md#al-khalifa-2026-iaa-reporting) | 摘要检索可能漏掉已经报告标注方法的论文。审查领域规范时，需要将资料可发现性与方法是否报告分别编码。 | SoS 核心 · 经典与科研制度 |
+| 2024 · The Review of Financial Studies<br>期刊研究 | <a id="perignon-2024-computational-reproducibility"></a>[Computational Reproducibility in Finance: Evidence from 1,000 Tests](https://academic.oup.com/rfs/article-abstract/37/11/3558/7697104)<br>[解读与来源](topics/peer-review-and-reliability.md#perignon-2024-computational-reproducibility) | 同一批任务可以比较团队自评和实际运行结果，也能帮助期刊确定哪些材料需要提交前检查。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Journal of Marketing Research<br>观点 / 评论 | <a id="thomadsen-2026-jmr-vision"></a>[A Vision Editorial for the 2026–2029 JMR Team](https://journals.sagepub.com/doi/full/10.1177/00222437261434156)<br>[解读与来源](topics/peer-review-and-reliability.md#thomadsen-2026-jmr-vision) | 期刊把修改工作安排在投稿前还是外审后，会改变作者和审稿人各自承担的工作，适合作为后续政策评估的时间起点。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Journal of Marketing<br>观点 / 评论 | <a id="steenkamp-2026-empirical-execution"></a>[Cementing JM’s Impact on the Marketing Ecosystem: Empirical Execution](https://journals.sagepub.com/doi/pdf/10.1177/00222429261426047)<br>[解读与来源](topics/peer-review-and-reliability.md#steenkamp-2026-empirical-execution) | 为审稿时区分证据能否复核、效应是否重要提供了明确的期刊政策背景。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Scientific Reports<br>期刊研究 | <a id="wen-2026-review-reports"></a>[Evaluation focuses and manuscript defects identified in published peer-review reports: a case study of Acta Editologica](https://www.nature.com/articles/s41598-026-67981-1)<br>[解读与来源](topics/peer-review-and-reliability.md#wen-2026-review-reports) | 把审稿人关心的维度与实际指出的缺陷分别编码，便于分析反馈能否帮助作者定位需要修改的地方。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Nature<br>观点 / 评论 | <a id="marcus-2026-retraction-speed"></a>[Speed up retractions — or slow down publication](https://www.nature.com/articles/d41586-026-04144-2)<br>[解读与来源](topics/peer-review-and-reliability.md#marcus-2026-retraction-speed) | 比较审稿、发现问题和作出撤稿决定的不同时间节点，有助于把期刊的纠错责任转成可观察的问题。 | SoS 核心 · 经典与科研制度 |
+| 2026 · ICML<br>观点 / 评论 | <a id="shan-2026-denominator-gaming"></a>[Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents](https://proceedings.mlr.press/v306/shan26e.html)<br>[解读与来源](topics/peer-review-and-reliability.md#shan-2026-denominator-gaming) | 提醒研究者同时看投稿构成和审稿资源，单看录用率可能掩盖筛选条件的变化。 | SoS 核心 · AI 与科研 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -216,6 +222,10 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2026 · Scientific Reports<br>期刊研究 | <a id="bianchini-2026-ai-supercomputing"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7)<br>[解读与来源](topics/organizations-resources-and-incentives.md#bianchini-2026-ai-supercomputing) | 把AI科研产出与计算基础设施、资源分布联系起来，可用于研究科研机会和制度条件。 | SoS 核心 · AI 与科研 |
 | 2024 · Journal of Consumer Research<br>观点 / 评论 | <a id="giesler-2024-jcr-epistemic-culture"></a>[Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](https://academic.oup.com/jcr/article/51/1/204/7672988)<br>[解读与来源](topics/organizations-resources-and-incentives.md#giesler-2024-jcr-epistemic-culture) | 提供了一个观察学术共同体如何形成贡献标准，以及新成员如何学习这些标准的案例。 | SoS 核心 · 经典与科研制度 |
 | 2023 · Information Systems Research<br>观点 / 评论 | <a id="sarker-2023-inclusive-path"></a>[Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207)<br>[解读与来源](topics/organizations-resources-and-incentives.md#sarker-2023-inclusive-path) | 可用于研究审稿人来源和筛稿标准如何影响哪些贡献更容易得到关注。 | SoS 核心 · 经典与科研制度 |
+| 2025 · Management Science<br>观点 / 评论 | <a id="loch-2025-research-transparency"></a>[Reinforcing Research Transparency at Management Science](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9)<br>[解读与来源](topics/organizations-resources-and-incentives.md#loch-2025-research-transparency) | 把复现要求放回期刊运营中，可以追问谁负责核查、覆盖哪些材料以及成本由谁承担。 | SoS 核心 · 经典与科研制度 |
+| 2023 · MIS Quarterly<br>观点 / 评论 | <a id="burton-jones-2023-tuum-est"></a>[Editor's Comments: Tuum Est](https://aisel.aisnet.org/misq/vol47/iss4/2/)<br>[解读与来源](topics/organizations-resources-and-incentives.md#burton-jones-2023-tuum-est) | 可用来比较不同期刊怎样界定受众、编辑职责和学术贡献。 | SoS 核心 · 经典与科研制度 |
+| 2024 · Journal of Marketing Research<br>观点 / 评论 | <a id="hamilton-2024-marketing-research-risks"></a>[Leveraging Opportunities and Managing Risks in Marketing Research](https://journals.sagepub.com/doi/full/10.1177/00222437231221425)<br>[解读与来源](topics/organizations-resources-and-incentives.md#hamilton-2024-marketing-research-risks) | 可与后续编辑任期对照，观察期刊如何向投稿人解释什么算作有说服力的证据。 | SoS 核心 · 经典与科研制度 |
+| 2025 · Journal of Marketing<br>观点 / 评论 | <a id="lamberton-2025-jm-community"></a>[From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054)<br>[解读与来源](topics/organizations-resources-and-incentives.md#lamberton-2025-jm-community) | 可用于考察编辑部如何通过选题和邀请评论连接实践经验与学术争论。 | SoS 核心 · 经典与科研制度 |
 
 <a id="evidence-and-scope"></a>
 
@@ -223,8 +233,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 40 |
-| SoS 核心 · 经典与科研制度 | 43 |
+| SoS 核心 · AI 与科研 | 41 |
+| SoS 核心 · 经典与科研制度 | 52 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -233,9 +243,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 14 篇、期刊研究 53 篇、观点 / 评论 27 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
+已发表条目类型：会议论文 14 篇、期刊研究 55 篇、观点 / 评论 35 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 30 篇、部分正文 / 图表 70 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 30 篇、部分正文 / 图表 80 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

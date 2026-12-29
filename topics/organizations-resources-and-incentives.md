@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 14 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 18 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -23,6 +23,10 @@
 12. [Scientific discovery in the age of AI and supercomputing](#bianchini-2026-ai-supercomputing)（2026）
 13. [Midrange, Differential, Meaningful, and Multidisciplinary: Reflections on JCR’s Epistemic Culture](#giesler-2024-jcr-epistemic-culture)（2024）
 14. [Editorial: Continuing on an Inclusive Path to Scholarly Excellence with Renewed Vigor](#sarker-2023-inclusive-path)（2023）
+15. [Reinforcing Research Transparency at Management Science](#loch-2025-research-transparency)（2025）
+16. [Editor's Comments: Tuum Est](#burton-jones-2023-tuum-est)（2023）
+17. [Leveraging Opportunities and Managing Risks in Marketing Research](#hamilton-2024-marketing-research-risks)（2024）
+18. [From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic](#lamberton-2025-jm-community)（2025）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -443,5 +447,125 @@ INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出�
 
 - [publication](https://pubsonline.informs.org/doi/10.1287/isre.2023.1207)：INFORMS 社论，2023 年 2 月 27 日上线，34 卷 1 期第 1–4 页。出版 PDF 与 Crossref 登记相符。
 - [content](https://pubsonline.informs.org/doi/pdf/10.1287/isre.2023.1207)：核读期刊 PDF 前两页关于编委会、审稿人来源和贡献说明的段落。
+
+</details>
+
+<a id="loch-2025-research-transparency"></a>
+
+## Reinforcing Research Transparency at Management Science
+
+**2025 · Management Science · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Christoph Loch
+
+[论文](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9) · [正式来源](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9)
+
+编辑部回顾代码与数据披露政策，讨论如何在重跑分析之外核验实验原始数据，并说明用于维持核查工作的经费安排。
+
+**为什么读：**把复现要求放回期刊运营中，可以追问谁负责核查、覆盖哪些材料以及成本由谁承担。
+
+**限制：**社论转述既有核查结果，不能用来单独估计收费或披露政策的效果。未复现。
+
+标签：科研制度与资源 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+INFORMS 正式社论，第 71 卷第 9 期 vii–viii 页，2025 年。
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.editorial.v71.n9)：INFORMS 正式社论，第 71 卷第 9 期 vii–viii 页，2025 年。
+- [content](https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.2025.editorial.v71.n9)：核读正式 PDF 首页的政策沿革、数据核验与经费说明。
+
+</details>
+
+<a id="burton-jones-2023-tuum-est"></a>
+
+## Editor's Comments: Tuum Est
+
+**2023 · MIS Quarterly · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Andrew Burton-Jones
+
+[论文](https://aisel.aisnet.org/misq/vol47/iss4/2/) · [正式来源](https://aisel.aisnet.org/misq/vol47/iss4/2/)
+
+卸任主编从作者、学界以外的读者和科学共同体出发，讨论期刊提供学术服务的责任，以及研究者与外部参与者彼此学习的机会。
+
+**为什么读：**可用来比较不同期刊怎样界定受众、编辑职责和学术贡献。
+
+**限制：**个人任期回顾只反映编辑视角，不能代表投稿者和读者的实际经历。未复现。
+
+标签：科研制度与资源 / 科研生产
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+AIS eLibrary 确认题名、署名、2023 年 47 卷第 4 期及 i–xiii 页，目录未列 DOI。
+
+- [publication](https://aisel.aisnet.org/misq/vol47/iss4/2/)：AIS eLibrary 确认题名、署名、2023 年 47 卷第 4 期及 i–xiii 页，目录未列 DOI。
+- [content](https://aisel.aisnet.org/misq/vol47/iss4/2/)：核读本地留存的原文开篇，限于任期回顾和利益相关者段落。
+
+</details>
+
+<a id="hamilton-2024-marketing-research-risks"></a>
+
+## Leveraging Opportunities and Managing Risks in Marketing Research
+
+**2024 · Journal of Marketing Research · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Rebecca W. Hamilton
+
+[论文](https://journals.sagepub.com/doi/full/10.1177/00222437231221425) · [正式来源](https://journals.sagepub.com/doi/full/10.1177/00222437231221425)
+
+编辑部讨论新数据和工具带来的机会，以及研究领域分割和可信度下降的风险。作者鼓励联系不同研究传统，并用不同方法和数据源相互核对发现。
+
+**为什么读：**可与后续编辑任期对照，观察期刊如何向投稿人解释什么算作有说服力的证据。
+
+**限制：**这是编辑倡议，尚不能推断多方法研究的质量或实际采用程度。未复现。
+
+标签：科研制度与资源 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+SAGE 社论 2023 年 12 月 21 日上线，按 2024 年卷期归档，61 卷 1 期 1–4 页。
+
+- [publication](https://journals.sagepub.com/doi/full/10.1177/00222437231221425)：SAGE 社论 2023 年 12 月 21 日上线，按 2024 年卷期归档，61 卷 1 期 1–4 页。
+- [content](https://journals.sagepub.com/doi/full/10.1177/00222437231221425)：核读正文对整合文献和多种数据来源相互验证的说明。
+
+</details>
+
+<a id="lamberton-2025-jm-community"></a>
+
+## From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic
+
+**2025 · Journal of Marketing · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Cait Lamberton; Detelina Marinova; Shrihari Sridhar; Vanitha Swaminathan
+
+[论文](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054) · [正式来源](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054)
+
+作者回顾期刊如何组织不同研究传统与业界参与者围绕同一个问题展开讨论，并以论文和配套评论为例，解释共同体怎样参与新观点的形成。
+
+**为什么读：**可用于考察编辑部如何通过选题和邀请评论连接实践经验与学术争论。
+
+**限制：**任期回顾选取了特定案例，无法据此判断全体作者的经历或整个学科的变化。未复现。
+
+标签：科研制度与资源 / 科研生产
+
+<details>
+<summary>核验记录 · 2026-12-29 · 部分正文 / 图表</summary>
+
+SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。
+
+- [publication](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054)：SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。
+- [content](https://journals.sagepub.com/doi/pdf/10.1177/00222429251336054)：核读出版 PDF 前两页及原文开篇，重点为配套评论和共同体角色。
 
 </details>
