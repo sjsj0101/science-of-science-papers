@@ -5,7 +5,7 @@
 
 AI 是否改变研究者探索的问题、知识组合与科学整体的多样性？先理解新颖性、颠覆性及其测量争议，再比较构思框架、人机互补策略和跨领域观察证据；个人影响力增长与集体知识拓展分别判断。
 
-本主题 11 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -20,6 +20,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 9. [Artificial intelligence tools expand scientists’ impact but contract science’s focus](#hao-2026-ai-impact-science-focus)（2026）
 10. [A Quest for Knowledge](#carnehl-2025-quest-knowledge)（2025）
 11. [Editor's Comments: Editing Innovation in MIS Quarterly](#burton-jones-2023-editing-innovation)（2023）
+12. [Cementing JM’s Impact on the Marketing Ecosystem: Advancing Big Ideas](#steenkamp-2026-big-ideas)（2026）
 
 <a id="uzzi-2013-atypical-combinations"></a>
 
@@ -355,5 +356,35 @@ AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录�
 
 - [publication](https://aisel.aisnet.org/misq/vol47/iss3/2/)：AIS 期刊目录标为编辑评论，第 47 卷第 3 期，i–xii 页，目录未列 DOI。
 - [content](https://aisel.aisnet.org/misq/vol47/iss3/2/)：出版目录提供书目信息，直接下载受限。依据本地留存的文章开篇选段，未读全文。
+
+</details>
+
+<a id="steenkamp-2026-big-ideas"></a>
+
+## Cementing JM’s Impact on the Marketing Ecosystem: Advancing Big Ideas
+
+**2026 · Journal of Marketing · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Jan-Benedict E.M. Steenkamp; Marc Fischer; Kelly L. Haws; Maura L. Scott; Rebecca J. Slotegraaf
+
+[论文](https://journals.sagepub.com/doi/full/10.1177/00222429251375543) · [正式来源](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)
+
+期刊编辑结合既有研究案例，讨论什么样的工作能改变领域中的基本认识。他们分别为作者和审稿人列出问题，提示双方考察研究触及哪些人、能否引出新的研究。
+
+**为什么读：**这些评价问题记录了编辑部如何向作者和审稿人解释原创性与长期影响，可用于研究选题激励。
+
+**限制：**社论概括编辑经验和期望。入选的成功案例无法说明这些标准能否事先识别突破性研究。
+
+标签：科研制度与资源 / 科研生产
+
+<details>
+<summary>核验记录 · 2026-12-30 · 部分正文 / 图表</summary>
+
+SAGE 期刊页与出版登记核对。社论，2025-09-24 首次在线，按 2026 年第 90 卷第 1 期 1–8 页归档。
+
+- [publication](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)：SAGE 期刊页与出版登记核对。社论，2025-09-24 首次在线，按 2026 年第 90 卷第 1 期 1–8 页归档。
+- [content](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)：核读 Advancing Big Ideas 一节的案例、对增量研究的讨论和表中作者及审稿人的问题。
 
 </details>

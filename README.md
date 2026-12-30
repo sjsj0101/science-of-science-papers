@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**110 篇论文 · 6 个研究主题 · 中文导读**
+**112 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-29**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2026-12-30**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 110 |
-| SoS 核心（AI 与科研 / 经典与制度） | 93（41 / 52） |
+| 收录论文 | 112 |
+| SoS 核心（AI 与科研 / 经典与制度） | 95（41 / 54） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -54,10 +54,10 @@
 | --- | ---: | --- |
 | [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 9 | [主题页](topics/workflow-and-human-ai-roles.md) |
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
-| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 11 | [主题页](topics/innovation-and-knowledge-evolution.md) |
+| [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 12 | [主题页](topics/innovation-and-knowledge-evolution.md) |
 | [科学文献：形成、传播与失真](#scientific-literature) | 17 | [主题页](topics/scientific-literature.md) |
 | [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 50 | [主题页](topics/peer-review-and-reliability.md) |
-| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 18 | [主题页](topics/organizations-resources-and-incentives.md) |
+| [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 19 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
 
@@ -114,6 +114,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2026 · Nature<br>期刊研究 | <a id="hao-2026-ai-impact-science-focus"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://doi.org/10.1038/s41586-025-09922-y)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#hao-2026-ai-impact-science-focus) | 同时连接 AI 工具采用、科研职业收益、研究多样性和知识集中度。 | SoS 核心 · AI 与科研 |
 | 2025 · Econometrica<br>期刊研究 | <a id="carnehl-2025-quest-knowledge"></a>[A Quest for Knowledge](https://onlinelibrary.wiley.com/doi/10.3982/ECTA22144)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#carnehl-2025-quest-knowledge) | 直接研究科学知识积累和探索激励，作为SoS理论基础，帮助区分当前发现价值与对后续研究的外部影响。 | SoS 核心 · 经典与科研制度 |
 | 2023 · MIS Quarterly<br>观点 / 评论 | <a id="burton-jones-2023-editing-innovation"></a>[Editor's Comments: Editing Innovation in MIS Quarterly](https://aisel.aisnet.org/misq/vol47/iss3/2/)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#burton-jones-2023-editing-innovation) | 把期刊本身作为创新的研究对象，有助于区分办刊流程变化与所发表论文的新颖性。 | SoS 核心 · 经典与科研制度 |
+| 2026 · Journal of Marketing<br>观点 / 评论 | <a id="steenkamp-2026-big-ideas"></a>[Cementing JM’s Impact on the Marketing Ecosystem: Advancing Big Ideas](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)<br>[解读与来源](topics/innovation-and-knowledge-evolution.md#steenkamp-2026-big-ideas) | 这些评价问题记录了编辑部如何向作者和审稿人解释原创性与长期影响，可用于研究选题激励。 | SoS 核心 · 经典与科研制度 |
 
 <a id="scientific-literature"></a>
 
@@ -226,6 +227,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2023 · MIS Quarterly<br>观点 / 评论 | <a id="burton-jones-2023-tuum-est"></a>[Editor's Comments: Tuum Est](https://aisel.aisnet.org/misq/vol47/iss4/2/)<br>[解读与来源](topics/organizations-resources-and-incentives.md#burton-jones-2023-tuum-est) | 可用来比较不同期刊怎样界定受众、编辑职责和学术贡献。 | SoS 核心 · 经典与科研制度 |
 | 2024 · Journal of Marketing Research<br>观点 / 评论 | <a id="hamilton-2024-marketing-research-risks"></a>[Leveraging Opportunities and Managing Risks in Marketing Research](https://journals.sagepub.com/doi/full/10.1177/00222437231221425)<br>[解读与来源](topics/organizations-resources-and-incentives.md#hamilton-2024-marketing-research-risks) | 可与后续编辑任期对照，观察期刊如何向投稿人解释什么算作有说服力的证据。 | SoS 核心 · 经典与科研制度 |
 | 2025 · Journal of Marketing<br>观点 / 评论 | <a id="lamberton-2025-jm-community"></a>[From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054)<br>[解读与来源](topics/organizations-resources-and-incentives.md#lamberton-2025-jm-community) | 可用于考察编辑部如何通过选题和邀请评论连接实践经验与学术争论。 | SoS 核心 · 经典与科研制度 |
+| 2022 · Journal of Marketing<br>观点 / 评论 | <a id="moorman-2022-marketplace-of-ideas"></a>[From Vision to Reality: Lessons in Creating a Marketplace of Ideas](https://journals.sagepub.com/doi/10.1177/00222429221129661)<br>[解读与来源](topics/organizations-resources-and-incentives.md#moorman-2022-marketplace-of-ideas) | 提供了研究期刊如何组织学术交流和影响议题选择的具体制度背景。 | SoS 核心 · 经典与科研制度 |
 
 <a id="evidence-and-scope"></a>
 
@@ -234,7 +236,7 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 研究定位 | 去重条目数 |
 | --- | ---: |
 | SoS 核心 · AI 与科研 | 41 |
-| SoS 核心 · 经典与科研制度 | 52 |
+| SoS 核心 · 经典与科研制度 | 54 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -243,9 +245,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 14 篇、期刊研究 55 篇、观点 / 评论 35 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
+已发表条目类型：会议论文 14 篇、期刊研究 55 篇、观点 / 评论 37 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 30 篇、部分正文 / 图表 80 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 30 篇、部分正文 / 图表 82 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

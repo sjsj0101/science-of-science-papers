@@ -5,7 +5,7 @@
 
 谁能够组织研究、获得资源与认可，合作结构、评价规则和竞争如何塑造科研行为？从团队与产业资源格局，读到 AI 资助申请、人才配置、优先权奖励及领域进入；历史机制为 AI 时代的问题提供参照，不直接充当 AI 效果证据。
 
-本主题 18 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 19 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -27,6 +27,7 @@
 16. [Editor's Comments: Tuum Est](#burton-jones-2023-tuum-est)（2023）
 17. [Leveraging Opportunities and Managing Risks in Marketing Research](#hamilton-2024-marketing-research-risks)（2024）
 18. [From JM as Catalyst to JM as Community: Positive, Bold, and Pragmatic](#lamberton-2025-jm-community)（2025）
+19. [From Vision to Reality: Lessons in Creating a Marketplace of Ideas](#moorman-2022-marketplace-of-ideas)（2022）
 
 <a id="wuchty-2007-dominance-teams"></a>
 
@@ -567,5 +568,35 @@ SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。
 
 - [publication](https://journals.sagepub.com/doi/abs/10.1177/00222429251336054)：SAGE 社论，2025 年 10 月 6 日上线，89 卷 6 期 1–6 页。
 - [content](https://journals.sagepub.com/doi/pdf/10.1177/00222429251336054)：核读出版 PDF 前两页及原文开篇，重点为配套评论和共同体角色。
+
+</details>
+
+<a id="moorman-2022-marketplace-of-ideas"></a>
+
+## From Vision to Reality: Lessons in Creating a Marketplace of Ideas
+
+**2022 · Journal of Marketing · 观点 / 评论**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Christine Moorman; Harald J. van Heerde; C. Page Moreau; Robert W. Palmatier
+
+[论文](https://journals.sagepub.com/doi/10.1177/00222429221129661) · [正式来源](https://journals.sagepub.com/doi/10.1177/00222429221129661)
+
+卸任编辑回顾如何借助专题征稿、会议讨论和跨领域交流来推动新研究议题。文中以营销与社会问题的专题为例，说明编辑部在收到投稿前就能参与议题形成。
+
+**为什么读：**提供了研究期刊如何组织学术交流和影响议题选择的具体制度背景。
+
+**限制：**材料来自编辑团队的回顾，未提供同期对照，无法区分编辑行动与原有学术趋势的影响。
+
+标签：科研制度与资源 / 科研生产
+
+<details>
+<summary>核验记录 · 2026-12-30 · 部分正文 / 图表</summary>
+
+SAGE 期刊页与出版登记核对。社论，2022-10-14 首次在线，按 2022 年第 86 卷第 6 期 4–12 页归档。
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222429221129661)：SAGE 期刊页与出版登记核对。社论，2022-10-14 首次在线，按 2022 年第 86 卷第 6 期 4–12 页归档。
+- [content](https://journals.sagepub.com/doi/10.1177/00222429221129661)：核读开篇及 Knowledge Development Lessons 中关于专题征稿和主动组织讨论的段落。
 
 </details>
