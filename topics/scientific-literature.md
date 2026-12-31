@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 17 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 18 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -26,6 +26,7 @@
 15. [Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](#liu-2026-citing-less-critically)（2026）
 16. [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](#kunilovskaya-2026-annotation-reporting)（2026）
 17. [Large language model use distorts the scientific record with hallucinated citations](#zhao-2026-hallucinated-citations)（2026）
+18. [LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform](#zhao-2026-litreview-arena)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -540,5 +541,35 @@ Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表�
 
 - [publication](https://www.nature.com/articles/s41586-026-11457-9)：Nature 期刊原页的可读索引列为 Article，2026 年 12 月 23 日发表。对照署名、机构与引用栏，直接访问全文页受限。
 - [content](https://www.nature.com/articles/s41586-026-11457-9)：核读期刊索引中的摘要、扩展数据图注和数据说明，未核查全部匹配规则或补充材料。
+
+</details>
+
+<a id="zhao-2026-litreview-arena"></a>
+
+## LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform
+
+**2026 · ICML · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Ruotong Zhao; Zhiyu Chen; Xurui Liu; Haidong Xue; Dong Liang; Jigao Fu; Wu Yanbiao; Yuanyi Zhen; Fengli Xu; Yong Li
+
+[论文](https://proceedings.mlr.press/v306/zhao26e.html) · [正式来源](https://proceedings.mlr.press/v306/zhao26e.html)
+
+研究者请领域专家匿名比较人工与智能体撰写的文献综述，发现受测模型评委与专家的判断存在差异，尤其涉及综述组织和研究建议时。
+
+**为什么读：**为判断自动综述是否真正帮助研究者理解文献，提供了专家分项比较的证据。
+
+**限制：**比较结果取决于专家群体、任务和草稿来源，无法据此推断自动综述对长期研究产出的影响。未复现。
+
+标签：AI 与科研 / 科研生产 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。
+
+- [publication](https://proceedings.mlr.press/v306/zhao26e.html)：PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。
+- [content](https://proceedings.mlr.press/v306/zhao26e.html)：核读正式摘要及论文首页对研究问题与方法的说明。
 
 </details>

@@ -5,7 +5,7 @@
 
 AI 是否改变研究者探索的问题、知识组合与科学整体的多样性？先理解新颖性、颠覆性及其测量争议，再比较构思框架、人机互补策略和跨领域观察证据；个人影响力增长与集体知识拓展分别判断。
 
-本主题 12 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 13 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -21,6 +21,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 10. [A Quest for Knowledge](#carnehl-2025-quest-knowledge)（2025）
 11. [Editor's Comments: Editing Innovation in MIS Quarterly](#burton-jones-2023-editing-innovation)（2023）
 12. [Cementing JM’s Impact on the Marketing Ecosystem: Advancing Big Ideas](#steenkamp-2026-big-ideas)（2026）
+13. [The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](#si-2026-ideation-execution)（2026）
 
 <a id="uzzi-2013-atypical-combinations"></a>
 
@@ -386,5 +387,36 @@ SAGE 期刊页与出版登记核对。社论，2025-09-24 首次在线，按 202
 
 - [publication](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)：SAGE 期刊页与出版登记核对。社论，2025-09-24 首次在线，按 2026 年第 90 卷第 1 期 1–8 页归档。
 - [content](https://journals.sagepub.com/doi/full/10.1177/00222429251375543)：核读 Advancing Big Ideas 一节的案例、对增量研究的讨论和表中作者及审稿人的问题。
+
+</details>
+
+<a id="si-2026-ideation-execution"></a>
+
+## The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas
+
+**2026 · ICLR · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Chenglei Si; Tatsunori Hashimoto; Diyi Yang
+
+[论文](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html) · [正式来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html)
+
+作者随机分配由人或语言模型提出的想法，邀请专家执行并撰写研究报告，再由同行盲评。在部分指标上，执行前后两类想法的相对排名发生逆转。
+
+**为什么读：**同一研究分别观察选题评价与执行后的成果，说明仅按创意阶段打分可能高估后续研究价值。
+
+**限制：**结论受自然语言处理选题、参与者、执行时间和评审方式限制。无法外推到其他学科的长期创新。未复现。
+
+标签：AI 与科研 / 科研生产 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+核对 ICLR 2026 正式论文集和会议主会海报。
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html)：核对 ICLR 2026 正式论文集和会议主会海报。
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+- [publication](https://iclr.cc/virtual/2026/poster/10010564)：ICLR 2026 海报记录，核对作者与题名。
 
 </details>

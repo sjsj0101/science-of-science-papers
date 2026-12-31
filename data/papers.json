@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-30",
+  "snapshot_date": "2026-12-31",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -148,7 +148,8 @@
         "hao-2026-ai-impact-science-focus",
         "carnehl-2025-quest-knowledge",
         "burton-jones-2023-editing-innovation",
-        "steenkamp-2026-big-ideas"
+        "steenkamp-2026-big-ideas",
+        "si-2026-ideation-execution"
       ]
     },
     {
@@ -172,7 +173,8 @@
         "feng-2026-writing-empirical-evaluation",
         "liu-2026-citing-less-critically",
         "kunilovskaya-2026-annotation-reporting",
-        "zhao-2026-hallucinated-citations"
+        "zhao-2026-hallucinated-citations",
+        "zhao-2026-litreview-arena"
       ]
     },
     {
@@ -229,7 +231,11 @@
         "steenkamp-2026-empirical-execution",
         "wen-2026-review-reports",
         "marcus-2026-retraction-speed",
-        "shan-2026-denominator-gaming"
+        "shan-2026-denominator-gaming",
+        "saha-2026-polishing",
+        "baumann-2026-review-automation",
+        "wei-2026-augmented-review",
+        "zhang-2026-prompting-intent"
       ]
     },
     {
@@ -5261,6 +5267,276 @@
           "note_zh": "核读开篇及 Knowledge Development Lessons 中关于专题征稿和主动组织讨论的段落。"
         }
       ]
+    },
+    {
+      "id": "saha-2026-polishing",
+      "collection": "ai-core",
+      "title": "Policies Permitting LLM Use for Polishing Peer Reviews Are Currently Not Enforceable",
+      "authors": [
+        "Rounak Saha",
+        "Gurusha Juneja",
+        "Dayita Chaudhuri",
+        "Naveeja Sajeevan",
+        "Nihar B Shah",
+        "Danish Pruthi"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/saha26b.html",
+      "official_url": "https://proceedings.mlr.press/v306/saha26b.html",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "methods"
+      ],
+      "summary_zh": "作者模拟不同程度的人机合作，考察检测器能否区分用语言模型润色的人工评语和由模型撰写的评语。受测检测器会把部分润色稿判为模型生成。",
+      "relevance_zh": "当期刊允许润色但限制代写时，误判会直接影响规则执行和对审稿人的评价。",
+      "limitations_zh": "结果限于所测文本、模型和检测器。不能凭检测结果认定审稿人违反了规定。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "PMLR 306，第 106929–106954 页。核对 ICML 2026 主会论文。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/saha26b.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 106929–106954 页。核对 ICML 2026 主会论文。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/saha26b.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        }
+      ],
+      "track": "main"
+    },
+    {
+      "id": "baumann-2026-review-automation",
+      "collection": "ai-core",
+      "title": "Position: Stop Automating Peer Review Without Rigorous Evaluation",
+      "authors": [
+        "Joachim Baumann",
+        "Jiaxin Pei",
+        "Sanmi Koyejo",
+        "Dirk Hovy"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/baumann26a.html",
+      "official_url": "https://proceedings.mlr.press/v306/baumann26a.html",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability"
+      ],
+      "summary_zh": "作者比较人工和模型评语，并测试改写论文后模型评审的反应。他们担心不同评审给出过于相似的意见，也担心文风会干扰评分，主张现阶段谨慎采用自动审稿。",
+      "relevance_zh": "提出了评价自动审稿的两个可检验问题，即意见是否多样、评分是否容易受措辞影响。",
+      "limitations_zh": "这是结合实验提出的立场，所测评审系统与改写方式不能代表所有会议。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "PMLR 306，第 169349–169380 页。核对 ICML 2026 Position 立场论文。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/baumann26a.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 169349–169380 页。核对 ICML 2026 Position 立场论文。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/baumann26a.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        }
+      ],
+      "track": "position"
+    },
+    {
+      "id": "wei-2026-augmented-review",
+      "collection": "ai-core",
+      "title": "Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem",
+      "authors": [
+        "Qiyao Wei",
+        "Samuel Holt",
+        "Jing Yang",
+        "Markus Wulfmeier",
+        "Mihaela Van Der Schaar"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/wei26ak.html",
+      "official_url": "https://proceedings.mlr.press/v306/wei26ak.html",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "institutions"
+      ],
+      "summary_zh": "作者提出让模型分担事实核查、评审反馈和领域主席整理证据等工作，同时保留人的判断责任。他们强调需要可供验证的审稿流程数据。",
+      "relevance_zh": "将审稿拆成若干具体任务，便于逐项检验辅助工具的收益与代价。",
+      "limitations_zh": "这是研究议程，示例不足以断定整套制度能改善评审质量或公平性。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "PMLR 306，第 172537–172554 页。核对 ICML 2026 Position 立场论文。依据正式论文集和论文首页确认，会议海报名单中未匹配到完全相同的题名。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/wei26ak.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 172537–172554 页。核对 ICML 2026 Position 立场论文。依据正式论文集和论文首页确认，会议海报名单中未匹配到完全相同的题名。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/wei26ak.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        }
+      ],
+      "track": "position"
+    },
+    {
+      "id": "zhang-2026-prompting-intent",
+      "collection": "ai-core",
+      "title": "Position: Prompting Intent Should Be Audited in LLM-Assisted Peer Review",
+      "authors": [
+        "Lijinghua Zhang",
+        "Michelle Yeasol Bang",
+        "Hengrui Cai"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/zhang26jp.html",
+      "official_url": "https://proceedings.mlr.press/v306/zhang26jp.html",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "methods"
+      ],
+      "summary_zh": "作者主张审查提示语对评语方向的影响。他们用合成评语训练分类器，再对部分会议评语推测提示意图，观察到推测结果与评分和录用决定有关。",
+      "relevance_zh": "把是否使用模型与使用模型时要求它采取何种立场区分开来，为审稿政策研究提出可检验的问题。",
+      "limitations_zh": "这是立场论文。真实提示意图不可直接观察，合成标签和预筛样本都会影响估计。相关性无法证明审稿动机或因果效应。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/zhang26jp.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/zhang26jp.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        }
+      ],
+      "track": "position"
+    },
+    {
+      "id": "zhao-2026-litreview-arena",
+      "collection": "ai-core",
+      "title": "LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform",
+      "authors": [
+        "Ruotong Zhao",
+        "Zhiyu Chen",
+        "Xurui Liu",
+        "Haidong Xue",
+        "Dong Liang",
+        "Jigao Fu",
+        "Wu Yanbiao",
+        "Yuanyi Zhen",
+        "Fengli Xu",
+        "Yong Li"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v306/zhao26e.html",
+      "official_url": "https://proceedings.mlr.press/v306/zhao26e.html",
+      "tags": [
+        "ai-science",
+        "knowledge-production",
+        "methods"
+      ],
+      "summary_zh": "研究者请领域专家匿名比较人工与智能体撰写的文献综述，发现受测模型评委与专家的判断存在差异，尤其涉及综述组织和研究建议时。",
+      "relevance_zh": "为判断自动综述是否真正帮助研究者理解文献，提供了专家分项比较的证据。",
+      "limitations_zh": "比较结果取决于专家群体、任务和草稿来源，无法据此推断自动综述对长期研究产出的影响。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/zhao26e.html",
+          "role": "publication",
+          "note_zh": "PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/zhao26e.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        }
+      ],
+      "track": "main"
+    },
+    {
+      "id": "si-2026-ideation-execution",
+      "collection": "ai-core",
+      "title": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
+      "authors": [
+        "Chenglei Si",
+        "Tatsunori Hashimoto",
+        "Diyi Yang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "doi": null,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
+      "tags": [
+        "ai-science",
+        "knowledge-production",
+        "methods"
+      ],
+      "summary_zh": "作者随机分配由人或语言模型提出的想法，邀请专家执行并撰写研究报告，再由同行盲评。在部分指标上，执行前后两类想法的相对排名发生逆转。",
+      "relevance_zh": "同一研究分别观察选题评价与执行后的成果，说明仅按创意阶段打分可能高估后续研究价值。",
+      "limitations_zh": "结论受自然语言处理选题、参与者、执行时间和评审方式限制。无法外推到其他学科的长期创新。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 2026 正式论文集和会议主会海报。",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
+          "role": "publication",
+          "note_zh": "核对 ICLR 2026 正式论文集和会议主会海报。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文首页对研究问题与方法的说明。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10010564",
+          "role": "publication",
+          "note_zh": "ICLR 2026 海报记录，核对作者与题名。"
+        }
+      ],
+      "track": "main"
     }
   ],
   "incremental_updates": [
@@ -5546,6 +5822,18 @@
         "moorman-2022-marketplace-of-ideas"
       ],
       "scope_zh": "两篇 Journal of Marketing 社论按卷期年收入制度背景，区分期刊的议题选择与政策效果。"
+    },
+    {
+      "checked_on": "2026-12-31",
+      "added_ids": [
+        "saha-2026-polishing",
+        "baumann-2026-review-automation",
+        "wei-2026-augmented-review",
+        "zhang-2026-prompting-intent",
+        "zhao-2026-litreview-arena",
+        "si-2026-ideation-execution"
+      ],
+      "scope_zh": "新增有关模型辅助评审、综述评价和研究想法执行的论文。三篇 ICML 立场论文与主会研究分别标记。"
     }
   ]
 }

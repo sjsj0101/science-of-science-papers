@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 50 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 54 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -59,6 +59,10 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 48. [Evaluation focuses and manuscript defects identified in published peer-review reports: a case study of Acta Editologica](#wen-2026-review-reports)（2026）
 49. [Speed up retractions — or slow down publication](#marcus-2026-retraction-speed)（2026）
 50. [Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents](#shan-2026-denominator-gaming)（2026）
+51. [Policies Permitting LLM Use for Polishing Peer Reviews Are Currently Not Enforceable](#saha-2026-polishing)（2026）
+52. [Position: Stop Automating Peer Review Without Rigorous Evaluation](#baumann-2026-review-automation)（2026）
+53. [Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem](#wei-2026-augmented-review)（2026）
+54. [Position: Prompting Intent Should Be Audited in LLM-Assisted Peer Review](#zhang-2026-prompting-intent)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1562,5 +1566,125 @@ PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 
 
 - [publication](https://proceedings.mlr.press/v306/shan26e.html)：PMLR 306，第 172030–172042 页，题名和 PDF 确认为 ICML 2026 Position 论文。
 - [content](https://proceedings.mlr.press/v306/shan26e.html)：核读正式摘要和首页的问题设定。
+
+</details>
+
+<a id="saha-2026-polishing"></a>
+
+## Policies Permitting LLM Use for Polishing Peer Reviews Are Currently Not Enforceable
+
+**2026 · ICML · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Rounak Saha; Gurusha Juneja; Dayita Chaudhuri; Naveeja Sajeevan; Nihar B Shah; Danish Pruthi
+
+[论文](https://proceedings.mlr.press/v306/saha26b.html) · [正式来源](https://proceedings.mlr.press/v306/saha26b.html)
+
+作者模拟不同程度的人机合作，考察检测器能否区分用语言模型润色的人工评语和由模型撰写的评语。受测检测器会把部分润色稿判为模型生成。
+
+**为什么读：**当期刊允许润色但限制代写时，误判会直接影响规则执行和对审稿人的评价。
+
+**限制：**结果限于所测文本、模型和检测器。不能凭检测结果认定审稿人违反了规定。
+
+标签：AI 与科研 / 同行评议 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+PMLR 306，第 106929–106954 页。核对 ICML 2026 主会论文。
+
+- [publication](https://proceedings.mlr.press/v306/saha26b.html)：PMLR 306，第 106929–106954 页。核对 ICML 2026 主会论文。
+- [content](https://proceedings.mlr.press/v306/saha26b.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+
+</details>
+
+<a id="baumann-2026-review-automation"></a>
+
+## Position: Stop Automating Peer Review Without Rigorous Evaluation
+
+**2026 · ICML · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Joachim Baumann; Jiaxin Pei; Sanmi Koyejo; Dirk Hovy
+
+[论文](https://proceedings.mlr.press/v306/baumann26a.html) · [正式来源](https://proceedings.mlr.press/v306/baumann26a.html)
+
+作者比较人工和模型评语，并测试改写论文后模型评审的反应。他们担心不同评审给出过于相似的意见，也担心文风会干扰评分，主张现阶段谨慎采用自动审稿。
+
+**为什么读：**提出了评价自动审稿的两个可检验问题，即意见是否多样、评分是否容易受措辞影响。
+
+**限制：**这是结合实验提出的立场，所测评审系统与改写方式不能代表所有会议。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+PMLR 306，第 169349–169380 页。核对 ICML 2026 Position 立场论文。
+
+- [publication](https://proceedings.mlr.press/v306/baumann26a.html)：PMLR 306，第 169349–169380 页。核对 ICML 2026 Position 立场论文。
+- [content](https://proceedings.mlr.press/v306/baumann26a.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+
+</details>
+
+<a id="wei-2026-augmented-review"></a>
+
+## Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem
+
+**2026 · ICML · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Qiyao Wei; Samuel Holt; Jing Yang; Markus Wulfmeier; Mihaela Van Der Schaar
+
+[论文](https://proceedings.mlr.press/v306/wei26ak.html) · [正式来源](https://proceedings.mlr.press/v306/wei26ak.html)
+
+作者提出让模型分担事实核查、评审反馈和领域主席整理证据等工作，同时保留人的判断责任。他们强调需要可供验证的审稿流程数据。
+
+**为什么读：**将审稿拆成若干具体任务，便于逐项检验辅助工具的收益与代价。
+
+**限制：**这是研究议程，示例不足以断定整套制度能改善评审质量或公平性。
+
+标签：AI 与科研 / 同行评议 / 科研制度与资源
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+PMLR 306，第 172537–172554 页。核对 ICML 2026 Position 立场论文。依据正式论文集和论文首页确认，会议海报名单中未匹配到完全相同的题名。
+
+- [publication](https://proceedings.mlr.press/v306/wei26ak.html)：PMLR 306，第 172537–172554 页。核对 ICML 2026 Position 立场论文。依据正式论文集和论文首页确认，会议海报名单中未匹配到完全相同的题名。
+- [content](https://proceedings.mlr.press/v306/wei26ak.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+
+</details>
+
+<a id="zhang-2026-prompting-intent"></a>
+
+## Position: Prompting Intent Should Be Audited in LLM-Assisted Peer Review
+
+**2026 · ICML · 观点 / 评论**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Lijinghua Zhang; Michelle Yeasol Bang; Hengrui Cai
+
+[论文](https://proceedings.mlr.press/v306/zhang26jp.html) · [正式来源](https://proceedings.mlr.press/v306/zhang26jp.html)
+
+作者主张审查提示语对评语方向的影响。他们用合成评语训练分类器，再对部分会议评语推测提示意图，观察到推测结果与评分和录用决定有关。
+
+**为什么读：**把是否使用模型与使用模型时要求它采取何种立场区分开来，为审稿政策研究提出可检验的问题。
+
+**限制：**这是立场论文。真实提示意图不可直接观察，合成标签和预筛样本都会影响估计。相关性无法证明审稿动机或因果效应。
+
+标签：AI 与科研 / 同行评议 / 测量与识别
+
+<details>
+<summary>核验记录 · 2026-12-31 · 部分正文 / 图表</summary>
+
+PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。
+
+- [publication](https://proceedings.mlr.press/v306/zhang26jp.html)：PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。
+- [content](https://proceedings.mlr.press/v306/zhang26jp.html)：核读正式摘要及论文首页对研究问题与方法的说明。
 
 </details>
