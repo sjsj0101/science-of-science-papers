@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-31",
+  "snapshot_date": "2027-01-02",
   "description_zh": "一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。",
   "scope": {
     "coverage": "curated-not-exhaustive",
@@ -174,7 +174,8 @@
         "liu-2026-citing-less-critically",
         "kunilovskaya-2026-annotation-reporting",
         "zhao-2026-hallucinated-citations",
-        "zhao-2026-litreview-arena"
+        "zhao-2026-litreview-arena",
+        "qiu-2026-rhetorical-style"
       ]
     },
     {
@@ -235,7 +236,10 @@
         "saha-2026-polishing",
         "baumann-2026-review-automation",
         "wei-2026-augmented-review",
-        "zhang-2026-prompting-intent"
+        "zhang-2026-prompting-intent",
+        "yu-2026-review-detection",
+        "yang-2026-paper-copilot",
+        "selch-2026-prismm-bench"
       ]
     },
     {
@@ -5537,6 +5541,207 @@
         }
       ],
       "track": "main"
+    },
+    {
+      "id": "qiu-2026-rhetorical-style",
+      "title": "Counterfactual LLM-based Framework for Measuring Rhetorical Style",
+      "authors": [
+        "Jingyi Qiu",
+        "Hong Chen",
+        "Zongyi Li"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "ai-core",
+      "tags": [
+        "ai-science",
+        "scholarly-communication",
+        "scientific-literature",
+        "methods"
+      ],
+      "summary_zh": "作者让语言模型对相同研究内容作不同风格的改写，通过成对比较估计原文的修辞强度。在 ICLR 投稿样本中，强调远景的表达与后续引用和媒体关注相关。",
+      "relevance_zh": "把论文内容和表达方式分开考察，为研究写作工具如何影响科学传播提供量表。",
+      "limitations_zh": "改写未必完全保留信息。控制评审分数仍可能遗漏研究质量差异，不能据此推断改写会增加引用。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "fiohEI16sf",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+          "role": "publication",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10008211",
+          "role": "publication",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/085b4b5d1f81ad9e057ad2b3de922ad4-Paper-Conference.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文第 1–2 页的反事实改写与成对比较设计。"
+        }
+      ]
+    },
+    {
+      "id": "yu-2026-review-detection",
+      "title": "Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review",
+      "authors": [
+        "Sungduk Yu",
+        "Man Luo",
+        "Avinash Madasu",
+        "Vasudev Lal",
+        "Phillip Howard"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "ai-core",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "reliability",
+        "methods"
+      ],
+      "summary_zh": "研究以会议评审和针对同一稿件生成的评语为对照，测试检测器能否识别模型撰写的报告。作者发现，在要求少误报时，许多检测器很难稳定识别单份评语。",
+      "relevance_zh": "提供评估同行评审中模型使用证据的方法，尤其适合判断误报可能带来的风险。",
+      "limitations_zh": "生成对照与真实评审中的人机协作方式有差距。单份报告的检测分数不足以认定评审人违规。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "HyZwf1rt4s",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。第三作者按论文集和海报记作 Avinash Madasu，论文首页作 Avinash Madusu。",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+          "role": "publication",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。第三作者按论文集和海报记作 Avinash Madasu，论文首页作 Avinash Madusu。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10010349",
+          "role": "publication",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/64592277a1cbb02ed6e26b6e9e5f458c-Paper-Conference.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文第 2、6 页对低误报率下检测的分析。"
+        }
+      ]
+    },
+    {
+      "id": "yang-2026-paper-copilot",
+      "title": "Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences",
+      "authors": [
+        "Jing Yang",
+        "Qiyao Wei",
+        "Jiaxin Pei"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "foundations",
+      "tags": [
+        "peer-review",
+        "institutions",
+        "methods"
+      ],
+      "summary_zh": "Paper Copilot 将不同时间的审稿、作者答辩和决定信息保存成可比较的版本。作者对比两届 ICLR，观察到评审意见在讨论阶段更分散，在最终阶段趋于集中。",
+      "relevance_zh": "分阶段数据能区分初评、讨论和最终决定，有助于研究评审制度如何汇总意见。",
+      "limitations_zh": "会议公开范围、制度和数据更新时间有差异。评分变化不能独立识别答辩的因果效果。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "CyKVrhNABo",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html",
+          "role": "publication",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10010812",
+          "role": "publication",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6f951a09ec37047d46773ccf81816e29-Paper-Conference.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文第 1–2 页的数据来源与评审阶段划分。"
+        }
+      ]
+    },
+    {
+      "id": "selch-2026-prismm-bench",
+      "title": "PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies",
+      "authors": [
+        "Lukas Selch",
+        "Yufang Hou",
+        "Muhammad Jehanzeb Mirza",
+        "Sivan Doveh",
+        "James R Glass",
+        "Rogerio Feris",
+        "Wei Lin"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "ai-core",
+      "tags": [
+        "ai-science",
+        "peer-review",
+        "scientific-literature",
+        "reliability"
+      ],
+      "summary_zh": "研究从审稿意见中定位论文图表、公式和文字之间的矛盾，经人工核对后用于评估多模态模型。作者发现，识别矛盾及选择修正方案对所测模型仍有挑战。",
+      "relevance_zh": "以审稿人实际指出的问题检验模型能否协助核对论文内部证据。",
+      "limitations_zh": "样本只覆盖已被评审发现并通过筛查的问题，无法估计论文总体出错率或自动审稿的净效益。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "mjkGXdgm4T",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。作者按论文集和海报记录，论文首页第三、第五作者分别署名 M. Jehanzeb Mirza 和 James Glass。",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html",
+          "role": "publication",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。作者按论文集和海报记录，论文首页第三、第五作者分别署名 M. Jehanzeb Mirza 和 James Glass。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10007547",
+          "role": "publication",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d6c01b025cad37d5c8bab4ba18846c02-Paper-Conference.pdf",
+          "role": "content",
+          "note_zh": "核读正式摘要及论文第 2、7–8 页的样本构建、输入条件与评测。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -5834,6 +6039,16 @@
         "si-2026-ideation-execution"
       ],
       "scope_zh": "新增有关模型辅助评审、综述评价和研究想法执行的论文。三篇 ICML 立场论文与主会研究分别标记。"
+    },
+    {
+      "checked_on": "2027-01-02",
+      "added_ids": [
+        "qiu-2026-rhetorical-style",
+        "yu-2026-review-detection",
+        "yang-2026-paper-copilot",
+        "selch-2026-prismm-bench"
+      ],
+      "scope_zh": "新增三篇有关论文写作与评审的 AI 研究，以及一篇记录评审过程的制度研究。"
     }
   ]
 }

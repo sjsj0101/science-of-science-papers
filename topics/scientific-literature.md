@@ -5,7 +5,7 @@
 
 哪些结果进入文献，AI 如何参与写作，学术注意力与科学主张又怎样在引用、摘要和综合中分配或失真？沿发表选择、证据报告、辅助写作、注意力分配和转述保真展开；语料层面的采用测量、机制模型与系统评测分别解释。
 
-本主题 18 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 19 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -27,6 +27,7 @@
 16. [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](#kunilovskaya-2026-annotation-reporting)（2026）
 17. [Large language model use distorts the scientific record with hallucinated citations](#zhao-2026-hallucinated-citations)（2026）
 18. [LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform](#zhao-2026-litreview-arena)（2026）
+19. [Counterfactual LLM-based Framework for Measuring Rhetorical Style](#qiu-2026-rhetorical-style)（2026）
 
 <a id="andrews-2019-publication-bias"></a>
 
@@ -571,5 +572,36 @@ PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。
 
 - [publication](https://proceedings.mlr.press/v306/zhao26e.html)：PMLR 306，第 161241–161260 页。核对 ICML 2026 主会论文。
 - [content](https://proceedings.mlr.press/v306/zhao26e.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+
+</details>
+
+<a id="qiu-2026-rhetorical-style"></a>
+
+## Counterfactual LLM-based Framework for Measuring Rhetorical Style
+
+**2026 · ICLR · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Jingyi Qiu; Hong Chen; Zongyi Li
+
+[论文](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html) · [正式来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html)
+
+作者让语言模型对相同研究内容作不同风格的改写，通过成对比较估计原文的修辞强度。在 ICLR 投稿样本中，强调远景的表达与后续引用和媒体关注相关。
+
+**为什么读：**把论文内容和表达方式分开考察，为研究写作工具如何影响科学传播提供量表。
+
+**限制：**改写未必完全保留信息。控制评审分数仍可能遗漏研究质量差异，不能据此推断改写会增加引用。未复现。
+
+标签：AI 与科研 / 学术传播 / 科学文献 / 测量与识别
+
+<details>
+<summary>核验记录 · 2027-01-02 · 部分正文 / 图表</summary>
+
+已核对 ICLR 2026 主会论文集和会议海报。
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html)：已核对 ICLR 2026 主会论文集和会议海报。
+- [publication](https://iclr.cc/virtual/2026/poster/10008211)：核对海报题名、作者顺序与 OpenReview 编号。
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/file/085b4b5d1f81ad9e057ad2b3de922ad4-Paper-Conference.pdf)：核读正式摘要及论文第 1–2 页的反事实改写与成对比较设计。
 
 </details>

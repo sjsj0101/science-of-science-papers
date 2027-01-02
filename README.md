@@ -3,9 +3,9 @@
 
 一份以 AI 如何改变科研生产、创新和学术生态为主线的 Science of Science 中文精选文献仓库。按研究问题组织全部论文，将科研流程、生产率、创新、文献传播、评议和科研制度串成阅读地图。
 
-**118 篇论文 · 6 个研究主题 · 中文导读**
+**122 篇论文 · 6 个研究主题 · 中文导读**
 
-最近定向检索日期：**2026-12-31**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
+最近定向检索日期：**2027-01-02**。收录年份：**2007–2026**。精选目录，不声称系统综述或完整 venue-year 覆盖。
 
 <a id="scope"></a>
 
@@ -28,8 +28,8 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 收录论文 | 118 |
-| SoS 核心（AI 与科研 / 经典与制度） | 101（47 / 54） |
+| 收录论文 | 122 |
+| SoS 核心（AI 与科研 / 经典与制度） | 105（50 / 55） |
 | 交叉研究 / 技术背景 | 13 / 4 |
 | 补充预印本 / 待核验候选 | 0 / 6 |
 
@@ -55,8 +55,8 @@
 | [科研流程、人机分工与科学理解](#workflow-and-human-ai-roles) | 9 | [主题页](topics/workflow-and-human-ai-roles.md) |
 | [科研生产率、采用效果与机会差异](#productivity-and-opportunity) | 5 | [主题页](topics/productivity-and-opportunity.md) |
 | [创新方向、知识重组与集体探索](#innovation-and-knowledge-evolution) | 13 | [主题页](topics/innovation-and-knowledge-evolution.md) |
-| [科学文献：形成、传播与失真](#scientific-literature) | 18 | [主题页](topics/scientific-literature.md) |
-| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 54 | [主题页](topics/peer-review-and-reliability.md) |
+| [科学文献：形成、传播与失真](#scientific-literature) | 19 | [主题页](topics/scientific-literature.md) |
+| [同行评议、研究可靠性与监督](#peer-review-and-reliability) | 57 | [主题页](topics/peer-review-and-reliability.md) |
 | [科研组织、资源分配与竞争激励](#organizations-resources-and-incentives) | 19 | [主题页](topics/organizations-resources-and-incentives.md) |
 
 <a id="paper-index"></a>
@@ -143,6 +143,7 @@ AI 是否改变研究者探索的问题、知识组合与科学整体的多样�
 | 2026 · EMNLP<br>会议论文 | <a id="kunilovskaya-2026-annotation-reporting"></a>[Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](https://aclanthology.org/2026.emnlp-main.396/)<br>[解读与来源](topics/scientific-literature.md#kunilovskaya-2026-annotation-reporting) | 把注意力从数据集规模转向产生这些数据的人员与过程，便于比较不同会议和年份的报告规范。 | SoS 核心 · 经典与科研制度 |
 | 2026 · Nature<br>期刊研究 | <a id="zhao-2026-hallucinated-citations"></a>[Large language model use distorts the scientific record with hallucinated citations](https://www.nature.com/articles/s41586-026-11457-9)<br>[解读与来源](topics/scientific-literature.md#zhao-2026-hallucinated-citations) | 引文核查既关乎读者能否找到证据，也关乎学术声誉如何分配。可将文献是否存在和实际作者归属分开审计。 | SoS 核心 · AI 与科研 |
 | 2026 · ICML<br>会议论文 | <a id="zhao-2026-litreview-arena"></a>[LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform](https://proceedings.mlr.press/v306/zhao26e.html)<br>[解读与来源](topics/scientific-literature.md#zhao-2026-litreview-arena) | 为判断自动综述是否真正帮助研究者理解文献，提供了专家分项比较的证据。 | SoS 核心 · AI 与科研 |
+| 2026 · ICLR<br>会议论文 | <a id="qiu-2026-rhetorical-style"></a>[Counterfactual LLM-based Framework for Measuring Rhetorical Style](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html)<br>[解读与来源](topics/scientific-literature.md#qiu-2026-rhetorical-style) | 把论文内容和表达方式分开考察，为研究写作工具如何影响科学传播提供量表。 | SoS 核心 · AI 与科研 |
 
 <a id="peer-review-and-reliability"></a>
 
@@ -206,6 +207,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 | 2026 · ICML<br>观点 / 评论 | <a id="baumann-2026-review-automation"></a>[Position: Stop Automating Peer Review Without Rigorous Evaluation](https://proceedings.mlr.press/v306/baumann26a.html)<br>[解读与来源](topics/peer-review-and-reliability.md#baumann-2026-review-automation) | 提出了评价自动审稿的两个可检验问题，即意见是否多样、评分是否容易受措辞影响。 | SoS 核心 · AI 与科研 |
 | 2026 · ICML<br>观点 / 评论 | <a id="wei-2026-augmented-review"></a>[Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem](https://proceedings.mlr.press/v306/wei26ak.html)<br>[解读与来源](topics/peer-review-and-reliability.md#wei-2026-augmented-review) | 将审稿拆成若干具体任务，便于逐项检验辅助工具的收益与代价。 | SoS 核心 · AI 与科研 |
 | 2026 · ICML<br>观点 / 评论 | <a id="zhang-2026-prompting-intent"></a>[Position: Prompting Intent Should Be Audited in LLM-Assisted Peer Review](https://proceedings.mlr.press/v306/zhang26jp.html)<br>[解读与来源](topics/peer-review-and-reliability.md#zhang-2026-prompting-intent) | 把是否使用模型与使用模型时要求它采取何种立场区分开来，为审稿政策研究提出可检验的问题。 | SoS 核心 · AI 与科研 |
+| 2026 · ICLR<br>会议论文 | <a id="yu-2026-review-detection"></a>[Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review](https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html)<br>[解读与来源](topics/peer-review-and-reliability.md#yu-2026-review-detection) | 提供评估同行评审中模型使用证据的方法，尤其适合判断误报可能带来的风险。 | SoS 核心 · AI 与科研 |
+| 2026 · ICLR<br>会议论文 | <a id="yang-2026-paper-copilot"></a>[Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html)<br>[解读与来源](topics/peer-review-and-reliability.md#yang-2026-paper-copilot) | 分阶段数据能区分初评、讨论和最终决定，有助于研究评审制度如何汇总意见。 | SoS 核心 · 经典与科研制度 |
+| 2026 · ICLR<br>会议论文 | <a id="selch-2026-prismm-bench"></a>[PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html)<br>[解读与来源](topics/peer-review-and-reliability.md#selch-2026-prismm-bench) | 以审稿人实际指出的问题检验模型能否协助核对论文内部证据。 | SoS 核心 · AI 与科研 |
 
 <a id="organizations-resources-and-incentives"></a>
 
@@ -241,8 +245,8 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 | 研究定位 | 去重条目数 |
 | --- | ---: |
-| SoS 核心 · AI 与科研 | 47 |
-| SoS 核心 · 经典与科研制度 | 54 |
+| SoS 核心 · AI 与科研 | 50 |
+| SoS 核心 · 经典与科研制度 | 55 |
 | 元研究、理论与治理 | 13 |
 | 技术背景与案例 | 4 |
 | 补充预印本 | 0 |
@@ -251,9 +255,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 
 未收录候选：待核验 6、范围外 1、排除 2；不计入论文总数。
 
-已发表条目类型：会议论文 17 篇、期刊研究 55 篇、观点 / 评论 40 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
+已发表条目类型：会议论文 21 篇、期刊研究 55 篇、观点 / 评论 40 篇、政策分析（含实证） 1 篇、综述 5 篇。观点与综述分别标注。
 
-内容阅读层次：摘要 30 篇、部分正文 / 图表 88 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
+内容阅读层次：摘要 30 篇、部分正文 / 图表 92 篇。来源访问、发表身份和阅读深度逐篇说明；**未独立复现实验。**
 
 <a id="known-gaps"></a>
 

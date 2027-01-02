@@ -5,7 +5,7 @@
 
 AI 如何改变研究评价，科研流程中的错误又怎样被发现、约束和纠正？将真实评议中的采用测量与随机反馈实验对照，再考察数据泄漏和自动化科研监督；评语改善、模型表现与最终科学质量分别评价。
 
-本主题 54 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
+本主题 57 篇。以下保留每篇研究的定位、文章类型和证据边界；书目核验日期沿用各条目记录。
 
 ## 阅读顺序
 
@@ -63,6 +63,9 @@ AI 如何改变研究评价，科研流程中的错误又怎样被发现、约�
 52. [Position: Stop Automating Peer Review Without Rigorous Evaluation](#baumann-2026-review-automation)（2026）
 53. [Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem](#wei-2026-augmented-review)（2026）
 54. [Position: Prompting Intent Should Be Audited in LLM-Assisted Peer Review](#zhang-2026-prompting-intent)（2026）
+55. [Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review](#yu-2026-review-detection)（2026）
+56. [Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences](#yang-2026-paper-copilot)（2026）
+57. [PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies](#selch-2026-prismm-bench)（2026）
 
 <a id="liang-2024-monitoring-ai-peer-reviews"></a>
 
@@ -1686,5 +1689,98 @@ PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。
 
 - [publication](https://proceedings.mlr.press/v306/zhang26jp.html)：PMLR 306，第 172896–172914 页。核对 ICML 2026 Position 立场论文。
 - [content](https://proceedings.mlr.press/v306/zhang26jp.html)：核读正式摘要及论文首页对研究问题与方法的说明。
+
+</details>
+
+<a id="yu-2026-review-detection"></a>
+
+## Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review
+
+**2026 · ICLR · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Sungduk Yu; Man Luo; Avinash Madasu; Vasudev Lal; Phillip Howard
+
+[论文](https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html) · [正式来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html)
+
+研究以会议评审和针对同一稿件生成的评语为对照，测试检测器能否识别模型撰写的报告。作者发现，在要求少误报时，许多检测器很难稳定识别单份评语。
+
+**为什么读：**提供评估同行评审中模型使用证据的方法，尤其适合判断误报可能带来的风险。
+
+**限制：**生成对照与真实评审中的人机协作方式有差距。单份报告的检测分数不足以认定评审人违规。未复现。
+
+标签：AI 与科研 / 同行评议 / 科研可靠性 / 测量与识别
+
+<details>
+<summary>核验记录 · 2027-01-02 · 部分正文 / 图表</summary>
+
+已核对 ICLR 2026 主会论文集和会议海报。第三作者按论文集和海报记作 Avinash Madasu，论文首页作 Avinash Madusu。
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html)：已核对 ICLR 2026 主会论文集和会议海报。第三作者按论文集和海报记作 Avinash Madasu，论文首页作 Avinash Madusu。
+- [publication](https://iclr.cc/virtual/2026/poster/10010349)：核对海报题名、作者顺序与 OpenReview 编号。
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/file/64592277a1cbb02ed6e26b6e9e5f458c-Paper-Conference.pdf)：核读正式摘要及论文第 2、6 页对低误报率下检测的分析。
+
+</details>
+
+<a id="yang-2026-paper-copilot"></a>
+
+## Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences
+
+**2026 · ICLR · 会议论文**
+
+**研究定位：**SoS 核心 · 经典与科研制度
+
+Jing Yang; Qiyao Wei; Jiaxin Pei
+
+[论文](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html) · [正式来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html)
+
+Paper Copilot 将不同时间的审稿、作者答辩和决定信息保存成可比较的版本。作者对比两届 ICLR，观察到评审意见在讨论阶段更分散，在最终阶段趋于集中。
+
+**为什么读：**分阶段数据能区分初评、讨论和最终决定，有助于研究评审制度如何汇总意见。
+
+**限制：**会议公开范围、制度和数据更新时间有差异。评分变化不能独立识别答辩的因果效果。未复现。
+
+标签：同行评议 / 科研制度与资源 / 测量与识别
+
+<details>
+<summary>核验记录 · 2027-01-02 · 部分正文 / 图表</summary>
+
+已核对 ICLR 2026 主会论文集和会议海报。
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6f951a09ec37047d46773ccf81816e29-Abstract-Conference.html)：已核对 ICLR 2026 主会论文集和会议海报。
+- [publication](https://iclr.cc/virtual/2026/poster/10010812)：核对海报题名、作者顺序与 OpenReview 编号。
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/file/6f951a09ec37047d46773ccf81816e29-Paper-Conference.pdf)：核读正式摘要及论文第 1–2 页的数据来源与评审阶段划分。
+
+</details>
+
+<a id="selch-2026-prismm-bench"></a>
+
+## PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies
+
+**2026 · ICLR · 会议论文**
+
+**研究定位：**SoS 核心 · AI 与科研
+
+Lukas Selch; Yufang Hou; Muhammad Jehanzeb Mirza; Sivan Doveh; James R Glass; Rogerio Feris; Wei Lin
+
+[论文](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html) · [正式来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html)
+
+研究从审稿意见中定位论文图表、公式和文字之间的矛盾，经人工核对后用于评估多模态模型。作者发现，识别矛盾及选择修正方案对所测模型仍有挑战。
+
+**为什么读：**以审稿人实际指出的问题检验模型能否协助核对论文内部证据。
+
+**限制：**样本只覆盖已被评审发现并通过筛查的问题，无法估计论文总体出错率或自动审稿的净效益。未复现。
+
+标签：AI 与科研 / 同行评议 / 科学文献 / 科研可靠性
+
+<details>
+<summary>核验记录 · 2027-01-02 · 部分正文 / 图表</summary>
+
+已核对 ICLR 2026 主会论文集和会议海报。作者按论文集和海报记录，论文首页第三、第五作者分别署名 M. Jehanzeb Mirza 和 James Glass。
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6c01b025cad37d5c8bab4ba18846c02-Abstract-Conference.html)：已核对 ICLR 2026 主会论文集和会议海报。作者按论文集和海报记录，论文首页第三、第五作者分别署名 M. Jehanzeb Mirza 和 James Glass。
+- [publication](https://iclr.cc/virtual/2026/poster/10007547)：核对海报题名、作者顺序与 OpenReview 编号。
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/file/d6c01b025cad37d5c8bab4ba18846c02-Paper-Conference.pdf)：核读正式摘要及论文第 2、7–8 页的样本构建、输入条件与评测。
 
 </details>
